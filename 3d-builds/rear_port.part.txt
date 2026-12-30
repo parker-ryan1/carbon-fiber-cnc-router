@@ -1,0 +1,26 @@
+partdown 3
+part "Hose and cable port" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  param hose = 38 mm in 30..58 mm "Vacuum hose, outside diameter"
+  // Bolts over one opening in the back panel. Every wire and hose leaves the enclosure here, through a gland
+  sketch plate_plan on xz { outline = rect(139 mm, 122 mm, center: [23.5 mm, 13 mm], corner: 8 mm) }
+  plate = extrude(plate_plan, 5 mm)
+  sketch tube_plan on plate.back { ring = circle(d: hose) }
+  tube = extrude(tube_plan, 40 mm)
+  bore = hole(tube.end, at: [0, 0], d: hose - 6 mm)
+  // why: a guard, so that a hand can't reach the bit through the opening when the hose is off
+  sketch guard_plan on xz { guard = rect(3 mm, hose - 4 mm, center: [(hose - 6 mm) * 0.177, 0]) + rect(3 mm, hose - 4 mm, center: [(6 mm - hose) * 0.177, 0]) + rect(hose - 4 mm, 3 mm, center: [0, (hose - 6 mm) * 0.177]) + rect(hose - 4 mm, 3 mm, center: [0, (6 mm - hose) * 0.177]) }
+  guard = extrude(guard_plan, 5 mm)
+  // Seen from behind. Four PG7 glands for the motor cables
+  motor_glands = hole(plate.back, at: [[-74 mm, -20 mm], [-74 mm, 2 mm], [-74 mm, 24 mm], [-74 mm, 46 mm]], d: 12.5 mm)
+  // PG13.5 gland for the spindle cable
+  spindle_gland = hole(plate.back, at: [-47 mm, -14 mm], d: 20.4 mm)
+  // Three PG11 glands: water in, water out, and one cable for all the switches
+  water_and_switch_glands = hole(plate.back, at: [[-47 mm, 14 mm], [-47 mm, 41 mm], [2 mm, 43 mm]], d: 18.6 mm)
+  screws = hole(plate.back, at: [[37 mm, 65.5 mm], [37 mm, -39.5 mm], [-84 mm, 65.5 mm], [-84 mm, -39.5 mm]], d: 5.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

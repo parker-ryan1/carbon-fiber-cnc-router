@@ -1,0 +1,203 @@
+# NOT TESTED. A qualified person must check the wiring before power is applied.
+# Pins come from BIGTREETECH's own example, rodent.yaml ("BTT Rodent V1.0", 04.12.2024),
+# except estop_pin, which comes from the V1.1 pin picture in BIGTREETECH's manual.
+# Setting names were compared with the FluidNC source on 29 December 2026 (release v4.1.1).
+board: BTT Rodent V1.1
+name: Carbon plate router - first motion
+meta: 2026-12-29 no spindle
+
+kinematics:
+  Cartesian:
+
+stepping:
+  engine: I2S_STREAM
+  idle_ms: 255
+  pulse_us: 4
+  dir_delay_us: 1
+  disable_delay_us: 0
+
+start:
+  must_home: true
+
+# Motor current: 0.5 A is a low starting value. BIGTREETECH's V1.1 manual gives 0.075 ohm
+# sense resistors; its older example file says 0.022. Read the marking (R075) on the board
+# before raising run_amps. If the parts are really 0.022, 0.5 here means about 1.7 A.
+# Travel is Build it's 280 / 300 / 55 mm less the 2 mm pull-off.
+axes:
+  shared_stepper_disable_pin: NO_PIN
+  x:
+    steps_per_mm: 1600.000
+    max_rate_mm_per_min: 1000.000
+    acceleration_mm_per_sec2: 50.000
+    max_travel_mm: 278.000
+    soft_limits: true
+    homing:
+      cycle: 2
+      positive_direction: false
+      mpos_mm: 0.000
+      feed_mm_per_min: 60.000
+      seek_mm_per_min: 300.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    motor0:
+      limit_neg_pin: gpio.35
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: true
+      pulloff_mm: 2.000
+      tmc_5160:
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+        cs_pin: gpio.5
+        spi_index: 1
+        r_sense_ohms: 0.075
+        run_amps: 0.5
+        hold_amps: 0.4
+        microsteps: 16
+        toff_disable: 0
+        toff_stealthchop: 5
+        use_enable: false
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        stallguard: 16
+        stallguard_debug: false
+        toff_coolstep: 3
+        tpfd: 4
+
+  y:
+    steps_per_mm: 1600.000
+    max_rate_mm_per_min: 1000.000
+    acceleration_mm_per_sec2: 50.000
+    max_travel_mm: 298.000
+    soft_limits: true
+    homing:
+      cycle: 3
+      positive_direction: false
+      mpos_mm: 0.000
+      feed_mm_per_min: 60.000
+      seek_mm_per_min: 300.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    # right motor, Y socket
+    motor0:
+      limit_neg_pin: gpio.34
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: true
+      pulloff_mm: 2.000
+      tmc_5160:
+        step_pin: I2SO.5
+        direction_pin: I2SO.4
+        disable_pin: I2SO.7
+        cs_pin: NO_PIN
+        spi_index: 2
+        r_sense_ohms: 0.075
+        run_amps: 0.5
+        hold_amps: 0.4
+        microsteps: 16
+        toff_disable: 0
+        toff_stealthchop: 5
+        use_enable: false
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        stallguard: 16
+        stallguard_debug: false
+        toff_coolstep: 3
+        tpfd: 4
+
+    # left motor, E socket
+    motor1:
+      limit_neg_pin: gpio.32
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: true
+      pulloff_mm: 2.000
+      tmc_5160:
+        step_pin: I2SO.13
+        direction_pin: I2SO.12
+        disable_pin: I2SO.15
+        cs_pin: NO_PIN
+        spi_index: 4
+        r_sense_ohms: 0.075
+        run_amps: 0.5
+        hold_amps: 0.4
+        microsteps: 16
+        toff_disable: 0
+        toff_stealthchop: 5
+        use_enable: false
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        stallguard: 16
+        stallguard_debug: false
+        toff_coolstep: 3
+        tpfd: 4
+
+  z:
+    steps_per_mm: 1600.000
+    max_rate_mm_per_min: 1000.000
+    acceleration_mm_per_sec2: 50.000
+    max_travel_mm: 53.000
+    soft_limits: true
+    homing:
+      cycle: 1
+      positive_direction: true
+      mpos_mm: 0.000
+      feed_mm_per_min: 60.000
+      seek_mm_per_min: 300.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    motor0:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: gpio.33
+      limit_all_pin: NO_PIN
+      hard_limits: true
+      pulloff_mm: 2.000
+      tmc_5160:
+        step_pin: I2SO.10
+        direction_pin: I2SO.9
+        disable_pin: I2SO.8
+        cs_pin: NO_PIN
+        spi_index: 3
+        r_sense_ohms: 0.075
+        run_amps: 0.5
+        hold_amps: 0.4
+        microsteps: 16
+        toff_disable: 0
+        toff_stealthchop: 5
+        use_enable: false
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        stallguard: 16
+        stallguard_debug: false
+        toff_coolstep: 3
+        tpfd: 4
+
+# Closed while both contactors are on. Opening it ends the job.
+# E1-MAX socket: gpio.39 on board V1.1, gpio.37 on board V1.0.
+control:
+  estop_pin: gpio.39:high
+
+i2so:
+  bck_pin: gpio.22
+  data_pin: gpio.21
+  ws_pin: gpio.17
+
+spi:
+  miso_pin: gpio.19
+  mosi_pin: gpio.23
+  sck_pin: gpio.18
+
+sdcard:
+  cs_pin: gpio.0
+  card_detect_pin: NO_PIN
+  frequency_hz: 8000000
+
+# First-motion file: no spindle, so the controller cannot start it.
+NoSpindle:

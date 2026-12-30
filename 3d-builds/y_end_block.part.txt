@@ -1,0 +1,15 @@
+partdown 3
+part "Y end bearing block" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#e6e1d6"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Bolts to the back bar and holds the far end of the Y screw
+  sketch block_plan on xz(-330 mm) { outline = rect(50 mm, 46 mm, center: [221 mm, 43 mm], corner: 5 mm) }
+  block = extrude(block_plan, 18 mm)
+  screw_hole = hole(block.front, at: [220 mm, 44 mm], d: 11 mm)
+  bearing_inserts = hole(block.front, at: [[202 mm, 44 mm], [238 mm, 44 mm]], d: 6.8 mm, depth: 12 mm)
+  bar_screws = hole(block.front, at: [[211 mm, 30 mm], [229 mm, 30 mm]], d: 5.5 mm, counterbore_d: 9.6 mm, counterbore_depth: 9 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

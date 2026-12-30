@@ -1,0 +1,12 @@
+partdown 3
+part "Diamond-cut carbide bit 3 mm" {
+  material "Carbide" (density: 14500 kg/m3)
+  color "#5d6269"
+  bought
+  designation "3.175 mm shank carbide burr, 3 mm diamond-cut, for carbon fiber. Dec 29, 2026: 3 mm carbide corn end mill, 10, $28.95 per 10, seen. https://abra-electronics.com/3d-printers-en/drill-router-bits/corn-teeth/corn-end-mill-3mm.html"
+  sketch s on xy { tip = circle(d: 3 mm) }
+  tip = extrude(s, 14 mm)
+  sketch k on tip.top { shank = circle(d: 3.175 mm) }
+  shank = extrude(k, 24 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

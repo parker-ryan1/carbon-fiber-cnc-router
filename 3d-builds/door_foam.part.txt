@@ -1,0 +1,16 @@
+partdown 3
+part "Door foam seal" {
+  material "EPDM foam" (density: 120 kg/m3)
+  color "#4a5058"
+  bought
+  designation ""
+  // Cut from the roll of foam tape in the list. Drawn squeezed to 2 mm by the latch. Stuck to the inside of the door, in the door's own axes
+  sketch s on xy {
+    // why: the lower strip hangs 5 mm below the door, so that it meets the front bar
+    ring = polygon([[-278 mm, -5 mm], [278 mm, -5 mm], [278 mm, 356 mm], [-278 mm, 356 mm]]) - polygon([[-262 mm, 5 mm], [262 mm, 5 mm], [262 mm, 340 mm], [-262 mm, 340 mm]])
+    inner = polygon([[-268 mm, 5 mm], [268 mm, 5 mm], [268 mm, 346 mm], [-268 mm, 346 mm]])
+    outline = ring - inner
+  }
+  foam = extrude(s, 2 mm, down: true)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

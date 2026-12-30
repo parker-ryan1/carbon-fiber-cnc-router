@@ -1,0 +1,116 @@
+{
+ "title": "Crash at Z bearing",
+ "format": "5.162",
+ "target": 2.5,
+ "maxDeflection": "0.5 mm",
+ "body": "x_carriage",
+ "inputs": [
+  "400 N",
+  "(spindle.y - z_nut.y) / (z_carriage_right_high.z - z_carriage_right_low.z)",
+  "x_carriage.thick"
+ ],
+ "partMaterial": "Rigid resin",
+ "madeFor": {
+  "loads": "source=d1agyh5n2166136261;axis=z;parts=067zc,7,1 0k7kk,1,0 20sud,1,0 2emno,9,2 2exv5,4,1 31nq7,4,0 4awaa,1,1 4v8hu,12,8 6tlm4,2,0 841f7,5,0 9pm1m,1,0 9s5ea,1,0 a7c5p,1,0 a7klp,1,0 bxnan,1,0 cie9w,4,0 czyni,12,0 dm20w,2,0 e6ex9,1,0 je5ej,1,0 kw3lj,2,0 kz8an,1,0 m9xfi,1,0 ow00m,2,0 p1bpw,4,0 pay9f,4,0 qusya,1,0 qzfe8,4,1 r769q,1,0 rfz6d,1,0 rrmd8,4,2 rzmfj,4,2 sg6q7,1,0 sgscn,1,0 stokl,1,0 t3b50,6,4 t9llz,1,0 tbq09,2,0 theqk,4,2 ui0ig,1,0 v46zz,4,0 v7n08,1,0 vdozg,1,0 wm1ue,1,0 wrbm8,1,0 xcg13,1,0 zdrxa,11,0;067zc:contact=-52,52,-24,24 -60,36,-51,-24 98,320,272,284;2emno:contact=-52,52,-52,-52,52,52 -60,36,0,0,36,36 98,320,120,180,140,200;2exv5:contact=-52,52,-21.1,21.1 -60,36,-58.6,-16.4 98,320,297,320;4awaa:contact=-52,52,-52,52 -60,36,-60,-25.5 98,320,122,226;4v8hu:contact=-52,52,-48.7,-48.7,-43.5,-43.5,3.3,3.3,16.5,16.5,-16.5,-16.5,-3.3,-3.3,43.5,43.5,48.7,48.7 -60,36,-44,-44,-44,-44,-13,-13,-13,-13,-34,-34,-34,-34,-3,-3,-3,-3 98,320,116.5,116.5,126.3,126.3,173.3,173.3,176.5,176.5,143.5,143.5,171.7,171.7,203.5,203.5,218.7,218.7;qzfe8:contact=-52,52,-9,9 -60,36,-46.5,-28.5 98,320,287,312;rrmd8:contact=-52,52,-30,28.3,-18.6,34.7 -60,36,-57,-11,-37,9 98,320,206.1,257.8,212.5,269.2;rzmfj:contact=-52,52,-52,-4,4,52 -60,36,-41.5,18.1,-33.5,26 98,320,146,156,164,296;t3b50:contact=-52,52,-52,-52,-36,24,-24,36,52,52 -60,36,-39,-39,-8,-8,-31,-31,0,0 98,320,100,100,124,184,136,196,250,250;theqk:contact=-52,52,-19,-11,-4,11 -60,36,-48.5,11,-26.5,33 98,320,149,206,171,221;4v8hu:material=440C stainless;400 N @  @ 400=400;(spindle.y - z_nut.y) / (z_carriage_right_high.z - z_carriage_right_low.z) @ spindle.y:mm1:-39.90519 z_nut.y:mm1:22.5 z_carriage_right_high.z:mm1:196 z_carriage_right_low.z:mm1:149 @ (spindle.y-z_nut.y)/(z_carriage_right_high.z-z_carriage_right_low.z)=-1.32777;x_carriage.thick @ x_carriage.thick:mm1:18 @ x_carriage.thick=18;t3b50:layout=24000,101.4,26.7,-1.3,133,104,96,222;4v8hu:layout=14700,101.2,13.3,-19.8,133.5,104,96,222;theqk:layout=1940,158.4,17.1,-22.6,115.4,104,96,222;4awaa:layout=10800,0,0,-62.3,174,104,96,222;sg6q7:layout=14000,0,0,-100,220.5,104,96,222;making=1yylx8b;weighed=2w74km,1z0r8wh 3l63s4,1o5yncp vkik1y,qhhciq;#=2ctgvn",
+  "touches": "0=1;0:4v8hu=1;1=1;1:4v8hu=1;2=1;2:4v8hu=1;3=1;3:4v8hu=1;4=0;5=1;5:t3b50=1;5:4awaa=1;6=1;6:t3b50=1;6:4awaa=1;7=1;7:t3b50=1;7:4awaa=1;8=1;8:t3b50=1;8:4awaa=1",
+  "strength": "formed=",
+  "answer": "source=d1agyh5n2166136261;axis=z;solid=2054188455;strength=2950820239;up=[0,0,1];asked=87909090;seconds=18",
+  "edges": "176rkk=x 3.3~48.7 -52~52 near min0:26.65 max1:17.7,z 116.5~143.5 98~320 near min2:132.1 max3:121.7|rail_nuts flat [0.87,0,0.5] from [26.65,-17,132.1] to [28.33,-13,135] 0t7z-tz67-115-hkmg-bzsb-@raou|carriage_holes hole [0,1,0] from [14.3,-21,118.3] to [17.7,-13,121.7] 0t7z-4ymn-314-fq3y-lj2e-@rmpx|rail_nuts flat [0,0,1] from [28.33,-17,132.1] to [31.67,-13,132.1] 0t7z-tz67-100-x5x4-6cyb-@vwrj|carriage_holes hole [0,1,0] from [34.3,-21,118.3] to [37.7,-13,121.7] 0t7z-cvpg-314-9qi2-xs5e-@ipt2;17ml8pu=x -48.7~-3.3 -52~52 near max0:-26.65 min1:-17.7,z 116.5~143.5 98~320 near min2:132.1 max3:121.7|rail_nuts flat [-0.87,0,0.5] from [-28.33,-17,132.1] to [-26.65,-13,135] 0t7z-ntwd-115-lsz9-5p4y-@k7f2|carriage_holes hole [0,1,0] from [-17.7,-21,118.3] to [-14.3,-13,121.7] 0t7z-geo3-314-nyfn-ol9n-@p6e8|rail_nuts flat [0,0,1] from [-31.67,-17,132.1] to [-28.33,-13,132.1] 0t7z-ntwd-100-gfep-ctwm-@1025|carriage_holes hole [0,1,0] from [-37.7,-21,118.3] to [-34.3,-13,121.7] 0t7z-bziv-314-ro0n-r367-@7mtj;11s1lhl=x 3.3~48.7 -52~52 near min0:26.65 max1:17.7,z 176.5~203.5 98~320 near min2:187.9 min3:198.3|rail_nuts flat [0.87,0,-0.5] from [26.65,-17,185] to [28.33,-13,187.9] 0t7z-ja0b-115-f9db-7lgu-@yhgr|carriage_holes hole [0,1,0] from [14.3,-21,198.3] to [17.7,-13,201.7] 0t7z-fufg-314-870g-voxz-@23tw|rail_nuts flat [0,0,-1] from [28.33,-17,187.9] to [31.67,-13,187.9] 0t7z-ja0b-100-jv55-ts4c-@5r7a|carriage_holes hole [0,1,0] from [34.3,-21,198.3] to [37.7,-13,201.7] 0t7z-moft-314-2bjw-jhuj-@e64b;1mb1c6f=x -48.7~-3.3 -52~52 near max0:-26.65 min1:-17.7,z 176.5~203.5 98~320 near min2:187.9 min3:198.3|rail_nuts flat [-0.87,0,-0.5] from [-28.33,-17,185] to [-26.65,-13,187.9] 0t7z-423l-115-a0a2-z5ir-@fcor|carriage_holes hole [0,1,0] from [-17.7,-21,198.3] to [-14.3,-13,201.7] 0t7z-keyg-314-w94m-dse1-@ifs5|rail_nuts flat [0,0,-1] from [-31.67,-17,187.9] to [-28.33,-13,187.9] 0t7z-423l-100-ukk9-neq4-@sakk|carriage_holes hole [0,1,0] from [-37.7,-21,198.3] to [-34.3,-13,201.7] 0t7z-hgkk-314-lhxp-tr82-@lghy;e1q1ir=x 30~30 15~52 near min0:32.8 min1:28.3,y -31~-31 -31~-31 near min:-31 min:-31,z 178~178 98~288.77 near min0:176.8 min1:183.3|carriage_heads hole [0,1,0] from [32.8,-31,176.8] to [39.2,-21,183.2] 0t7z-773g-314-voxz-870g-@ide7|rail_holes hole [0,1,0] from [28.3,-31,183.3] to [31.7,-17,186.7] 0t7z-ja0b-314-o630-41l9-@zgc4;1jyo83f=x -30~-30 -52~-15 near max0:-32.8 max1:-28.3,y -31~-31 -31~-31 near min:-31 min:-31,z 178~178 98~288.77 near min0:176.8 min1:183.3|carriage_heads hole [0,1,0] from [-39.2,-31,176.8] to [-32.8,-21,183.2] 0t7z-5xpr-314-w94m-dse1-@fsuf|rail_holes hole [0,1,0] from [-31.7,-31,183.3] to [-28.3,-17,186.7] 0t7z-423l-314-vach-vjso-@bfcy;1jc99c0=x 30~30 15~52 middle min0:28.3 max0:31.7,y -31~-31 -31~-31 near min:-31 min:-31,z 131~131 98~288.77 near min0:133.3 max1:123.2|rail_holes hole [0,1,0] from [28.3,-31,133.3] to [31.7,-17,136.7] 0t7z-tz67-314-jqaj-o630-@ue7e|carriage_heads hole [0,1,0] from [32.8,-31,116.8] to [39.2,-21,123.2] 0t7z-cvpg-314-xs5e-9qi2-@309q;1ohk3dk=x -30~-30 -52~-15 middle min0:-31.7 max0:-28.3,y -31~-31 -31~-31 near min:-31 min:-31,z 131~131 98~288.77 near min0:133.3 max1:123.2|rail_holes hole [0,1,0] from [-31.7,-31,133.3] to [-28.3,-17,136.7] 0t7z-ntwd-314-1zmi-vach-@t3dc|carriage_heads hole [0,1,0] from [-39.2,-31,116.8] to [-32.8,-21,123.2] 0t7z-bziv-314-r367-ro0n-@d6f3"
+ },
+ "partBox": [
+  [-52,-60,98],
+  [52,36,320]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10 s",
+ "clamps": [
+  {
+   "name": "Rail block 1",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["3.3 mm","48.7 mm"],
+    "z": ["116.5 mm","143.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 2",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["-48.7 mm","-3.3 mm"],
+    "z": ["116.5 mm","143.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 3",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["3.3 mm","48.7 mm"],
+    "z": ["176.5 mm","203.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 4",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["-48.7 mm","-3.3 mm"],
+    "z": ["176.5 mm","203.5 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Bearing screws",
+   "faces": [
+    "bearing_inserts hole [0,0,-1] from [-21.4,-40.9,262] to [-14.6,-34.1,272] 0t7z-m3x4-314-9k4b-@xayp",
+    "bearing_inserts hole [0,0,-1] from [14.6,-40.9,262] to [21.4,-34.1,272] 0t7z-s0yb-314-7zw2-@ohek"
+   ],
+   "force": [0,0,"400 N"],
+   "supports": false
+  },
+  {
+   "name": "Upper right Z carriage",
+   "faces": [
+    "tower flat [0,-1,0] from [15,-31,98] to [52,-31,288.77] 0t7z-s0yb-83-5lfl-@69vo"
+   ],
+   "spot": ["30 mm","-31 mm","178 mm"],
+   "force": [0,"266 N",0],
+   "supports": false
+  },
+  {
+   "name": "Upper left Z carriage",
+   "faces": [
+    "tower flat [0,-1,0] from [-52,-31,98] to [-15,-31,288.77] 0t7z-m3x4-83-rt5c-@69vo"
+   ],
+   "spot": ["-30 mm","-31 mm","178 mm"],
+   "force": [0,"266 N",0],
+   "supports": false
+  },
+  {
+   "name": "Lower right Z carriage",
+   "faces": [
+    "tower flat [0,-1,0] from [15,-31,98] to [52,-31,288.77] 0t7z-s0yb-83-5lfl-@69vo"
+   ],
+   "spot": ["30 mm","-31 mm","131 mm"],
+   "force": [0,"-266 N",0],
+   "supports": false
+  },
+  {
+   "name": "Lower left Z carriage",
+   "faces": [
+    "tower flat [0,-1,0] from [-52,-31,98] to [-15,-31,288.77] 0t7z-m3x4-83-rt5c-@69vo"
+   ],
+   "spot": ["-30 mm","-31 mm","131 mm"],
+   "force": [0,"-266 N",0],
+   "supports": false
+  }
+ ]
+}

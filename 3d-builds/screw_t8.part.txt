@@ -1,0 +1,12 @@
+partdown 3
+part "Lead screw T8 x 2" {
+  material "304 stainless"
+  color "#b9bec3"
+  bought
+  designation "T8 lead screw, 2 mm pitch, 2 mm lead, {length:mm} mm. Dec 29, 2026: with a brass nut, 150 mm $4.95, 400 mm $9.95, or 600 mm $14.95 to cut to 500, seen. https://www.zyltech.com/8mm-t8x2-trapezoidal-acme-lead-screw-w-brass-nut-pre-cut-lengths-150mm-2000mm/"
+  param length = 500 mm in 100..600 mm "Length"
+  sketch s on xy { rod = circle(d: 8 mm) }
+  rod = extrude(s, length)
+  ends = chamfer(edges(rod.top + rod.bottom), 0.8 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

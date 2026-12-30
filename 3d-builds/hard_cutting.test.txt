@@ -1,0 +1,81 @@
+{
+ "title": "Hard cutting",
+ "format": "5.162",
+ "target": 3,
+ "maxDeflection": "0.1 mm",
+ "body": "x_carriage",
+ "inputs": [
+  "60 N",
+  "spindle.y - x_carriage.y",
+  "x_carriage.thick"
+ ],
+ "partMaterial": "Rigid resin",
+ "madeFor": {
+  "loads": "source=d1agyh5n2166136261;axis=z;parts=067zc,7,1 0k7kk,1,0 20sud,1,0 2emno,9,2 2exv5,4,1 31nq7,4,0 4awaa,1,1 4v8hu,12,8 6tlm4,2,0 841f7,5,0 9pm1m,1,0 9s5ea,1,0 a7c5p,1,0 a7klp,1,0 bxnan,1,0 cie9w,4,0 czyni,12,0 dm20w,2,0 e6ex9,1,0 je5ej,1,0 kw3lj,2,0 kz8an,1,0 m9xfi,1,0 ow00m,2,0 p1bpw,4,0 pay9f,4,0 qusya,1,0 qzfe8,4,1 r769q,1,0 rfz6d,1,0 rrmd8,4,2 rzmfj,4,2 sg6q7,1,0 sgscn,1,0 stokl,1,0 t3b50,6,4 t9llz,1,0 tbq09,2,0 theqk,4,2 ui0ig,1,0 v46zz,4,0 v7n08,1,0 vdozg,1,0 wm1ue,1,0 wrbm8,1,0 xcg13,1,0 zdrxa,11,0;067zc:contact=-52,52,-24,24 -60,36,-51,-24 98,320,272,284;2emno:contact=-52,52,-52,-52,52,52 -60,36,0,0,36,36 98,320,120,180,140,200;2exv5:contact=-52,52,-21.1,21.1 -60,36,-58.6,-16.4 98,320,297,320;4awaa:contact=-52,52,-52,52 -60,36,-60,-25.5 98,320,122,226;4v8hu:contact=-52,52,-48.7,-48.7,-43.5,-43.5,3.3,3.3,16.5,16.5,-16.5,-16.5,-3.3,-3.3,43.5,43.5,48.7,48.7 -60,36,-44,-44,-44,-44,-13,-13,-13,-13,-34,-34,-34,-34,-3,-3,-3,-3 98,320,116.5,116.5,126.3,126.3,173.3,173.3,176.5,176.5,143.5,143.5,171.7,171.7,203.5,203.5,218.7,218.7;qzfe8:contact=-52,52,-9,9 -60,36,-46.5,-28.5 98,320,287,312;rrmd8:contact=-52,52,-30,28.3,-18.6,34.7 -60,36,-57,-11,-37,9 98,320,206.1,257.8,212.5,269.2;rzmfj:contact=-52,52,-52,-4,4,52 -60,36,-41.5,18.1,-33.5,26 98,320,146,156,164,296;t3b50:contact=-52,52,-52,-52,-36,24,-24,36,52,52 -60,36,-39,-39,-8,-8,-31,-31,0,0 98,320,100,100,124,184,136,196,250,250;theqk:contact=-52,52,-19,-11,-4,11 -60,36,-48.5,11,-26.5,33 98,320,149,206,171,221;4v8hu:material=440C stainless;60 N @  @ 60=60;spindle.y - x_carriage.y @ spindle.y:mm1:-39.90519 x_carriage.y:mm1:43.394 @ spindle.y-x_carriage.y=-83.29919;x_carriage.thick @ x_carriage.thick:mm1:18 @ x_carriage.thick=18;t3b50:layout=24000,101.4,26.7,-1.3,133,104,96,222;4awaa:layout=10800,0,0,-62.3,174,104,96,222;sg6q7:layout=14000,0,0,-100,220.5,104,96,222;making=1yylx8b;weighed=y9wq3p,1npjn1y vkik1y,qhhciq;#=968nm7",
+  "touches": "0=1;0:4v8hu=1;1=1;1:4v8hu=1;2=1;2:4v8hu=1;3=1;3:4v8hu=1;4=0.76;4:t3b50=0.39;4:4awaa=0.65",
+  "strength": "formed=",
+  "answer": "source=d1agyh5n2166136261;axis=z;solid=2054188455;strength=3614274847;up=[0,0,1];asked=2862354339;seconds=17",
+  "edges": "176rkk=x 3.3~48.7 -52~52 near min0:26.65 max1:17.7,z 116.5~143.5 98~320 near min2:132.1 max3:121.7|rail_nuts flat [0.87,0,0.5] from [26.65,-17,132.1] to [28.33,-13,135] 0t7z-tz67-115-hkmg-bzsb-@raou|carriage_holes hole [0,1,0] from [14.3,-21,118.3] to [17.7,-13,121.7] 0t7z-4ymn-314-fq3y-lj2e-@rmpx|rail_nuts flat [0,0,1] from [28.33,-17,132.1] to [31.67,-13,132.1] 0t7z-tz67-100-x5x4-6cyb-@vwrj|carriage_holes hole [0,1,0] from [34.3,-21,118.3] to [37.7,-13,121.7] 0t7z-cvpg-314-9qi2-xs5e-@ipt2;17ml8pu=x -48.7~-3.3 -52~52 near max0:-26.65 min1:-17.7,z 116.5~143.5 98~320 near min2:132.1 max3:121.7|rail_nuts flat [-0.87,0,0.5] from [-28.33,-17,132.1] to [-26.65,-13,135] 0t7z-ntwd-115-lsz9-5p4y-@k7f2|carriage_holes hole [0,1,0] from [-17.7,-21,118.3] to [-14.3,-13,121.7] 0t7z-geo3-314-nyfn-ol9n-@p6e8|rail_nuts flat [0,0,1] from [-31.67,-17,132.1] to [-28.33,-13,132.1] 0t7z-ntwd-100-gfep-ctwm-@1025|carriage_holes hole [0,1,0] from [-37.7,-21,118.3] to [-34.3,-13,121.7] 0t7z-bziv-314-ro0n-r367-@7mtj;11s1lhl=x 3.3~48.7 -52~52 near min0:26.65 max1:17.7,z 176.5~203.5 98~320 near min2:187.9 min3:198.3|rail_nuts flat [0.87,0,-0.5] from [26.65,-17,185] to [28.33,-13,187.9] 0t7z-ja0b-115-f9db-7lgu-@yhgr|carriage_holes hole [0,1,0] from [14.3,-21,198.3] to [17.7,-13,201.7] 0t7z-fufg-314-870g-voxz-@23tw|rail_nuts flat [0,0,-1] from [28.33,-17,187.9] to [31.67,-13,187.9] 0t7z-ja0b-100-jv55-ts4c-@5r7a|carriage_holes hole [0,1,0] from [34.3,-21,198.3] to [37.7,-13,201.7] 0t7z-moft-314-2bjw-jhuj-@e64b;1mb1c6f=x -48.7~-3.3 -52~52 near max0:-26.65 min1:-17.7,z 176.5~203.5 98~320 near min2:187.9 min3:198.3|rail_nuts flat [-0.87,0,-0.5] from [-28.33,-17,185] to [-26.65,-13,187.9] 0t7z-423l-115-a0a2-z5ir-@fcor|carriage_holes hole [0,1,0] from [-17.7,-21,198.3] to [-14.3,-13,201.7] 0t7z-keyg-314-w94m-dse1-@ifs5|rail_nuts flat [0,0,-1] from [-31.67,-17,187.9] to [-28.33,-13,187.9] 0t7z-423l-100-ukk9-neq4-@sakk|carriage_holes hole [0,1,0] from [-37.7,-21,198.3] to [-34.3,-13,201.7] 0t7z-hgkk-314-lhxp-tr82-@lghy;1c59h0w=x 0~0 -52~52 middle min0:15 min1:-15,y -100~-100 -31~-31 near min:-31 min:-31,z 71~71 98~288.77 near min:98 min:98|channel flat [-1,0,0] from [15,-31,98] to [15,-24,116.96] 0t7z-k4dz-100-b1eb-kvew-@20ax|channel flat [1,0,0] from [-15,-31,98] to [-15,-24,116.96] 0t7z-k4dz-100-a31m-4b05-@vbe8"
+ },
+ "partBox": [
+  [-52,-60,98],
+  [52,36,320]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "3600 s",
+ "clamps": [
+  {
+   "name": "Rail block 1",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["3.3 mm","48.7 mm"],
+    "z": ["116.5 mm","143.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 2",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["-48.7 mm","-3.3 mm"],
+    "z": ["116.5 mm","143.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 3",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["3.3 mm","48.7 mm"],
+    "z": ["176.5 mm","203.5 mm"]
+   }
+  },
+  {
+   "name": "Rail block 4",
+   "faces": [
+    "tower flat [0,1,0] from [-52,-13,98] to [52,-13,288.77] 0t7z-lpm3-63-@cva5"
+   ],
+   "between": {
+    "x": ["-48.7 mm","-3.3 mm"],
+    "z": ["176.5 mm","203.5 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Cutter",
+   "faces": [
+    "tower flat [0,-1,0] from [15,-31,98] to [52,-31,288.77] 0t7z-s0yb-83-5lfl-@69vo",
+    "tower flat [0,-1,0] from [-52,-31,98] to [-15,-31,288.77] 0t7z-m3x4-83-rt5c-@69vo"
+   ],
+   "through": [0,"-100 mm","71 mm"],
+   "force": ["42.4 N","42.4 N","30 N"],
+   "supports": false
+  }
+ ]
+}

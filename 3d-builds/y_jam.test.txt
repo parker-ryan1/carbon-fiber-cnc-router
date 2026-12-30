@@ -1,0 +1,59 @@
+{
+ "title": "Y drive jams",
+ "format": "5.162",
+ "target": 3,
+ "maxDeflection": "0.5 mm",
+ "body": "leg_right",
+ "inputs": [
+  "400 N",
+  "y_nut_right.z - y_carriage_right_back.z"
+ ],
+ "partMaterial": "Rigid resin",
+ "madeFor": {
+  "loads": "source=d1agyh5n2166136261;axis=z;parts=067zc,7,1 0k7kk,1,0 20sud,1,0 2emno,9,4 2exv5,4,1 31nq7,4,0 4awaa,1,0 4v8hu,12,2 6tlm4,2,0 841f7,5,0 9pm1m,1,0 9s5ea,1,0 a7c5p,1,0 a7klp,1,0 bxnan,1,0 cie9w,4,0 czyni,12,4 dm20w,2,0 e6ex9,1,0 je5ej,1,0 kw3lj,2,0 kz8an,1,0 m9xfi,1,0 ow00m,1,0 p1bpw,4,2 pay9f,4,0 qusya,1,0 qzfe8,4,1 r769q,1,0 rfz6d,1,0 rrmd8,4,1 rzmfj,4,2 sg6q7,1,0 sgscn,1,0 stokl,1,0 t3b50,6,3 t9llz,1,0 tbq09,2,0 theqk,4,1 ui0ig,1,0 v46zz,4,0 v7n08,1,0 vdozg,1,0 wm1ue,1,0 wrbm8,1,0 xcg13,1,0 yhpel,1,0 zdrxa,11,0;067zc:contact=170,242,170,176 -86,62,-2,46 30,216,146.5,173.5;2emno:contact=170,242,170,170,170,176,176,196,200,200 -86,62,-86,-10,0,0,10,40,40,62 30,216,30,30,120,180,60,60,140,200;2exv5:contact=170,242,187,242 -86,62,0.9,43.1 30,216,138.9,181.1;4v8hu:contact=170,242,172.5,172.5,199.5,199.5 -86,62,-67.7,-2.7,-22.3,42.7 30,216,63,63,73,73;czyni:contact=170,242,182,182,182,182,242,242,242,242 -86,62,5.8,5.8,25.8,25.8,14.3,14.3,34.3,34.3 30,216,125.8,125.8,185.8,185.8,134.2,134.2,194.2,194.2;p1bpw:contact=170,242,239,239,242,242 -86,62,0,0,40,40 30,216,122,182,138,198;qzfe8:contact=170,242,177,202 -86,62,13,31 30,216,151,169;rrmd8:contact=170,242,221,241 -86,62,-86,-75 30,216,79.1,85.5;rzmfj:contact=170,242,170,216.2,186,224 -86,62,-86,18.1,26,62 30,216,40,156,48,164;t3b50:contact=170,242,170,170,180,192,200,200 -86,62,-86,-8,-8,0,0,62 30,216,60,124,184,68,136,196;theqk:contact=170,242,209,231 -86,62,-45,-30 30,216,33,55;4v8hu:material=440C stainless;400 N @  @ 400=400;y_nut_right.z - y_carriage_right_back.z @ y_nut_right.z:mm1:44 y_carriage_right_back.z:mm1:68.75623 @ y_nut_right.z-y_carriage_right_back.z=-24.75623;4v8hu:layout=14700,101.2,-26.7,-19.8,133.5,72,148,186;theqk:layout=1940,158.4,-22.9,-22.6,115.4,72,148,186;making=1yylx8b;weighed=2w74km,1z0r8wh 3l63s4,1o5yncp;#=1h78pk4",
+  "touches": "0=1;0:4v8hu=1;1=1;1:4v8hu=1;2=0.3;2:theqk=0.3",
+  "strength": "formed=",
+  "answer": "source=d1agyh5n2166136261;axis=z;solid=4248701367;strength=3828225039;up=[0,0,1];asked=3088499917;seconds=25",
+  "edges": "53zf2x=x 172.5~199.5 170~242 middle min0:194.3 max1:177.7,y -67.7~-22.3 -75~62 middle min0:-36.7 max2:-53.3|rail_screws hole [0,0,-1] from [194.3,-36.7,73] to [197.7,-33.3,80] 0t7z-ns0o-314-0rx4-qls9-@41eq|rail_screws hole [0,0,-1] from [174.3,-36.7,73] to [177.7,-33.3,80] 0t7z-9zj8-314-klr8-3t3h-@sfkh|rail_screws hole [0,0,-1] from [194.3,-56.7,73] to [197.7,-53.3,80] 0t7z-6bge-314-3t3h-klr8-@8gx8;1t98ckf=x 172.5~199.5 170~242 middle min0:194.3 max1:177.7,y -2.7~42.7 -75~62 middle min0:28.3 max2:11.7|rail_screws hole [0,0,-1] from [194.3,28.3,73] to [197.7,31.7,80] 0t7z-ukzo-314-8hoh-n4s1-@cg1a|rail_screws hole [0,0,-1] from [174.3,28.3,73] to [177.7,31.7,80] 0t7z-zgqg-314-tdrp-eqo5-@fb65|rail_screws hole [0,0,-1] from [194.3,8.3,73] to [197.7,11.7,80] 0t7z-lawa-314-tdrp-eqo5-@g8nc;1tf8zmw=x 220~220 203~242 middle min0:214.8 max0:225.2,y -40~-40 -40~-40 near min:-40 min:-40,z 44~44 30~73 middle min0:38.8 max0:49.2|nut_body hole [0,1,0] from [214.8,-40,38.8] to [225.2,-28,49.2] 0t7z-lpm3-314-@vero"
+ },
+ "partBox": [
+  [170,-86,30],
+  [242,62,216]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "10 s",
+ "clamps": [
+  {
+   "name": "Front rail block",
+   "faces": [
+    "foot flat [0,0,-1] from [170,-75,73] to [242,62,73] 0t7z-lpm3-76-@oor3"
+   ],
+   "between": {
+    "x": ["172.5 mm","199.5 mm"],
+    "y": ["-67.7 mm","-22.3 mm"]
+   }
+  },
+  {
+   "name": "Back rail block",
+   "faces": [
+    "foot flat [0,0,-1] from [170,-75,73] to [242,62,73] 0t7z-lpm3-76-@oor3"
+   ],
+   "between": {
+    "x": ["172.5 mm","199.5 mm"],
+    "y": ["-2.7 mm","42.7 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Y nut",
+   "faces": [
+    "skirt flat [0,-1,0] from [203,-40,30] to [242,-40,73] 0t7z-lpm3-93-@znk6"
+   ],
+   "through": ["220 mm","-40 mm","44 mm"],
+   "force": [0,"400 N",0],
+   "supports": false
+  }
+ ]
+}

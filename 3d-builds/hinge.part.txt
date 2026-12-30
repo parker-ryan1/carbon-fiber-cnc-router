@@ -1,0 +1,15 @@
+partdown 3
+part "Steel hinge" {
+  material "304 stainless"
+  color "#aab0b5"
+  bought
+  designation "Stainless butt hinge leaf, 2 x 2 in (51 mm) open, 1.5 mm thick. Holes 16.5 mm from the pin, drilled by you. Two hinges, four leaves. Dec 29, 2026: HardwareSource 596502, 2 x 2 in, 304 stainless, 1.5 mm leaf, $3.96, seen. https://www.hardwaresource.com/products/stainless-steel-utility-hinge"
+  param half: count = 0 in 0..1 "Which leaf"
+  // rough: a plain leaf hinge
+  // why: 16.5 from the pin puts the screws in the middle of the post, with the door out on its foam
+  sketch leaf_plan on xy { outline = rect(24.4 mm, 50.8 mm, center: [13.2 mm, 0], corner: 2 mm) - rect(5 mm, 25.8 mm, center: [1 mm, [12.7 mm, -12.7 mm][half]]) - circle(d: 5.3 mm, center: [16.5 mm, 15 mm]) - circle(d: 5.3 mm, center: [16.5 mm, -15 mm]) }
+  leaf = extrude(leaf_plan, 1.5 mm)
+  sketch knuckle_plan on xz([25 mm, 0][half]) { pin = circle(d: 5 mm, center: [0, 1.5 mm]) }
+  knuckle = extrude(knuckle_plan, 24.8 mm, down: true)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

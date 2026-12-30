@@ -1,0 +1,23 @@
+partdown 3
+part "Spindle clamp cap" {
+  material "6061-T6"
+  color "#b4b9bf"
+  // why: metal, since resin under the clamp screws creeps, and softens if the spindle overheats
+  made by machine
+  or made by print(process: "SLA"), material "Rigid resin" (density: 1200 kg/m3), warning "Resin creeps under the clamp screws, and softens if the spindle runs hot"
+  param spindle_d = 65 mm in 60..80 mm "Spindle diameter"
+  // Front half of the clamp, as tall as the back half so it grips evenly
+  sketch cap_plan on xy(127 mm) {
+    ears = rect(104 mm, 17 mm, center: [0, -109.5 mm], corner: 4 mm)
+    arch = circle(d: spindle_d + 21 mm, center: [0, -100 mm]) - rect(110 mm, 60 mm, center: [0, -71 mm])
+    bore = circle(d: spindle_d + 0.05 mm, center: [0, -100 mm])
+    outline = round(ears + arch, 3 mm) - bore
+  }
+  cap = extrude(cap_plan, 74 mm)
+  sketch pinch_plan on xz(150 mm) { holes = repeat(circle(d: 5.4 mm), at: [[-44 mm, 147.5 mm], [44 mm, 147.5 mm], [-44 mm, 191 mm], [44 mm, 191 mm]]) }
+  pinch_holes = cut(pinch_plan, depth: 60 mm)
+  // Flat seats for the screw heads and washers
+  sketch seat_plan on xz(150 mm) { seats = repeat(circle(d: 11 mm), at: [[-44 mm, 147.5 mm], [44 mm, 147.5 mm], [-44 mm, 191 mm], [44 mm, 191 mm]]) }
+  seats = cut(seat_plan, depth: 33 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

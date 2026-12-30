@@ -1,0 +1,13 @@
+partdown 3
+part "Sealed micro switch" {
+  material "ABS"
+  color "#3b6ea5"
+  bought
+  designation "Sealed micro switch, 20 x 6.4 x 10.2 mm body, holes 9.5 mm apart. Dec 29, 2026: Omron D2SW-3HS, $4.03, seen. https://www.digikey.com/product-detail/en/D2SW-3HS/SW228-ND/59658"
+  sketch s on xy { outline = rect(20 mm, 6.4 mm) }
+  body = extrude(s, 10.2 mm)
+  sketch p on body.top { plunger = circle(d: 2.6 mm, center: [3 mm, 0]) }
+  plunger = extrude(p, 1.2 mm)
+  screws = hole(body.front, at: [[-4.75 mm, 2.9 mm], [4.75 mm, 2.9 mm]], d: 2.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Filtered fan vent" {
+  material "ABS"
+  color "#4a5058"
+  mass 600 g
+  bought
+  designation "Filter fan, IP54, 24 V DC, 50 m3/h or more, about 150 mm cover for a 124 mm square cutout, blowing in. Dec 29, 2026: Fandis FF12D24UN, 27 CFM (about 46 m3/h), $95.00, seen. https://www.automationdirect.com/pn/FF12D24UN"
+  // Cover only. The unit reaches about 65 mm into the box
+  sketch c on xy { cover = rect(150 mm, 150 mm, corner: 5 mm) }
+  cover = extrude(c, 12 mm)
+  sketch l on xy(12 mm) { louvers = repeat(rect(112 mm, 5 mm), at: row(from: [0, -47 mm], to: [0, 47 mm], count: 8)) }
+  louvers = cut(l, depth: 6 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

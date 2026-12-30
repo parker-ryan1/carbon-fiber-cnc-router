@@ -1,0 +1,12 @@
+partdown 3
+part "Clamp strap" {
+  material "6061-T6"
+  color "#c3c7cb"
+  made by saw then drill
+  or made by laser, material "304 stainless"
+  // Spreads the bolt load so the resin under it creeps less
+  sketch s on xy { outline = rect(40 mm, 16 mm, corner: 3 mm) }
+  strap = extrude(s, 3 mm)
+  holes = hole(strap.top, at: [[-10 mm, 0], [10 mm, 0]], d: 5.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

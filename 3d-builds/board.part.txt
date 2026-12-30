@@ -1,0 +1,11 @@
+partdown 3
+part "Cutting board, PVC 1/2 inch" {
+  material "Expanded PVC" (density: 600 kg/m3)
+  color "#f1f1ec"
+  made by saw
+  bought
+  designation "Expanded PVC sheet 1/2 inch, 292 x 420 mm. Dec 29, 2026: White PVC sheet 1/2 x 12 x 24 in, cut down, $37.25, seen. https://www.usplastic.com/catalog/item.aspx?itemid=137110"
+  sketch s on xy { outline = rect(292 mm, 420 mm, corner: 12 mm) }
+  board = extrude(s, 12.7 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

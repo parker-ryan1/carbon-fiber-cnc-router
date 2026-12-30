@@ -1,0 +1,14 @@
+partdown 3
+part "Filtered outlet vent" {
+  material "ABS"
+  color "#4a5058"
+  mass 150 g
+  bought
+  designation "Outlet filter, IP54, about 117 mm cover for a 92 mm square cutout. Dec 29, 2026: Fandis FF08Z, $25.00, seen. https://www.automationdirect.com/pn/FF08Z"
+  // Cover only. The unit reaches about 60 mm into the box
+  sketch c on xy { cover = rect(116 mm, 116 mm, corner: 5 mm) }
+  cover = extrude(c, 12 mm)
+  sketch l on xy(12 mm) { louvers = repeat(rect(88 mm, 5 mm), at: row(from: [0, -37 mm], to: [0, 37 mm], count: 8)) }
+  louvers = cut(l, depth: 6 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

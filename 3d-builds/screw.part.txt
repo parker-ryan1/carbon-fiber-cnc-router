@@ -1,0 +1,14 @@
+partdown 3
+part "Socket head screw" {
+  material "304 stainless"
+  color "#84898f"
+  bought
+  designation "ISO 4762 M{d:mm} x {length:mm}, stainless. Dec 29, 2026: M5 x 35 $0.48 and M5 x 60 $0.72 each, seen. https://boltsandnuts.com/products/m5-0-8x35-stainless-steel-a2-alloy-socket-head-cap-screws"
+  param d = 5 mm in 3..6 mm "Thread size"
+  param length = 60 mm in 6..80 mm "Length"
+  sketch h on xy { head = circle(d: 1.6 * d + 0.5 mm) - ngon(6, across: 0.8 * d) }
+  head = extrude(h, d)
+  sketch s on xy { shank = circle(d: d) }
+  shank = extrude(s, length, down: true)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

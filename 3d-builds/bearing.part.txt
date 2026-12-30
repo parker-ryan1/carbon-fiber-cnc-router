@@ -1,0 +1,18 @@
+partdown 3
+part "Flange bearing KFL08" {
+  material "360 brass"
+  color "#a9adb2"
+  mass 40 g
+  bought
+  designation "KFL08 flange bearing, 8 mm bore, holes 36 mm apart, not 37. Dec 29, 2026: KFL08 flange bearing, 4, $6.71 per 4, seen. https://www.motedis-usa.com/en/Flange-Bearing-8mm-die-cast-KFL08"
+  // Back face on z = 0
+  sketch f on xy { plate = polygon([[-24 mm, -2 mm], [-20 mm, -6 mm], [-6 mm, -13.5 mm], [6 mm, -13.5 mm], [20 mm, -6 mm], [24 mm, -2 mm], [24 mm, 2 mm], [20 mm, 6 mm], [6 mm, 13.5 mm], [-6 mm, 13.5 mm], [-20 mm, 6 mm], [-24 mm, 2 mm]], corner: 3 mm) }
+  plate = extrude(f, 5 mm)
+  sketch h on plate.top { hub = circle(d: 24 mm) }
+  hub = extrude(h, 3 mm)
+  sketch c on hub.top { collar = circle(d: 14 mm) }
+  collar = extrude(c, 4 mm)
+  bore = hole(collar.top, at: [0, 0], d: 8.1 mm)
+  screws = hole(plate.top, at: [[-18 mm, 0], [18 mm, 0]], d: 5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

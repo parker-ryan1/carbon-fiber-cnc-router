@@ -1,0 +1,19 @@
+partdown 3
+part "Half-size sheet pan" {
+  material "3003 aluminum" (density: 2730 kg/m3)
+  color "#d9dcde"
+  bought
+  designation "Half-size aluminum baking sheet, 18 x 13 x 1 1/8 inch. Dec 29, 2026: Baker's Lane 18 gauge half-size pan, $7.99, seen. https://www.webstaurantstore.com/bakers-lane-half-size-18-gauge-13-x-18-wire-in-rim-aluminum-bun-sheet-pan/176BUNHALF18.html"
+  param wall = 1 mm in 0.6..1.5 mm "Metal thickness"
+  param rise = 28.6 mm in 24..30 mm "Pan height, floor to rim top"
+  // rough: the floor size and the wall slope vary by brand
+  sketch low on xy { outline = rect(306 mm, 433 mm, corner: 18 mm) }
+  sketch high on xy(rise) { outline = rect(322 mm, 449 mm, corner: 24 mm) }
+  tub = loft([low, high])
+  sketch low_in on xy(1 mm) { outline = rect(304.5 mm, 431.5 mm, corner: 17 mm) }
+  sketch high_in on xy(rise + 0.6 mm) { outline = rect(320.3 mm, 447.3 mm, corner: 23 mm) }
+  hollow = cut(loft: [low_in, high_in])
+  sketch rim_plan on xy(rise - 3 mm) { rim = rect(330 mm, 457 mm, corner: 28 mm) - rect(319.5 mm, 446.5 mm, corner: 23 mm) }
+  rim = extrude(rim_plan, 3 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

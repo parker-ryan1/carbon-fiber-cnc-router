@@ -1,0 +1,14 @@
+partdown 3
+part "Door unlock button" {
+  material "ABS"
+  color "#2f5fb4"
+  bought
+  designation "22 mm flush push button, blue, normally open. Dec 29, 2026: GCX3104 blue, 1 NO, $5.75, seen. https://www.automationdirect.com/pn/GCX3104"
+  // Drawn from the front of its box outward
+  sketch c on xy { collar = circle(d: 29 mm) }
+  collar = extrude(c, 6 mm)
+  sketch m on collar.top { cap = circle(d: 20 mm) }
+  cap = extrude(m, 1 mm)
+  color cap "#4f86dd"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

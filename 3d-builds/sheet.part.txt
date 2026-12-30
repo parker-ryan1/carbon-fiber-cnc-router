@@ -1,0 +1,23 @@
+partdown 3
+part "Clear panel, polycarbonate" {
+  material "Polycarbonate" (density: 1200 kg/m3, modulus: 2350 MPa, yield: 60 MPa)
+  color "#cfe3ea"
+  made by saw then drill
+  bought
+  designation "Polycarbonate sheet 3 mm, {width:mm} x {height:mm} mm. Dec 29, 2026: 1/8 inch, cut to size, about $9.72 per square foot, estimate. https://plastic-depot.com/product/1-8-thick-polycarbonate-clear/"
+  param width = 540 mm in 100..700 mm "Width"
+  param height = 400 mm in 100..700 mm "Height"
+  param across: count = 6 in 2..8 "Screws along the top and bottom"
+  param up: count = 4 in 2..8 "Screws up each side"
+  param port = 0 mm in 0..200 mm "Opening for hoses and cables, width"
+  param port_h = 0 mm in 0..200 mm "Opening, height"
+  param port_x = 160 mm in -250..250 mm "Opening, across"
+  param port_y = 280 mm in 0..400 mm "Opening, up"
+  sketch s on xy { outline = rect(width, height, center: [0, height / 2], corner: 4 mm) - rect(port + 0.05 mm, port_h + 0.05 mm, center: [port_x, port_y], corner: port / 20) }
+  panel = extrude(s, 3 mm)
+  // M5 button screws into the slots of the bars, 10 in from the edge
+  // why: no more than 130 mm apart, so that an edge is hard to pry open
+  screws = hole(panel.top, at: grid(center: [0, height / 2], count: [across, 2], step: [(width - 20 mm) / (across - 1), height - 20 mm]), d: 5.5 mm)
+  side_screws = hole(panel.top, at: grid(center: [0, height / 2], count: [2, up - 2], step: [width - 20 mm, (height - 20 mm) / (up - 1)]), d: 5.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,17 @@
+partdown 3
+part "Door handle" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  sketch grip_plan on yz { outline = path([0, -58 mm], line([-28 mm, -42 mm]), arc([-28 mm, 42 mm], through: [-36 mm, 0]), line([0, 58 mm]), line([0, 34 mm]), line([-14 mm, 28 mm]), arc([-14 mm, -28 mm], through: [-21 mm, 0]), line([0, -34 mm])) }
+  grip = extrude(grip_plan, 24 mm, both: true)
+  soft = fillet(edges(grip.right + grip.left, grip.sides), 3 mm)
+  // Two M5 screws from the front, into the rivet nuts of the door's steel frame
+  sketch screw_plan on xz(45 mm) { screws = circle(d: 5.5 mm, center: [0, 46 mm]) + circle(d: 5.5 mm, center: [0, -46 mm]) }
+  screws = cut(screw_plan, depth: 50 mm)
+  sketch head_plan on xz(45 mm) { heads = circle(d: 10.5 mm, center: [0, 46 mm]) + circle(d: 10.5 mm, center: [0, -46 mm]) }
+  heads = cut(head_plan, depth: 37 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

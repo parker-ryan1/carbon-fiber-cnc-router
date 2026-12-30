@@ -1,0 +1,67 @@
+{
+ "title": "Pull at top corner",
+ "format": "5.162",
+ "target": 2,
+ "maxDeflection": "6 mm",
+ "body": "door_frame",
+ "inputs": [
+  "100 N",
+  "door_frame.tube",
+  "door_frame.wall",
+  "door_lock.z",
+  "latch_low.z"
+ ],
+ "partMaterial": "Mild steel",
+ "madeFor": {
+  "loads": "source=d1agyh5n2166136261;axis=z;parts=067zc,7,0 0k7kk,1,1 20sud,1,1 2emno,9,0 2exv5,4,0 31nq7,4,4 4awaa,1,0 4v8hu,12,0 6tlm4,2,0 841f7,5,0 9s5ea,1,0 a7c5p,1,0 a7klp,1,0 bxnan,1,1 cie9w,4,0 czyni,12,0 dm20w,2,0 e6ex9,1,0 je5ej,1,0 kw3lj,2,0 kz8an,1,0 m9xfi,1,0 ow00m,2,0 p1bpw,4,0 pay9f,4,0 qusya,1,0 qzfe8,4,0 r769q,1,1 rfz6d,1,0 rrmd8,4,0 rzmfj,4,0 sg6q7,1,0 sgscn,1,0 stokl,1,0 t3b50,6,0 t9llz,1,0 tbq09,2,0 theqk,4,0 ui0ig,1,0 v46zz,4,0 v7n08,1,0 vdozg,1,0 wm1ue,1,0 wrbm8,1,0 xcg13,1,0 yhpel,1,0 zdrxa,11,0;0k7kk:contact=-282,324,-278,278 0,356,0,356 3,28,3,3;20sud:contact=-282,324,293,318 0,356,145,171 3,28,3,3;31nq7:contact=-282,324,-282,-282,-282,-282,-282,-282,-281.8,-281.8 0,356,27.6,27.6,265.6,265.6,78.4,78.4,316.4,316.4 3,28,3,3,3,3,9.2,9.2,28,28;bxnan:contact=-282,324,253.5,277.5 0,356,120,236 3,28,28,28;r769q:contact=-282,324,-278,278 0,356,0,356 3,28,3,3;31nq7:material=304 stainless;20sud:material=304 stainless;100 N @  @ 100=100;door_frame.tube @ door_frame.tube:mm1:25 @ door_frame.tube=25;door_frame.wall @ door_frame.wall:mm1:2 @ door_frame.wall=2;door_lock.z @ door_lock.z:mm1:220 @ door_lock.z=220;latch_low.z @ latch_low.z:mm1:110 @ latch_low.z=110;dm20w:layout=4060,120,-381.9,168,-564.2,606,356,25;wrbm8:layout=5080,0,-407.6,158,-577,606,356,25;making=1yylx8b;weighed=16gz9og,3xya6z 1ezu4ar,qhhciq;#=1rnkvch",
+  "touches": "0=1;0:31nq7=1;1=1;1:31nq7=1;2=0.69;2:20sud=0.69;3=0",
+  "strength": "formed=weld;settings=1o5yncp;layers=;figures=994234074;yield=250",
+  "answer": "source=d1agyh5n2166136261;axis=z;solid=3521951234;strength=4196522123;up=[0,1,0];asked=1086267372;seconds=23",
+  "edges": "i2jutw=y 28~78 2~354 middle max0:41.5 min1:64.5,z 8~26 3~28 middle max:28 min:3|hinge_nuts hole [-1,0,0] from [-282,34.5,17.5] to [-280,41.5,24.5] 0t7z-lbb2-90-w7d9-0hq3-@g0gs|hinge_nuts hole [-1,0,0] from [-282,64.5,17.5] to [-280,71.5,24.5] 0t7z-nbtd-90-lqk2-0hq3-@u8ib;vjbs2x=y 266~316 2~354 middle max0:279.5 min1:302.5,z 8~26 3~28 middle max:28 min:3|hinge_nuts hole [-1,0,0] from [-282,272.5,17.5] to [-280,279.5,24.5] 0t7z-bkrc-90-d4m0-w7d9-@5pn6|hinge_nuts hole [-1,0,0] from [-282,302.5,17.5] to [-280,309.5,24.5] 0t7z-u0wb-90-0hq3-w7d9-@2vcx;ri8e2g=x 265.5~265.5 -282~278 middle max:278 min0:253,y 346~346 0~356 near max:356 min1:331,z 28~28 28~28 near min:28 min:28|ring flat [-1,0,0] from [253,25,3] to [253,331,28] 0t7z-s0yb-100-3if5-@cof0|ring flat [0,-1,0] from [-257,331,3] to [253,331,28] 0t7z-o4ff-100-02ro-@18lz"
+ },
+ "partBox": [
+  [-282,0,3],
+  [324,356,28]
+ ],
+ "partUp": [0,1,0],
+ "down": [0,-1,0],
+ "clamps": [
+  {
+   "name": "Low hinge",
+   "faces": [
+    "ring flat [-1,0,0] from [-282,2,3] to [-282,354,28] 0t7z-m3x4-98-m7ao-@gt0o"
+   ],
+   "between": {
+    "y": ["28 mm","78 mm"],
+    "z": ["8 mm","26 mm"]
+   }
+  },
+  {
+   "name": "High hinge",
+   "faces": [
+    "ring flat [-1,0,0] from [-282,2,3] to [-282,354,28] 0t7z-m3x4-98-m7ao-@gt0o"
+   ],
+   "between": {
+    "y": ["266 mm","316 mm"],
+    "z": ["8 mm","26 mm"]
+   }
+  },
+  {
+   "name": "Lock key",
+   "faces": [
+    "key_holes hole [0,0,-1] from [303.85,148.35,3] to [307.15,151.65,8] 0t7z-m3x4-314-3qef-@rdos",
+    "key_holes hole [0,0,-1] from [303.85,164.35,3] to [307.15,167.65,8] 0t7z-o4ff-314-ujou-@ea1f"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pull at high corner",
+   "faces": [
+    "ring flat [0,0,1] from [-282,0,28] to [278,356,28] 0t7z-lpm3-22-@ou4s"
+   ],
+   "spot": ["265.5 mm","346 mm","28 mm"],
+   "force": [0,0,"100 N"]
+  }
+ ]
+}

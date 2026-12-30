@@ -1,0 +1,14 @@
+partdown 3
+part "Emergency stop button" {
+  material "ABS"
+  color "#d02a22"
+  bought
+  designation "22 mm latching emergency stop button, normally closed. Dec 29, 2026: GCX1131, twist to release, 1 NC, $17.50, seen. https://www.automationdirect.com/pn/GCX1131"
+  sketch c on xy { collar = circle(d: 29 mm) }
+  collar = extrude(c, 6 mm)
+  sketch m on collar.top { mushroom = circle(d: 38 mm) }
+  mushroom = extrude(m, 14 mm)
+  soft = fillet(edges(mushroom.top, mushroom.sides), 4 mm)
+  color collar "#e8c43a"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,20 @@
+partdown 3
+part "Stepper motor NEMA 17" {
+  material "1018 steel"
+  color "#4a5058"
+  mass 290 g
+  bought
+  designation "NEMA 17 stepper, 40 mm long, 5 mm shaft, 0.4 Nm or more. Dec 29, 2026: StepperOnline 17HS16-2004S1, $9.13, seen. https://www.omc-stepperonline.com/nema-17-bipolar-45ncm-64oz-in-2a-42x42x40mm-4-wires-w-1m-cable-connector-17hs16-2004s1"
+  // Front face on z = 0, shaft up
+  sketch b on xy { outline = polygon([[-21.15 mm, -17 mm], [-17 mm, -21.15 mm], [17 mm, -21.15 mm], [21.15 mm, -17 mm], [21.15 mm, 17 mm], [17 mm, 21.15 mm], [-17 mm, 21.15 mm], [-21.15 mm, 17 mm]]) }
+  body = extrude(b, 40 mm, down: true)
+  sketch waist on xy(-10 mm) { ring = rect(50 mm, 50 mm) - rect(41.3 mm, 41.3 mm, corner: 5 mm) }
+  laminations = cut(waist, depth: 21 mm)
+  sketch p on body.top { pilot = circle(d: 22 mm) }
+  pilot = extrude(p, 2 mm)
+  sketch s on pilot.top { shaft = circle(d: 5 mm) }
+  shaft = extrude(s, 21 mm)
+  taps = hole(body.top, at: grid(center: [0, 0], count: [2, 2], step: [31 mm, 31 mm]), thread: "M3", depth: 4.5 mm)
+  color laminations "#9aa0a6"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

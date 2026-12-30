@@ -1,0 +1,17 @@
+partdown 3
+part "Aluminum bar 20 x 40" {
+  material "6061-T6"
+  color "#c3c7cb"
+  made by saw then drill then thread
+  bought
+  designation "2040 T-slot extrusion, 6 mm slot, {length:mm} mm. Dec 29, 2026: 400 mm $10.14, or 600 mm $13.74 to cut down, seen. https://www.zyltech.com/2040-t-slot-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/"
+  param length = 400 mm in 50..1000 mm "Cut length"
+  // The profile: six T-slots, a hollow middle and two bores that take M5 threads
+  sketch profile on xy {
+    mouth = polygon([[-3.1 mm, 10.1 mm], [-3.1 mm, 8.2 mm], [-5.5 mm, 8.2 mm], [-5.5 mm, 6.6 mm], [-2.9 mm, 4 mm], [2.9 mm, 4 mm], [5.5 mm, 6.6 mm], [5.5 mm, 8.2 mm], [3.1 mm, 8.2 mm], [3.1 mm, 10.1 mm]])
+    upper = move(mouth + turn(mouth, 90 deg) + turn(mouth, -90 deg) + circle(d: 4.2 mm), by: [0, 10 mm])
+    outline = rect(20 mm, 40 mm, corner: 1 mm) - upper - mirror(upper, across: x) - rect(11 mm, 7 mm, corner: 1 mm)
+  }
+  bar = extrude(profile, length)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

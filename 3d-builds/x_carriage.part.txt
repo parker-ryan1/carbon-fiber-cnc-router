@@ -1,0 +1,72 @@
+partdown 3
+part "X carriage and Z motor tower" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#e6e1d6"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  param thick = 18 mm in 14..24 mm "Plate thickness"
+  // Rides on the two X rails behind it and carries the two Z rails in front
+  sketch plate_plan on xz(13 mm) { outline = rect(104 mm, 154 mm, center: [0, 175 mm], corner: 6 mm) }
+  plate = extrude(plate_plan, thick)
+  // Holds the Z bearing and the Z motor above the slide
+  sketch tower_plan on xz(13 mm) { outline = rect(76 mm, 80 mm, center: [0, 280 mm], corner: 6 mm) }
+  tower = extrude(tower_plan, thick)
+  sketch shelf_plan on yz { outline = polygon([[-25 mm, 260 mm], [-60 mm, 260 mm], [-60 mm, 320 mm], [-25 mm, 320 mm]], corner: [0, 5 mm, 5 mm, 0]) }
+  shelf = extrude(shelf_plan, 76 mm, both: true)
+  // Shoulders carry the tower's load down into the plate
+  sketch shoulder_plan on xz(13 mm) { outline = polygon([[-52 mm, 236 mm], [52 mm, 236 mm], [52 mm, 248 mm], [38 mm, 290 mm], [-38 mm, 290 mm], [-52 mm, 248 mm]], corner: 4 mm) }
+  shoulders = extrude(shoulder_plan, thick)
+  // why: stiffens the tower behind, so that a spindle crash bends it less. The low part stays clear of the X switch, beam and legs
+  sketch spine_plan on xz(16 mm) { outline = rect(76 mm, 92 mm, center: [0, 274 mm], corner: [0, 0, 6 mm, 6 mm]) + rect(36 mm, 26 mm, center: [8 mm, 218.5 mm]) }
+  spine = extrude(spine_plan, 24 mm, down: true)
+  // Room for the coupler, open to the front so its screws can be reached
+  sketch window_plan on xz(70 mm) { opening = rect(52 mm, 39 mm, center: [0, 291.5 mm], corner: [0, 0, 4 mm, 4 mm]) }
+  window = cut(window_plan, depth: 48 mm)
+  // Reaches between the gantry beams to hold the X screw nut
+  sketch boss_plan on yz { outline = rect(51 mm, 31 mm, center: [10.5 mm, 160 mm], corner: 4 mm) }
+  boss = extrude(boss_plan, 28 mm, both: true)
+  // Clearance for the Z screw and its nut
+  sketch channel_plan on xz(32 mm) { slot = rect(30 mm, 164 mm, center: [0, 178 mm]) }
+  channel = cut(channel_plan, depth: 8 mm)
+  sketch z_screw_plan on xy(325 mm) { bore = circle(d: 23 mm, center: [0, -37.5 mm]) }
+  motor_pilot = cut(z_screw_plan, depth: 20 mm)
+  sketch z_bore_plan on xy(275 mm) { bore = circle(d: 11 mm, center: [0, -37.5 mm]) }
+  z_screw_hole = cut(z_bore_plan, depth: 20 mm)
+  // Four M3 screws go up into the motor from inside the window
+  motor_screws = hole(shelf.top, at: grid(center: [0, -37.5 mm], count: [2, 2], step: [31 mm, 31 mm]), d: 3.4 mm, depth: 9 mm)
+  // why: the two rear screws sit on the window's back wall, so their heads and the hex key need these pockets
+  sketch head_room_plan on xy(311 mm) { pockets = rect(7 mm, 8 mm, center: [-15.5 mm, -22.4 mm], corner: 1 mm) + rect(7 mm, 8 mm, center: [15.5 mm, -22.4 mm], corner: 1 mm) }
+  head_room = cut(head_room_plan, depth: 24 mm)
+  // Brass inserts for the Z bearing's two M5 screws
+  sketch insert_plan on xy(272 mm) { inserts = circle(d: 6.8 mm, center: [-18 mm, -37.5 mm]) + circle(d: 6.8 mm, center: [18 mm, -37.5 mm]) }
+  bearing_inserts = cut(insert_plan, depth: 10 mm)
+  // X nut: body bore and four M3 screws right through
+  sketch nut_plan on yz(30 mm) { holes = move(circle(d: 9 mm) + repeat(circle(d: 3.4 mm), at: ring(center: [0, 0], d: 16 mm, count: 4, start: 45 deg)), by: [22 mm, 160 mm]) }
+  nut_holes = cut(nut_plan, depth: 60 mm)
+  sketch nut_body_plan on yz(-3.5 mm) { body = circle(d: 10.4 mm, center: [22 mm, 160 mm]) }
+  nut_body = cut(nut_body_plan, depth: 20 mm)
+  // Sixteen M3 screws hold the X rail carriages, with their heads sunk under the Z rails
+  let x_taps = [[-36 mm, 120 mm], [-16 mm, 120 mm], [16 mm, 120 mm], [36 mm, 120 mm], [-36 mm, 140 mm], [-16 mm, 140 mm], [16 mm, 140 mm], [36 mm, 140 mm], [-36 mm, 180 mm], [-16 mm, 180 mm], [16 mm, 180 mm], [36 mm, 180 mm], [-36 mm, 200 mm], [-16 mm, 200 mm], [16 mm, 200 mm], [36 mm, 200 mm]]
+  sketch carriage_hole_plan on xz(40 mm) { holes = repeat(circle(d: 3.4 mm), at: x_taps) }
+  carriage_holes = cut(carriage_hole_plan, depth: 28 mm)
+  sketch carriage_head_plan on xz(40 mm) { heads = repeat(circle(d: 6.4 mm), at: x_taps) }
+  carriage_heads = cut(carriage_head_plan, depth: 19 mm)
+  // Twelve M3 screws hold the Z rails, with nuts sunk in the back
+  let z_taps = row(from: [30 mm, 110 mm], to: [30 mm, 235 mm], count: 6)
+  sketch rail_hole_plan on xz(40 mm) { holes = repeat(circle(d: 3.4 mm), at: mirrored(z_taps, across: y)) }
+  rail_holes = cut(rail_hole_plan, depth: 28 mm)
+  sketch rail_nut_plan on xz(17 mm) { nuts = repeat(ngon(6, across: 5.8 mm), at: mirrored(z_taps, across: y)) }
+  rail_nuts = cut(rail_nut_plan, depth: 5 mm)
+  // Shelf for the X homing switch, which meets the left leg
+  sketch x_switch_plan on xy(212.6 mm) { shelf = rect(16 mm, 24 mm, center: [-20 mm, -3 mm], corner: 1.5 mm) }
+  x_switch_shelf = extrude(x_switch_plan, 9 mm)
+  x_switch_pilots = hole(x_switch_shelf.bottom.near([-20 mm, -3 mm, 212.6 mm]), at: [[-21.5 mm, 5.75 mm], [-21.5 mm, -3.75 mm]], d: 2.1 mm, depth: 5 mm)
+  // Pocket for the Z homing switch, above the slide
+  sketch z_switch_plan on xy(269.2 mm) { pocket = rect(7 mm, 21 mm, center: [31.5 mm, -47 mm]) }
+  z_switch_pocket = cut(z_switch_plan, depth: 12 mm)
+  sketch z_pilot_plan on yz(40 mm) { holes = circle(d: 2.1 mm, center: [-51.75 mm, 266.3 mm]) + circle(d: 2.1 mm, center: [-42.25 mm, 266.3 mm]) }
+  z_switch_pilots = cut(z_pilot_plan, depth: 15 mm)
+  frame along_x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

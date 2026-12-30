@@ -1,0 +1,12 @@
+partdown 3
+part "Rail carriage MGN12H" {
+  material "440C stainless" (density: 7750 kg/m3)
+  color "#8f969d"
+  bought
+  designation "MGN12H carriage. Dec 29, 2026: one comes with each rail, so buy six more, $13.99 each, seen. https://kb-3d.com/store/motion/377-kb3d-mgn12h-linear-rail-guide-with-carriage-multiple-lengths-1646161437836.html"
+  // Runs over the rail with a small gap
+  sketch section on yz { outline = rect(27 mm, 10 mm, center: [0, 8 mm], corner: 0.8 mm) - rect(12.6 mm, 9 mm, center: [0, 3.8 mm]) }
+  block = extrude(section, 45.4 mm, both: true)
+  taps = hole(block.top, at: grid(center: [0, 0], count: [2, 2], step: [20 mm, 20 mm]), thread: "M3", depth: 3.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

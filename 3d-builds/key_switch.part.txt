@@ -1,0 +1,13 @@
+partdown 3
+part "Key switch" {
+  material "ABS"
+  color "#b4b9be"
+  bought
+  designation "22 mm key switch, normally open, key removable only when off. Dec 29, 2026: IDEC HW1K-2BF10, key comes out only at left, $36.95, seen. https://www.standardelectricsupply.com/IDEC-HW1K-2BF10-Indicator-Or-Pilot-Lights"
+  // Drawn from the front of its box outward
+  sketch c on xy { collar = circle(d: 29 mm) }
+  collar = extrude(c, 6 mm)
+  sketch m on collar.top { barrel = circle(d: 18 mm) - rect(2.5 mm, 9 mm) }
+  barrel = extrude(m, 5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "Lock plate" {
+  material "6061-T6"
+  color "#c3c7cb"
+  made by saw then drill
+  // Carries the lock outside the right panel, so that carbon dust and water stay off it
+  sketch s on xy { outline = rect(170 mm, 80 mm, center: [85 mm, 0], corner: 4 mm) }
+  plate = extrude(s, 5 mm)
+  // Front two go into the post, back two through the panel
+  screws = hole(plate.top, at: [[8 mm, 32 mm], [8 mm, -32 mm], [158 mm, 32 mm], [158 mm, -32 mm]], d: 5.5 mm)
+  // rough: drill the lock's own holes from yours
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

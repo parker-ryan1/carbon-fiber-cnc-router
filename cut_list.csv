@@ -1,0 +1,26 @@
+﻿Done?,Material,Cut size mm,How many,What it is,Cut it from,How
+,2040 bar,520,2,"Front bar, back bar","600 mm bar, 2",Square ends. No threads
+,2040 bar,570,2,Side bars,"600 mm bar, 2",Square ends. No threads
+,2040 bar,352,3,Bed bars,"400 mm bar, 3","Cut all three alike, since they set the rail spacing"
+,2040 bar,400,2,Gantry beams,"400 mm bar, 2","M5 threads 20 deep in both bores, both ends. Check the bought length"
+,2020 bar,400,4,Corner posts,"400 mm bar, 4","M5 threads 20 deep in the center bore, both ends. Check the bought length"
+,2020 bar,570,4,Lower and upper side bars,"600 mm bar, 4",Square ends
+,2020 bar,520,3,"Upper front, upper back, electronics bar","600 mm bar, 3",Square ends
+,MGN12 rail,450,2,Y rails,"450 mm rail, 2",No cut
+,MGN12 rail,400,2,X rails,"400 mm rail, 2",No cut
+,MGN12 rail,150,2,Z rails,"250 mm rail, 2","Abrasive wheel only, midway between two holes. The holes must match the X carriage: 6 holes, 25 apart. Take the carriage off first, and clean out all grit"
+,T8 x 2 lead screw,500,2,Y screws,"600 mm screw, 2",Abrasive wheel. File the end until a nut starts easily
+,T8 x 2 lead screw,400,1,X screw,"400 mm screw, 1",No cut
+,T8 x 2 lead screw,150,1,Z screw,"150 mm screw, 1",No cut
+,Polycarbonate 3 mm,610 x 400,2,Side sheets,cut to size,See flat_parts
+,Polycarbonate 3 mm,560 x 400,1,Back sheet,cut to size,Has a 120 x 90 opening
+,Polycarbonate 3 mm,560 x 610,2,Top and floor sheets,cut to size,Floor gets 4 more holes
+,Polycarbonate 3 mm,556 x 356,1,Door sheet,cut to size,Drill it from the welded frame
+,Expanded PVC 12.7 mm,292 x 420,1,Cutting board,"12 x 24 inch sheet, 1",Corners round 12
+,Aluminum flat 16 x 3 mm,40,4,Clamp straps,"about 300 mm bar, 1",File the corners round 3
+,Aluminum flat 80 x 5 mm,170,1,Lock plate,"about 279 mm bar, 1","The bar seen is 82.6 x 4.76, so trim the width to 80"
+,Steel tube 25 x 25 x 2,560 long edge,2,Door frame top and bottom,by the shop,Miter both ends 45 degrees
+,Steel tube 25 x 25 x 2,356 long edge,2,Door frame sides,by the shop,Miter both ends 45 degrees
+,Steel plate 5 mm,46 x 30,1,Lock tab,by the shop,DXF in door_frame
+,Steel plate 5 mm,20 x 20,2,Latch tabs,by the shop,DXF in door_frame
+,Water tube 10 mm,to suit,2,Pump to spindle and back,roll,"Cut square, once the parts are in place"

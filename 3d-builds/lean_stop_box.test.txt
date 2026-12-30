@@ -1,0 +1,60 @@
+{
+ "title": "Lean on stop box",
+ "format": "5.162",
+ "target": 3,
+ "body": "stop_box",
+ "inputs": [
+  "100 N",
+  "stop_box.depth"
+ ],
+ "partMaterial": "Rigid resin",
+ "madeFor": {
+  "loads": "source=d1agyh5n2166136261;axis=z;parts=067zc,7,0 0k7kk,1,0 20sud,1,0 2emno,9,1 2exv5,4,0 31nq7,4,0 4awaa,1,0 4v8hu,12,0 6tlm4,2,0 841f7,5,1 9pm1m,1,0 a7c5p,1,0 a7klp,1,0 bxnan,1,0 cie9w,4,0 czyni,12,0 dm20w,2,0 e6ex9,1,0 je5ej,1,0 kw3lj,2,0 kz8an,1,0 m9xfi,1,0 ow00m,2,0 p1bpw,4,0 pay9f,4,0 qusya,1,0 qzfe8,4,0 r769q,1,0 rfz6d,1,1 rrmd8,4,0 rzmfj,4,0 sg6q7,1,0 sgscn,1,0 stokl,1,0 t3b50,6,0 t9llz,1,0 tbq09,2,0 theqk,4,0 ui0ig,1,0 v46zz,4,0 v7n08,1,0 vdozg,1,0 wm1ue,1,0 wrbm8,1,0 xcg13,1,0 yhpel,1,0 zdrxa,11,0;2emno:contact=-46,46,-46,46 -90,0,0,0 -8,44.5,9,44.5;841f7:contact=-46,46,-46,46 -90,0,0,0 -8,44.5,6,9;rfz6d:contact=-46,46,-19,19 -90,0,-90,-90 -8,44.5,-1.5,36.5;2emno:material=6061-T6;100 N @  @ 100=100;stop_box.depth @ stop_box.depth:mm1:90 @ stop_box.depth=90;#=qcr99v",
+  "strength": "formed=",
+  "answer": "source=d1agyh5n2166136261;axis=z;solid=3277097229;strength=4083444532;up=[0,0,1];asked=3870346610;seconds=21",
+  "edges": "1ajzugl=x 0~0 -30~30 middle min:-30 max:30,y -78~-78 -85~0 near min:-85 min0:-13.6,z 43~43 43~43 near min:43 min:43|roots concave [1,0,0] from [-30,-13.6,43] to [-26.5,-11,44.5] 0t7z-m3x4-121-hjmm"
+ },
+ "partBox": [
+  [-46,-90,-8],
+  [46,0,44.5]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "screws hole [0,1,0] from [-40.75,-11,16.25] to [-35.25,0,21.75] 0t7z-lbb2-314-usqc-dm0j-@p8lg"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "screws hole [0,1,0] from [35.25,-11,16.25] to [40.75,0,21.75] 0t7z-em1k-314-86cn-j5kw-@qtuz"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "screws hole [0,1,0] from [-40.75,-11,36.25] to [-35.25,0,41.75] 0t7z-c520-314-j5kw-86cn-@pldu"
+   ]
+  },
+  {
+   "name": "Screw 4",
+   "faces": [
+    "screws hole [0,1,0] from [35.25,-11,36.25] to [40.75,0,41.75] 0t7z-nsam-314-dm0j-usqc-@nujd"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand",
+   "faces": [
+    "box flat [0,0,1] from [-30,-85,43] to [30,0,43] 0t7z-lpm3-98-@afd6"
+   ],
+   "spot": [0,"-78 mm","43 mm"],
+   "force": [0,0,"-100 N"]
+  }
+ ]
+}

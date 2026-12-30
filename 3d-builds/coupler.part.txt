@@ -1,0 +1,14 @@
+partdown 3
+part "Shaft coupler 5 to 8" {
+  material "6061-T6"
+  color "#b4b9be"
+  bought
+  designation "Coupler 5 mm to 8 mm, 18 x 25 mm. Dec 29, 2026: Adafruit 1176 flexible coupling, $4.95, seen. https://www.adafruit.com/product/1176"
+  sketch s on xy { body = circle(d: 18 mm) }
+  body = extrude(s, 25 mm)
+  low = hole(body.bottom, at: [0, 0], d: 5.1 mm, depth: 16.5 mm)
+  high = hole(body.top, at: [0, 0], d: 8.1 mm, depth: 9 mm)
+  sketch g on xz { groove = rect(3 mm, 1 mm, center: [8.5 mm, 9 mm]) + rect(3 mm, 1 mm, center: [8.5 mm, 12.5 mm]) + rect(3 mm, 1 mm, center: [8.5 mm, 16 mm]) }
+  flex = cut(g, axis: y)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

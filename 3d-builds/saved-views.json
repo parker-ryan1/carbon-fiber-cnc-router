@@ -1,0 +1,1 @@
+{"views":[{"name":"See inside","look":"home","ghost":true},{"name":"Cut through X","look":"right","section":{"axis":"x","at":0.5}},{"name":"Taken apart","look":"home","explode":0.6,"ghost":false}]}

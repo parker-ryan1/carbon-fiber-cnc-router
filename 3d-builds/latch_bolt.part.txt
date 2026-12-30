@@ -1,0 +1,16 @@
+partdown 3
+part "Latch T-bolt" {
+  material "304 stainless"
+  color "#d5d9dc"
+  bought
+  designation "Comes with the door latch, so do not buy it separately"
+  // Pivots on z = 0 axis along x, with the bolt toward -y
+  sketch eye_plan on yz { eye = circle(d: 8 mm) }
+  eye = extrude(eye_plan, 7 mm, both: true)
+  sketch rod_plan on xz(2 mm) { rod = circle(d: 5 mm) }
+  rod = extrude(rod_plan, 39 mm)
+  sketch head_plan on xz(36 mm) { head = rect(10 mm, 10 mm, corner: 2 mm) }
+  head = extrude(head_plan, 5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pivot = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

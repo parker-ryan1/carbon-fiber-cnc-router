@@ -1,0 +1,14 @@
+partdown 3
+part "Door safety lock" {
+  material "PA12"
+  color "#c23a30"
+  mass 400 g
+  bought
+  designation "Safety door switch with solenoid lock, tongue key, 24 V DC, power to unlock, monitored key and lock contacts, IP65 or better, 1000 N or more, 35 x 40 x 127 mm. Its key is sold separately. Dec 29, 2026: IDEC HS5L-VA44M-G, spring lock, power to unlock, $179.18, seen. https://tecotechnology.com/products/idec-interlock-4-cnt-spring-lock-hs5l-va44m-g"
+  // rough: outline only, since makers differ. The key's slot is at y = 0, and the body runs back along +y
+  sketch s on xy { outline = rect(35 mm, 127 mm, center: [0, 63.5 mm], corner: 3 mm) }
+  body = extrude(s, 40 mm, both: true)
+  sketch key_slot_plan on xz { slot = rect(20 mm, 5 mm) }
+  key_slot = cut(key_slot_plan, depth: 30 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

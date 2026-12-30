@@ -1,0 +1,15 @@
+partdown 3
+part "Foot" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Stands under the frame, with a rubber disc stuck in its base
+  sketch half on xz { half = polygon([[0, 0], [22 mm, 0], [24 mm, 3 mm], [20 mm, 14 mm], [0, 14 mm]]) }
+  foot = revolve(half, axis: y)
+  screw = hole(foot.top, at: [0, 0], d: 5.5 mm)
+  sketch head_plan on foot.bottom { head = circle(d: 11 mm) }
+  head = cut(head_plan, depth: 7 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

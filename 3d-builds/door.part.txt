@@ -1,0 +1,14 @@
+partdown 3
+part "Front door, polycarbonate" {
+  material "Polycarbonate" (density: 1200 kg/m3, modulus: 2350 MPa, yield: 60 MPa)
+  color "#cfe3ea"
+  made by saw then drill
+  bought
+  designation "Polycarbonate sheet 3 mm, 556 x 356 mm. Dec 29, 2026: 1/8 inch, cut to size, about $9.72 per square foot, estimate. https://plastic-depot.com/product/1-8-thick-polycarbonate-clear/"
+  sketch s on xy { outline = rect(556 mm, 356 mm, center: [0, 178 mm], corner: 8 mm) }
+  panel = extrude(s, 3 mm)
+  // Flat-headed screws into the steel frame all the way round
+  frame_screws = hole(panel.top, at: [[-268 mm, 12.5 mm], [-268 mm, 95 mm], [-268 mm, 178 mm], [-268 mm, 261 mm], [-268 mm, 343.5 mm], [265.5 mm, 12.5 mm], [265.5 mm, 95 mm], [265.5 mm, 178 mm], [265.5 mm, 261 mm], [265.5 mm, 343.5 mm], [-134 mm, 12.5 mm], [0, 12.5 mm], [134 mm, 12.5 mm], [-134 mm, 343.5 mm], [0, 343.5 mm], [134 mm, 343.5 mm]], d: 5.5 mm)
+  frame pin = place(origin: [-284.5 mm, 0, 4.5 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

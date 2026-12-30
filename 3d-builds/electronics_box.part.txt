@@ -1,0 +1,18 @@
+partdown 3
+part "Electronics box" {
+  // why: steel with a ground stud, since plain ABS can burn
+  material "1018 steel"
+  color "#c9ced2"
+  // With the drive, supply, controller and contactor inside, a rough estimate
+  mass 16 kg
+  bought
+  designation "Steel wall-mount enclosure, IP65, 406 x 406 x 203 mm, with hinged door and ground studs on the box and door. The mounting plate is sold separately. Dec 29, 2026: Hammond EN4SD16168GY, 16 x 16 x 8 in, steel, $323.00, seen. https://www.automationdirect.com/pn/EN4SD16168GY"
+  sketch s on xy { outline = rect(406 mm, 406 mm, corner: 10 mm) }
+  box = extrude(s, 183 mm)
+  sketch l on box.top { lid = rect(406 mm, 406 mm, corner: 10 mm) }
+  lid = extrude(l, 20 mm)
+  soft = fillet(edges(lid.top, lid.sides), 5 mm)
+  sketch groove_plan on xy(185 mm) { groove = rect(416 mm, 416 mm) - rect(402 mm, 402 mm, corner: 8 mm) }
+  groove = cut(groove_plan, depth: 3 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

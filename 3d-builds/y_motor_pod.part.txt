@@ -1,0 +1,45 @@
+partdown 3
+part "Y motor pod" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#e6e1d6"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Drawn as the right pod: motor in front, coupler in the middle, bearing at the back
+  sketch pod_plan on yz(196 mm) { outline = polygon([[-240 mm, 20 mm], [-147 mm, 20 mm], [-147 mm, 60 mm], [-176 mm, 71 mm], [-240 mm, 71 mm]], corner: [2 mm, 4 mm, 6 mm, 10 mm, 4 mm]) }
+  pod = extrude(pod_plan, 52 mm)
+  sketch motor_plan on xz(245 mm) { room = rect(43.3 mm, 60 mm, center: [220 mm, 35.7 mm], corner: 3 mm) }
+  motor_room = cut(motor_plan, depth: 47 mm)
+  // Coupler room, open at the top
+  // why: solid below the coupler, so the pod holds its bar screws if the drive jams
+  sketch coupler_plan on xy(80 mm) { room = rect(31 mm, 29 mm, center: [220 mm, -175 mm], corner: 2 mm) }
+  coupler_room = cut(coupler_plan, depth: 47 mm)
+  // The two upper motor screws are reached from the top with a hex key
+  sketch key_plan on xy(80 mm) { room = rect(38.5 mm, 29 mm, center: [220 mm, -175 mm], corner: 0.8 mm) }
+  key_room = cut(key_plan, depth: 23.6 mm)
+  // The two lower ones go in from the back, before the bearing covers these holes
+  sketch reach_plan on xz(189.5 mm) { holes = circle(d: 6.5 mm, center: [204.5 mm, 28.5 mm]) + circle(d: 6.5 mm, center: [235.5 mm, 28.5 mm]) }
+  screw_reach = cut(reach_plan, depth: 45 mm)
+  sketch pilot_plan on xz(205 mm) { bore = circle(d: 23 mm, center: [220 mm, 44 mm]) + repeat(circle(d: 3.4 mm), at: grid(center: [220 mm, 44 mm], count: [2, 2], step: [31 mm, 31 mm])) }
+  motor_holes = cut(pilot_plan, depth: 20 mm)
+  sketch screw_plan on xz(165 mm) { bore = circle(d: 11 mm, center: [220 mm, 44 mm]) }
+  screw_hole = cut(screw_plan, depth: 30 mm)
+  bearing_inserts = hole(pod.back, at: [[-202 mm, 44 mm], [-238 mm, 44 mm]], d: 6.8 mm, depth: 9.5 mm)
+  // M5 screws into the slots of the side bar, reached through the outer wall
+  sketch bar_screw_plan on yz(250 mm) { holes = circle(d: 5.5 mm, center: [-175 mm, 30 mm]) + circle(d: 5.5 mm, center: [-175 mm, 50 mm]) + circle(d: 5.5 mm, center: [-153 mm, 30 mm]) }
+  bar_screws = cut(bar_screw_plan, depth: 60 mm)
+  sketch bar_head_plan on yz(250 mm) { heads = circle(d: 10 mm, center: [-175 mm, 50 mm]) }
+  bar_heads = cut(bar_head_plan, depth: 18 mm)
+  sketch low_head_plan on yz(250 mm) { head = circle(d: 10.5 mm, center: [-175 mm, 30 mm]) }
+  low_head = cut(low_head_plan, depth: 48.5 mm)
+  // Lets the motor's heat out
+  sketch vent_plan on xy(80 mm) { vents = repeat(slot(from: [206 mm, 0], to: [234 mm, 0], width: 4 mm), at: [[0, -230 mm], [0, -222 mm], [0, -214 mm], [0, -206 mm]]) }
+  vents = cut(vent_plan, depth: 20 mm)
+  // Notch where the motor wires leave, at the outer side
+  sketch wire_plan on yz(250 mm) { notch = rect(18 mm, 18 mm, center: [-233 mm, 44 mm], corner: 2 mm) }
+  wire_notch = cut(wire_plan, depth: 10 mm)
+  // Finger that trips the Y homing switch on the leg
+  sketch finger_plan on yz(224 mm) { outline = polygon([[-160 mm, 58 mm], [-147 mm, 59 mm], [-137 mm, 72 mm], [-137 mm, 89 mm], [-145 mm, 89 mm], [-160 mm, 64 mm]]) }
+  finger = extrude(finger_plan, 16 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

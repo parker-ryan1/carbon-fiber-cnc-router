@@ -1,0 +1,13 @@
+partdown 3
+part "Door lock key" {
+  material "304 stainless"
+  color "#d5d9dc"
+  bought
+  designation "Straight key made for the door safety lock, sold separately. Dec 29, 2026: IDEC HS9Z-A51 straight actuator; NOT included with the lock, $8.58, seen. https://www.wolfautomation.com/actuator-key-straight-1"
+  // rough: mark its two holes from yours. The base is on z = 0, and the tongue points along -z
+  sketch base_plan on xy { base = rect(25 mm, 26 mm, corner: 2 mm) - circle(d: 4.5 mm, center: [0, 8 mm]) - circle(d: 4.5 mm, center: [0, -8 mm]) }
+  base = extrude(base_plan, 3 mm, down: true)
+  sketch tongue_plan on xy { tongue = rect(17 mm, 2.5 mm) }
+  tongue = extrude(tongue_plan, 29 mm, down: true)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

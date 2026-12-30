@@ -1,0 +1,72 @@
+partdown 3
+part "Gantry leg" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#e6e1d6"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Drawn as the right leg. Beam fronts are at y = 0
+  sketch foot_plan on xy(73 mm) { outline = rect(72 mm, 137 mm, center: [206 mm, -6.5 mm], corner: 7 mm) }
+  foot = extrude(foot_plan, 19 mm)
+  // Outer column, around the X motor
+  sketch column_plan on xy(73 mm) { outline = rect(42 mm, 74 mm, center: [221 mm, 25 mm], corner: [1 mm, 9 mm, 9 mm, 1 mm]) }
+  column = extrude(column_plan, 143 mm)
+  // Inner column, wrapped around the two beams
+  sketch wrap_plan on xy(80 mm) { outline = rect(36 mm, 62 mm, center: [188 mm, 31 mm], corner: [1 mm, 1 mm, 1 mm, 9 mm]) }
+  wrap = extrude(wrap_plan, 136 mm)
+  // Nose that gives the X bearing's front screw enough resin
+  sketch nose_plan on yz(170 mm) { outline = rect(20 mm, 30 mm, center: [0, 160 mm], corner: 3 mm) }
+  nose = extrude(nose_plan, 32 mm)
+  // Raked brace from the foot to the column
+  sketch brace_plan on yz(203 mm) { outline = polygon([[-68 mm, 90 mm], [0, 90 mm], [0, 196 mm], [-12 mm, 196 mm]]) }
+  brace = extrude(brace_plan, 36 mm)
+  // Hangs beside the bed to hold the Y screw nut
+  sketch skirt_plan on yz(203 mm) { outline = polygon([[-40 mm, 30 mm], [-12 mm, 30 mm], [16 mm, 75 mm], [-40 mm, 75 mm]]) }
+  skirt = extrude(skirt_plan, 39 mm)
+  // Sockets for the ends of the two gantry beams
+  sketch socket_plan on yz(200 mm) { sockets = rect(60.2 mm, 20.3 mm, center: [10 mm, 130 mm]) + rect(60.2 mm, 20.3 mm, center: [10 mm, 190 mm]) }
+  sockets = cut(socket_plan, depth: 40 mm)
+  // The X motor slides in from outside. On the other leg this stays empty
+  sketch motor_plan on yz(245 mm) { room = rect(43.3 mm, 43.3 mm, center: [22 mm, 160 mm], corner: 3 mm) }
+  motor_room = cut(motor_plan, depth: 35 mm)
+  sketch coupler_plan on yz(250 mm) { room = circle(d: 26 mm, center: [22 mm, 160 mm]) }
+  coupler_room = cut(coupler_plan, depth: 90 mm)
+  // Flat seat and inserts for the X screw bearing
+  sketch bearing_plan on yz(176 mm) { seat = rect(50 mm, 32 mm, center: [22 mm, 160 mm]) }
+  bearing_seat = cut(bearing_plan, depth: 16 mm)
+  sketch insert_plan on yz(188 mm) { inserts = circle(d: 6.8 mm, center: [4 mm, 160 mm]) + circle(d: 6.8 mm, center: [40 mm, 160 mm]) }
+  bearing_inserts = cut(insert_plan, depth: 12 mm)
+  // Motor screws go in from the inside, before the bearing
+  let motor_taps = grid(center: [22 mm, 160 mm], count: [2, 2], step: [31 mm, 31 mm])
+  sketch motor_screw_plan on yz(213 mm) { holes = repeat(circle(d: 3.4 mm), at: motor_taps) }
+  motor_screws = cut(motor_screw_plan, depth: 48 mm)
+  sketch motor_head_plan on yz(204 mm) { heads = repeat(circle(d: 6 mm), at: motor_taps) }
+  motor_heads = cut(motor_head_plan, depth: 39 mm)
+  // Two M5 screws and a metal strap pull each beam end tight
+  let beam_taps = grid(center: [20 mm, 160 mm], count: [2, 2], step: [20 mm, 60 mm])
+  sketch strap_plan on yz(243 mm) { straps = rect(40.6 mm, 17.8 mm, center: [20 mm, 130.6 mm], corner: 3 mm) + rect(40.6 mm, 17.8 mm, center: [20 mm, 189.4 mm], corner: 3 mm) }
+  strap_seats = cut(strap_plan, depth: 4 mm)
+  sketch beam_screw_plan on yz(245 mm) { holes = repeat(circle(d: 5.5 mm), at: beam_taps) }
+  beam_screws = cut(beam_screw_plan, depth: 50 mm)
+  // Eight M3 screws into the two Y rail carriages
+  let y_taps = [[176 mm, -55 mm], [196 mm, -55 mm], [176 mm, -35 mm], [196 mm, -35 mm], [176 mm, 10 mm], [196 mm, 10 mm], [176 mm, 30 mm], [196 mm, 30 mm]]
+  sketch rail_screw_plan on xy(110 mm) { holes = repeat(circle(d: 3.4 mm), at: y_taps) }
+  rail_screws = cut(rail_screw_plan, depth: 40 mm)
+  sketch rail_head_plan on xy(121 mm) { heads = repeat(circle(d: 6.4 mm), at: y_taps) }
+  rail_heads = cut(rail_head_plan, depth: 41 mm)
+  // Y screw nut, held by four M3 screws right through
+  sketch nut_plan on xz(45 mm) { holes = move(circle(d: 9 mm) + repeat(circle(d: 3.4 mm), at: ring(center: [0, 0], d: 16 mm, count: 4, start: 45 deg)), by: [220 mm, 44 mm]) }
+  nut_holes = cut(nut_plan, depth: 90 mm)
+  sketch nut_body_plan on xz(45 mm) { body = circle(d: 10.4 mm, center: [220 mm, 44 mm]) }
+  nut_body = cut(nut_body_plan, depth: 17 mm)
+  // why: a flat back 20 mm behind the front gives the screws' locking nuts a square seat, so no thread is cut in the resin
+  sketch nut_seat_plan on xz(20 mm) { seat = rect(24 mm, 31 mm, center: [220 mm, 40.5 mm], corner: 3 mm) }
+  nut_seats = cut(nut_seat_plan, depth: 40 mm)
+  // Shelf for the Y homing switch, which meets the motor pod
+  sketch y_switch_plan on xy(70 mm) { shelf = rect(22 mm, 16 mm, center: [231 mm, -78 mm], corner: 1.5 mm) }
+  y_switch_shelf = extrude(y_switch_plan, 9 mm)
+  y_switch_pilots = hole(y_switch_shelf.top.near([231 mm, -80 mm, 79 mm]), at: [[226.25 mm, -77.9 mm], [235.75 mm, -77.9 mm]], d: 2.1 mm, depth: 5 mm)
+  frame along_y = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame along_x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

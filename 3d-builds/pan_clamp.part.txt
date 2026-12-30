@@ -1,0 +1,15 @@
+partdown 3
+part "Pan clamp" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  param rise = 28.6 mm in 24..30 mm "Pan height, floor to rim top"
+  // Hooks over the rim of the pan. Drawn with the bar's middle at y = 0
+  sketch side_view on yz { outline = polygon([[-9 mm, 0], [9 mm, 0], [9 mm, rise], [23 mm, rise], [26 mm, rise + 3.6 mm], [26 mm, rise + 6.6 mm], [-3 mm, rise + 6.6 mm], [-9 mm, rise + 0.6 mm]], corner: [1 mm, 1 mm, 1.5 mm, 1 mm, 1 mm, 1.5 mm, 3 mm, 3 mm]) }
+  clamp = extrude(side_view, 36 mm, both: true)
+  // why: a deeper pocket keeps the same grip, so M5 x 30 screws still suit a taller pan
+  screw = hole(clamp.top, at: [0, 0], d: 5.5 mm, counterbore_d: 10 mm, counterbore_depth: rise - 19.4 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "Spindle heat cutout" {
+  material "304 stainless"
+  color "#c8a25a"
+  mass 8 g
+  bought
+  designation "Bimetal snap thermostat KSD301, normally closed, opens at 60 C, resets by itself, two-hole flange with holes 24 mm apart. Dec 29, 2026: KSD301 60 C, 10 A, NC, $6.57 per 6, seen. https://www.amazon.com/QMseller-Thermostat-Normally-Control-Microwave/dp/B07Y5K5S34"
+  // rough: a common KSD301 shape, so measure yours before the slide is machined
+  sketch flange_plan on xy { flange = slot(from: [-12 mm, 0], to: [12 mm, 0], width: 7 mm) + circle(d: 16 mm) - circle(d: 3.4 mm, center: [-12 mm, 0]) - circle(d: 3.4 mm, center: [12 mm, 0]) }
+  flange = extrude(flange_plan, 1 mm)
+  sketch body_plan on xy(1 mm) { body = circle(d: 16 mm) }
+  body = extrude(body_plan, 9 mm)
+  sketch tab_plan on xy(10 mm) { tabs = rect(0.8 mm, 6.3 mm, center: [-4 mm, 0]) + rect(0.8 mm, 6.3 mm, center: [4 mm, 0]) }
+  tabs = extrude(tab_plan, 8 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

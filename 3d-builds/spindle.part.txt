@@ -1,0 +1,19 @@
+partdown 3
+part "Water-cooled spindle 65 mm" {
+  material "304 stainless"
+  color "#d3d6d9"
+  mass 2.8 kg
+  bought
+  designation "800 W water-cooled spindle, 65 mm body, ER11, 24000 rpm, 110 V with VFD, about 197 mm long overall. Dec 29, 2026: Kit: 65 mm water-cooled ER11 spindle, 1.5 kW 110 V drive, bracket, pump, $380.98 per 1 kit, estimate. https://www.ebay.com/itm/256025895576"
+  param nose_drop = 38 mm in 25..55 mm "Body end to collet nut face"
+  param body_length = 159 mm in 115..175 mm "Body length, without the nose"
+  // rough: body length, top fittings and nose differ by maker, so measure yours
+  sketch half on xz { half = polygon([[0, 0], [8 mm, 0], [9.5 mm, 2 mm], [9.5 mm, 14 mm], [7 mm, 16 mm], [7 mm, nose_drop - 10 mm], [21 mm, nose_drop - 10 mm], [24 mm, nose_drop], [31.5 mm, nose_drop], [32.5 mm, nose_drop + 1 mm], [32.5 mm, nose_drop + body_length - 1 mm], [31.5 mm, nose_drop + body_length], [0, nose_drop + body_length]]) }
+  body = revolve(half, axis: y)
+  // Two water fittings and the power plug on top
+  sketch fit on xy(nose_drop + body_length - 1 mm) { ports = circle(d: 9 mm, center: [-17 mm, 0]) + circle(d: 9 mm, center: [17 mm, 0]) + circle(d: 17 mm, center: [0, 13 mm]) }
+  ports = extrude(fit, 19 mm)
+  collet = hole(body.near([4 mm, 0, 0]), at: [0, 0], d: 3.2 mm, depth: 24 mm)
+  color ports "#c9a24b"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

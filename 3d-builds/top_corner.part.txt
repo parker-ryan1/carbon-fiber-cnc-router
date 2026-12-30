@@ -1,0 +1,36 @@
+partdown 3
+part "Top corner gusset" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Drawn for the front right corner, with its inner corner at the origin
+  // Joins the three webs
+  sketch post_fill_plan on xy { outline = polygon([[0, 0], [-14 mm, 0], [0, 14 mm]]) }
+  post_fill = extrude(post_fill_plan, 48 mm, down: true)
+  sketch front_fill_plan on yz(-48 mm) { outline = polygon([[0, 0], [8 mm, 0], [0, -8 mm]]) }
+  front_fill = extrude(front_fill_plan, 48 mm)
+  sketch side_fill_plan on xz(-48 mm) { outline = polygon([[0, 0], [-8 mm, 0], [0, -8 mm]]) }
+  side_fill = extrude(side_fill_plan, 48 mm)
+  sketch front_plan on xz { outline = polygon([[0, 0], [-48 mm, 0], [-48 mm, -8 mm], [-8 mm, -48 mm], [0, -48 mm]]) }
+  front_web = extrude(front_plan, 20 mm)
+  sketch side_plan on yz { outline = polygon([[0, 0], [48 mm, 0], [48 mm, -8 mm], [8 mm, -48 mm], [0, -48 mm]]) }
+  side_web = extrude(side_plan, 20 mm)
+  sketch top_plan on xy { outline = polygon([[0, 0], [-48 mm, 0], [-48 mm, 8 mm], [-8 mm, 48 mm], [0, 48 mm]]) }
+  top_web = extrude(top_plan, 20 mm)
+  // M5 screws into the bar slots, two in each web
+  sketch up_plan on xy(25 mm) { holes = circle(d: 5.5 mm, center: [-36 mm, -10 mm]) + circle(d: 5.5 mm, center: [10 mm, 36 mm]) }
+  up_screws = cut(up_plan, depth: 80 mm)
+  sketch up_head_plan on xy(-9 mm) { heads = circle(d: 10 mm, center: [-36 mm, -10 mm]) + circle(d: 10 mm, center: [10 mm, 36 mm]) }
+  up_heads = cut(up_head_plan, depth: 50 mm)
+  sketch across_plan on yz(25 mm) { holes = circle(d: 5.5 mm, center: [-10 mm, -36 mm]) + circle(d: 5.5 mm, center: [36 mm, 10 mm]) }
+  across_screws = cut(across_plan, depth: 80 mm)
+  sketch across_head_plan on yz(-9 mm) { heads = circle(d: 10 mm, center: [-10 mm, -36 mm]) + circle(d: 10 mm, center: [36 mm, 10 mm]) }
+  across_heads = cut(across_head_plan, depth: 50 mm)
+  sketch back_plan on xz(25 mm) { holes = circle(d: 5.5 mm, center: [10 mm, -36 mm]) + circle(d: 5.5 mm, center: [-36 mm, 10 mm]) }
+  back_screws = cut(back_plan, depth: 80 mm)
+  sketch back_head_plan on xz(-9 mm) { heads = circle(d: 10 mm, center: [10 mm, -36 mm]) + circle(d: 10 mm, center: [-36 mm, 10 mm]) }
+  back_heads = cut(back_head_plan, depth: 50 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

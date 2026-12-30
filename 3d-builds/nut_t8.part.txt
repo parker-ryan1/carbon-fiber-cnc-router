@@ -1,0 +1,17 @@
+partdown 3
+part "Lead screw nut T8" {
+  material "360 brass"
+  color "#c9a24b"
+  bought
+  designation "T8 x 2 flanged brass nut, 22 mm flange, plain and not anti-backlash. Dec 29, 2026: one comes with each lead screw, so do not buy it separately"
+  // Flange sits on z = 0, the long body goes up into its mount
+  sketch f on xy { flange = circle(d: 22 mm) }
+  flange = extrude(f, 3.5 mm, down: true)
+  sketch b on flange.top { body = circle(d: 10.2 mm) }
+  body = extrude(b, 10 mm)
+  sketch t on flange.bottom { tail = circle(d: 10.2 mm) }
+  tail = extrude(t, 1.5 mm)
+  bore = hole(body.top, at: [0, 0], d: 8.2 mm)
+  screws = hole(flange.bottom, at: ring(center: [0, 0], d: 16 mm, count: 4, start: 45 deg), d: 3.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

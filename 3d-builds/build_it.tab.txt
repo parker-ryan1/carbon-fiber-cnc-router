@@ -1,0 +1,1959 @@
+{
+ "title": "Build it",
+ "about": "Print, buy, assemble, wire and set up the machine",
+ "show": "build",
+ "format": "4.162",
+ "bought": {
+  "bar_2040.part": true,
+  "bar_2020.part": true,
+  "board.part": true,
+  "sheet.part": true,
+  "door.part": true
+ },
+ "before": [
+  {
+   "title": "Know what it costs",
+   "note": "As of Dec 29, 2026, everything comes to about $6,169.28, before tax and shipping. Prices of $4,640.92 were seen in shops. The other $1,528.36 are estimates.\n- Bars, motion, spindle and other parts: $1,381.98\n- Two machined parts and the welded door frame: $780.00, a rough guess, so get a quote\n- Hardware, resin, vacuum and supplies: $1,801.25\n- Electrical parts: $2,206.05\nThe printer, tools and carbon plate are extra. Some items were on back order. Prices are for the US and will change."
+  },
+  {
+   "title": "Buy first, and measure",
+   "note": "Buy the spindle, rails, bearings, nuts, motors, door lock and heat cutout first. Makers differ.\nMeasure the spindle's body and the lead screw nut. If either differs from this design, change it here before you print, or have the metal parts machined.\nOrder the aluminum bars and plastic sheets cut to size. What to buy lists every length.\nSend the shop the door frame only once the hinges, latches and lock are in your hands.\nThe door lock must stay locked when its power is off, and come with a key or screw to release it by hand.\nKeep the machine's key away from children from the day it arrives.\nCheck these against the design too: pan height, vacuum hose end, hinge and latch holes, heat cutout, rail and nut holes, and the length of the spindle (some are 158 mm long, which don't suit).\nThe pan clamps clear the X carriage by about 3 mm at the back. If your pan is more than 30 mm tall, get another."
+  }
+ ],
+ "buy": [
+  {
+   "name": "Rigid 405 nm engineering resin, 1 kg bottle",
+   "parts": [
+    "leg.part",
+    "x_carriage.part",
+    "y_motor_pod.part",
+    "y_end_block.part",
+    "top_corner.part",
+    "foot.part",
+    "pan_clamp.part",
+    "door_handle.part",
+    "rear_port.part",
+    "stop_box.part",
+    "control_box.part"
+   ],
+   "note": "Parts weigh {parts.mass as mass}. The count adds a third for supports and waste.\nFrom its data sheet: heat deflection 70 °C or more at 0.45 MPa, tensile strength 45 MPa or more, flexural modulus 2.5 GPa or more, and described as tough, not brittle. Not standard or ABS-like resin.\nALTANA Cubic Ink Tough 2100 VP, 1 kg, sold as 1 kg: buy 6, $134.00 each, $804.00 (seen Dec 29, 2026). https://additiveplus.com/product/altana-cubic-ink-tough-2100-vp-fast-functional-resin-impact-resistant-tough-dlp-lcd-msla-1-kg-5-kg/\nListed 112 MPa, 2,700 MPa, 71 C heat deflection, tough. 405 nm cure and print settings for this printer not confirmed. Cheaper Loctite PRO410 at $80 is on backorder and its 38-49 MPa strength and 2,480-2,520 MPa stiffness straddle the limits.",
+   "count": "{ceil(parts.mass * 1.33 / 1 kg)}"
+  },
+  {
+   "name": "Isopropyl alcohol, 1 gallon",
+   "note": "For washing prints.\nIsopropyl alcohol 99%, 1 gallon, sold as 1 gal: buy 2, $20.00 each, $40.00 (seen Dec 29, 2026). https://www.sunshinesupply.com/IsopropylAlchol1galUnt2\nHazardous-goods shipping is extra; a local shop may be cheaper.",
+   "count": 2
+  },
+  {
+   "name": "Aluminum flat bar, 16 mm x 3 mm, 300 mm",
+   "parts": [
+    "strap.part"
+   ],
+   "size": [
+    "300 mm",
+    "16 mm",
+    "3 mm"
+   ],
+   "color": "#c3c7cb",
+   "kerf": "1.5 mm",
+   "holdable": [
+    "60 mm",
+    "10 mm"
+   ],
+   "pieces": [
+    "strap.part"
+   ],
+   "step": {
+    "mark": {
+     "title": "Mark the four straps",
+     "note": "Four short ones, all the same.",
+     "do": [
+      "ruler",
+      "square"
+     ]
+    },
+    "title": "Saw the four straps",
+    "note": "Clamp the bar close to the cut. File the sawn ends smooth.",
+    "do": {
+     "tool": "hacksaw",
+     "in": "vise"
+    }
+   },
+   "note": "Flat bar 1/8 x 5/8 in, 6063-T5, sold as 1 bar, length to confirm: buy 1, $3.96 each, $3.96 (seen Dec 29, 2026). https://orangealuminum.com/FB63125625\n15.9 x 3.2 mm."
+  },
+  {
+   "name": "Aluminum flat bar, 80 mm x 5 mm, 300 mm",
+   "parts": [
+    "lock_plate.part"
+   ],
+   "size": [
+    "300 mm",
+    "80 mm",
+    "5 mm"
+   ],
+   "color": "#c3c7cb",
+   "kerf": "1.5 mm",
+   "holdable": [
+    "60 mm",
+    "10 mm"
+   ],
+   "pieces": [
+    "lock_plate.part"
+   ],
+   "step": {
+    "mark": {
+     "title": "Mark the lock plate",
+     "note": "One square line across the bar.",
+     "do": [
+      "ruler",
+      "square"
+     ]
+    },
+    "title": "Saw the lock plate",
+    "note": "Clamp the bar close to the cut. File the sawn end smooth.",
+    "do": {
+     "tool": "hacksaw",
+     "in": "vise"
+    }
+   },
+   "note": "Flat bar 3/16 x 3-1/4 x 11 in, 6061-T6511, sold as 1 bar: buy 1, $32.89 each, $32.89 (seen Dec 29, 2026). https://www.zoro.com/online-metal-supply-316-in-x-3-14-in-x-11-in-6061-t6511-aluminum-flat-bar-60616511fbt01875w325l111/i/G923072686/\n82.6 x 4.76 x 279 mm. Long enough for the 170 mm lock plate; trim 2.6 mm off the width."
+  },
+  {
+   "name": "20-series corner bracket, with two M5 x 8 screws and T-nuts each",
+   "note": "32 needed. For 6 mm slots.\n12x 2028 corner bracket, sold as 12: buy 3, $9.95 each, $29.85 (seen Dec 29, 2026). https://www.zyltech.com/12x-90-2028-aluminum-corner-brace-angle-bracket-for-2020-extrusion/\nPage lists brackets only. Their 72 screws and 72 T-nuts are counted in the M5 x 8 and M5 T-nut lines.",
+   "count": 36
+  },
+  {
+   "name": "M5 hammer T-nut for 6 mm slot",
+   "note": "146 needed, besides those in the bracket sets.\n100x M5 hammer nut, sold as 100: buy 3, $9.95 each, $29.85 (seen Dec 29, 2026). https://www.zyltech.com/100x-zyltech-hammer-nuts-t-slot-for-2020-aluminum-extrusion-m4-or-m5/\n160 on the list plus 72 for the brackets.",
+   "count": 160
+  },
+  {
+   "name": "M3 hammer T-nut for 6 mm slot",
+   "note": "38 needed, for the X and Y rails.\n100x M3 hammer nut, sold as 100: buy 1, $10.95 each, $10.95 (seen Dec 29, 2026). https://www.zyltech.com/new-100x-zyltech-hammer-nuts-t-slot-for-2020-aluminum-extrusion-m3/",
+   "count": 50
+  },
+  {
+   "name": "M5 brass insert, about 7 mm outside, 8 mm long",
+   "note": "14 needed. Glued in, not melted in.\nM5 x 8 x 7 mm brass insert, 50, sold as 50: buy 1, $16.99 each, $16.99 (seen Dec 29, 2026). https://belmontwarehouse.com/products/50pcs-m5-heat-set-inserts-metric-knurled-nuts-brass-heat-set-insert-for-plastic-parts-insert-by-heat-into-3d-printing-components-m5xl8xd7",
+   "count": 18
+  },
+  {
+   "name": "M5 x 8 button head screw",
+   "note": "88 needed, for the panels.\nM5 x 8 button, A2 stainless, sold as 200: buy 1, $18.36 each, $18.36 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x8-stainless-a2-70-button-head-socket-cap-screws\n95 on the list plus 72 for the brackets.",
+   "count": 95
+  },
+  {
+   "name": "M5 x 10 button head screw",
+   "note": "12 needed, for the hinges and latches.\nM5 x 10 button head screw, A2 stainless: buy 20, $0.16 each, $3.20 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x10-stainless-a2-70-button-head-socket-cap-screws",
+   "count": 20
+  },
+  {
+   "name": "M5 x 12 ultra-low-profile head screw, head 1.5 mm thick",
+   "note": "16 needed, for the door sheet. Ordinary heads would hit the post behind the door.\nM5 low profile screw, 12 mm, sold as 25: buy 1, $5.75 each, $5.75 (seen Dec 29, 2026). https://makerstore.cc/product/m5-low-profile-screws/\nHead 1.5 mm, matches.",
+   "count": 18
+  },
+  {
+   "name": "M5 x 12 socket head screw",
+   "note": "22 needed.\nM5 x 12 socket head screw, A2 stainless: buy 26, $0.27 each, $7.02 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x12-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 26
+  },
+  {
+   "name": "M5 x 14 socket head screw",
+   "note": "10 needed.\nM5 x 14 socket head, class 12.9 zinc: buy 12, $0.28 each, $3.36 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x14-class-12-9-alloy-socket-head-cap-screws-zinc-plated\nZinc-plated 12.9 steel; no stainless found.",
+   "count": 12
+  },
+  {
+   "name": "M5 x 16 socket head screw",
+   "note": "48 needed.\nM5 x 16 socket head screw, A2 stainless: buy 55, $0.30 each, $16.50 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x16-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 55
+  },
+  {
+   "name": "M5 x 30 socket head screw",
+   "note": "For the pan clamps.\nM5 x 30 socket head screw, A2 stainless: buy 4, $0.44 each, $1.76 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x30-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 4
+  },
+  {
+   "name": "M5 x 60 socket head screw",
+   "note": "For the Y motor pods, besides the eight in the gantry.\nM5 x 60 socket head screw, A2 stainless: buy 10, $0.72 each, $7.20 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8x60-stainless-steel-a2-alloy-socket-head-cap-screws\n2 on the list plus the 8 in the gantry.",
+   "count": 2
+  },
+  {
+   "name": "M5 locking nut",
+   "note": "10 needed.\nM5 nylon insert jam nut, A2: buy 15, $0.17 each, $2.55 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-0-8-a2-70-stainless-steel-nylon-insert-hex-jam-nuts\nThin (jam) type. Full-height plain M5 locking nut not found at this shop, so use full height if you can.",
+   "count": 15
+  },
+  {
+   "name": "M5 steel rivet nut, flush countersunk head",
+   "note": "18 needed, for the door sheet and handle. The shop fits them in the door frame.\nM5 countersunk rivet nut, zinc steel, 100, sold as 100: buy 1, $12.77 each, $12.77 (seen Dec 29, 2026). https://www.walmart.com/ip/Unique-Bargains-M5-Threaded-Countersunk-Head-Knurled-Blind-Rivnuts-Rivet-Nuts-Nutserts-100Pcs/48408400\n7 mm body, matches the drawn hole. Ask the frame shop whether they supply their own.",
+   "count": 20
+  },
+  {
+   "name": "M5 steel rivet nut, flat head about 1 mm thick",
+   "note": "For the hinges. The shop fits them too.\nM5 flat head rivet nut, carbon steel, 100, sold as 100: buy 1, $10.99 each, $10.99 (seen Dec 29, 2026). https://www.ebay.com/itm/398443650592\nHead thickness and body diameter not read.",
+   "count": 4
+  },
+  {
+   "name": "M5 washer",
+   "note": "10 mm outside.\nM5 washer, A2 stainless: buy 130, $0.05 each, $6.50 (seen Dec 29, 2026). https://boltsandnuts.com/products/m5-stainless-steel-a2-flat-washers\n10 mm outside, 1 mm thick.",
+   "count": 130
+  },
+  {
+   "name": "M3 x 30 socket head screw",
+   "note": "For the two Y screw nuts.\nM3 x 30 socket head screw, A2 stainless: buy 8, $0.18 each, $1.44 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x30-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 8
+  },
+  {
+   "name": "M3 x 8 socket head screw",
+   "note": "40 needed, for the X and Y rails and the heat cutout.\nM3 x 8 socket head screw, A2 stainless: buy 50, $0.09 each, $4.50 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x8-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 50
+  },
+  {
+   "name": "M3 x 10 socket head screw",
+   "note": "20 needed.\nM3 x 10 socket head screw, A2 stainless: buy 25, $0.09 each, $2.25 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x10-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 25
+  },
+  {
+   "name": "M3 x 12 socket head screw",
+   "note": "44 needed.\nM3 x 12 socket head screw, A2 stainless: buy 50, $0.10 each, $5.00 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x12-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 50
+  },
+  {
+   "name": "M3 x 20 socket head screw",
+   "note": "For the Z rails.\nM3 x 20 socket head screw, A2 stainless: buy 12, $0.15 each, $1.80 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x20-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 12
+  },
+  {
+   "name": "M3 x 25 socket head screw",
+   "note": "For the Z screw nut.\nM3 x 25 socket head screw, A2 stainless: buy 4, $0.17 each, $0.68 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5x25-stainless-steel-a2-alloy-socket-head-cap-screws",
+   "count": 4
+  },
+  {
+   "name": "M3 x 40 socket head screw",
+   "note": "For the X screw nut.\nM3 x 40 stainless socket head, 25, sold as 25: buy 1, $6.80 each, $6.80 (seen Dec 29, 2026). https://www.ebay.com/itm/382292543549",
+   "count": 4
+  },
+  {
+   "name": "M3 nut",
+   "note": "12 plain and 16 locking needed.\nM3 nylon insert lock nut, A2, 100, sold as 100: buy 1, $12.65 each, $12.65 (seen Dec 29, 2026). https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973\nThe 16 locking nuts.\nM3 plain nut, A2, 300, sold as 300: buy 1, $9.03 each, $9.03 (seen Dec 29, 2026). https://boltsandnuts.com/products/m3-0-5-stainless-steel-a2-finished-hex-nuts\nThe 12 plain nuts; singles were unavailable.",
+   "count": 35
+  },
+  {
+   "name": "M3 small washer, 6 mm outside, 0.5 mm thick",
+   "note": "76 needed. Ordinary 7 mm washers don't fit the holes.\nM3 x 6 mm reduced washer, DIN 433, A2, sold as 1, at the 100 rate: buy 100, $0.12 each, $12.00 (seen Dec 29, 2026). https://www.govolition.com/product/V94-HRDW-M3-A2\n6 mm outside, 0.5 mm thick, matches.",
+   "count": 90
+  },
+  {
+   "name": "4-axis FluidNC or GRBL controller",
+   "note": "Four stepper drivers, 24 V input, inputs for home switches, and RS-485 or 0-10 V for the spindle drive.\nBIGTREETECH Rodent: buy 1, $56.00 each, $56.00 (seen Dec 29, 2026). https://biqu.equipment/products/bigtreetech-rodent",
+   "count": 1
+  },
+  {
+   "name": "Safety relay module, 24 V DC, for emergency stops and guard doors: 2 input channels, monitored start with feedback loop, 2 or more safety outputs, performance level e",
+   "note": "Meant to drop both contactors when stop is pressed or the door unlocks, and to refuse to start if either contactor is stuck.\nDold LG5925-48-61-24: buy 1, $143.00 each, $143.00 (seen Dec 29, 2026). https://www.automationdirect.com/adc/shopping/catalog/safety/safety_relay_modules/2-channel_e-stop_-z-_safety_gate_relays/lg5925-48-61-24",
+   "count": 1
+  },
+  {
+   "name": "Contactor, 24 V DC coil, 3 main poles rated 25 A, with 1 normally open and 1 normally closed contact built in, and a clip-on block of 2 more of each",
+   "note": "Two in series, so if one welds shut, the other should still cut the power. A mirror contact is made to stay open if a main contact welds. Two poles of each switch L and N. The third stays empty. All three normally closed pairs are used.\nSchneider LC1D25BD (1 NO + 1 NC built in): buy 2, $128.99 each, $257.98 (seen Dec 29, 2026). https://www.simplybreakers.com/products/square-d-25-amp-contactor-lc1d25bd\nPrice came from a search result, not the opened page; it may be old. Only AC goes through its main poles.\nSchneider LADN22 clip-on block (2 NO + 2 NC): buy 2, $26.06 each, $52.12 (seen Dec 29, 2026). https://electrihub.com/products/products/contactors-and-relays/power-contactor-accessories/schneider-power-contactor-accessories-LADN22\nSecond part of the contactor line.",
+   "count": 2
+  },
+  {
+   "name": "On-delay timer relay, 24 V DC, adjustable to 5 minutes or more, 1 changeover contact",
+   "note": "Two in series, so that one stuck contact should not release the door.\nProSense T2R-ND-32-24AD, 0.1 to 10 min: buy 2, $43.50 each, $87.00 (seen Dec 29, 2026). https://www.automationdirect.com/pn/T2R-ND-32-24AD",
+   "count": 2
+  },
+  {
+   "name": "8-core shielded cable, 22 AWG, 3 m",
+   "note": "Door lock.\nThe Wireman 242, 8 x 22 AWG shielded, sold as 1 ft: buy 10, $0.95 each, $9.50 (seen Dec 29, 2026). https://thewireman.com/product/242-8-x-22-awg-shielded/\nPrice came from a search result, not the opened page; it may be old.",
+   "count": 1
+  },
+  {
+   "name": "M4 x 8 button head screw",
+   "note": "Hold the key to the door frame.\nM4 x 8 button head screw, A2 stainless: buy 2, $0.11 each, $0.22 (seen Dec 29, 2026). https://boltsandnuts.com/products/m4-0-7x8-stainless-a2-70-button-head-socket-cap-screws",
+   "count": 2
+  },
+  {
+   "name": "Screws for the door lock, size and length from its manual",
+   "note": "Three M4 for the lock priced here. They thread into the 5 mm lock plate.\nKipp M4 x 16 socket head screw, stainless, 11, sold as 11: buy 1, $9.24 each, $9.24 (seen Dec 29, 2026). https://www.zoro.com/kipp-m4-socket-head-cap-screw-plain-stainless-steel-16-mm-length-k0869904x12/i/G302082176/\nPrice came from a search result. The 16 mm length is my guess, so read the lock's manual first.",
+   "count": 3
+  },
+  {
+   "name": "Heat-conducting paste, small tube",
+   "note": "Under the heat cutout.\nArctic MX-4, 4 g: buy 1, $8.99 each, $8.99 (seen Dec 29, 2026). https://www.microcenter.com/product/601938/4g_thermal_compound?storeid=115",
+   "count": 1
+  },
+  {
+   "name": "Extra normally closed contact block for the stop button",
+   "note": "The button needs two normally closed contacts in all.\nECX1030-2, sold as 2: buy 1, $8.75 each, $8.75 (seen Dec 29, 2026). https://www.automationdirect.com/pn/ECX1030-2\nWas on back order.",
+   "count": 1
+  },
+  {
+   "name": "M2.5 x 10 self-tapping screw for plastic",
+   "note": "Two for each switch.\nZoro Select thread-cutting screw, M2.5 x 10, 25, sold as 25: buy 1, $10.39 each, $10.39 (seen Dec 29, 2026). https://www.zoro.com/zoro-select-thread-cutting-screw-m25-x-10-mm-trivalent-clear-chromate-zinc-steel-pan-head-torx-drive-25-pk-1py27/i/G1303635\nPrice came from a search result.",
+   "count": 10
+  },
+  {
+   "name": "Plug-in ground fault (GFCI) outlet adapter, 15 A",
+   "note": "Skip it if the outlet already has ground fault protection.\nLeviton R51-16693-THD: buy 1, $21.99 each, $21.99 (estimate, Dec 29, 2026). https://www.homedepot.com/p/Leviton-15-Amp-Compact-Right-Angle-Plug-In-GFCI-Black-R51-16693-THD/203477830\nSearch result about 6 years old.",
+   "count": 1
+  },
+  {
+   "name": "Water flow switch, normally open, closes above about 1 L/min, 24 V DC",
+   "note": "With fittings for the water tube. Goes in the return line, outside the machine.\nSUCH potable water flow switch, G1/4 female: buy 1, $57.94 each, $57.94 (seen Dec 29, 2026). https://www.such.com/potable-water-flow-switch\nThe G1/4 fittings are their own line.",
+   "count": 1
+  },
+  {
+   "name": "Stranded wire, 14 AWG, 600 V, 90 C, black and white, 3 m each",
+   "note": "All mains wiring inside the electronics box, and the motor supply.\n14 AWG THHN, 25 ft, one black and one white, sold as 25 ft: buy 2, $12.62 each, $25.24 (seen Dec 29, 2026). https://www.wiringproducts.com/14-gauge-stranded-thhn-wire\nPrice came from a search result, not the opened page; it may be old.",
+   "count": 1
+  },
+  {
+   "name": "Shielded 4-core cable, 20 AWG, flexible, 10 m",
+   "note": "Motors. About 2.5 m each.\nStepperOnline CM-20S, sold as 1 m: buy 10, $1.80 each, $18.00 (seen Dec 29, 2026). https://www.omc-stepperonline.com/awg-20-high-flexible-with-shield-layer-stepper-motor-cable-cm-20s\nSingle-metre price; more metres may cost less each.",
+   "count": 1
+  },
+  {
+   "name": "Shielded 4-core cable, 14 AWG, flexible, 3 m",
+   "note": "Spindle: three phases and ground.\nSouthwire VFDC-14-4B-1, 20 ft minimum, sold as 1 ft: buy 20, $4.59 each, $91.80 (seen Dec 29, 2026). https://www.automationdirect.com/pn/VFDC-14-4B-1",
+   "count": 1
+  },
+  {
+   "name": "10-core shielded cable, 24 AWG, 7 to 9 mm outside, 3 m",
+   "note": "One carries the home switches and heat cutout out through a gland. The other runs from the front buttons, outside the machine.\nQuabbin 8200-Q, sold as 1 ft: buy 20, $0.79 each, $15.80 (seen Dec 29, 2026). https://www.altex.com/24awg-10-conductor-stranded-shielded-cable\nPrice came from a search result, not the opened page; it may be old. Outside diameter and minimum order not checked. 20 ft covers both 3 m lengths.",
+   "count": 2
+  },
+  {
+   "name": "Terminal blocks, ferrules, ring terminals, heat shrink and cable ties",
+   "count": 1,
+   "note": "Dinkle DIN rail terminal kit, 20 blocks, 12 AWG, UL: buy 1, $27.99 each, $27.99 (seen Dec 29, 2026). https://intconnector.com/products/dinkle-ul-gray-din-rail-terminal-block-kit-20-dk2-5n-12-awg-gauge-20a-600v-ground-dk4n-pe-jumper-dss2-5n-10p-end-covers-end-brackets-grey-1\nPrice came from a search result, not the opened page; it may be old.\nFerrules Direct SK2210TW ferrule kit, 22 to 10 AWG, 775 pieces, sold as kit: buy 1, $18.50 each, $18.50 (seen Dec 29, 2026). https://www.ferrulesdirect.com/products/sk2210tw\nGardner Bender TK-806 crimp terminal kit, 22 to 10 AWG, 100 pieces, sold as kit: buy 1, $16.79 each, $16.79 (seen Dec 29, 2026). https://www.zoro.com/gardner-bender-22-10-awg-wire-termination-kit-100-piece-pk100-tk-806/i/G4878216/\nPrice came from a search result.\nElectriduct 3:1 heat shrink kit, glue lined, sold as kit: buy 1, $23.89 each, $23.89 (seen Dec 29, 2026). https://www.zoro.com/electriduct-31-dual-wall-adhesive-lined-heat-shrinkable-tubing-kit-hs-kit-dw-cl/i/G9812459/\nPrice came from a search result.\nSecuritie cable ties, 8 in, 50 lb, 100, sold as 100: buy 1, $5.39 each, $5.39 (seen Dec 29, 2026). https://www.zoro.com/securitie-cable-tie-8-in-l-black-50-lb-strength-100-pk-ctsm8-50100uvb/i/G7168277/\nPrice came from a search result."
+  },
+  {
+   "name": "Cable gland PG7",
+   "note": "4 for the hose and cable port, 6 for the electronics box: four motors, the unlock cable and the flow switch.\nVCELINK 60 piece PG7 to PG19 kit, sold as 60: buy 1, $19.99 each, $19.99 (seen Dec 29, 2026). https://www.vcelink.com/products/cable-gland-pg7-pg19\nPrice came from a search result, not the opened page; it may be old. Also covers PG13.5 and five of the seven PG11.",
+   "count": 10
+  },
+  {
+   "name": "Cable gland PG11",
+   "note": "3 for the hose and cable port, 4 for the electronics box.\nMencom PCG-11-B, 5 to 10 mm cable: buy 2, $2.36 each, $4.72 (seen Dec 29, 2026). https://www.mencom.com/pg11-plastic-gland-black-0-197-0-393.html\nThe PG7 and PG11 kit has five, and seven are needed.",
+   "count": 7
+  },
+  {
+   "name": "Cable gland PG13.5",
+   "note": "Spindle cable: 1 for the port, 1 for the electronics box. The cable must be 6 to 12 mm outside.\nFrom the kit, sold as 60: buy 0, $19.99 each, $0.00 (seen Dec 29, 2026). https://www.vcelink.com/products/cable-gland-pg7-pg19\nPrice came from a search result, not the opened page; it may be old.",
+   "count": 2
+  },
+  {
+   "name": "Vacuum with a true HEPA filter and a fine dust bag, with hose",
+   "note": "The port takes a hose end {rear_port.hose as length} outside. Measure yours, and set that size before you print the port.\nDeWalt DWV010 8 gal HEPA dust extractor: buy 1, $419.00 each, $419.00 (seen Dec 29, 2026). https://toolup.com/products/dewalt-dwv010-8-gal-hepa-rrp-dust-extractor-vacuum-with-automatic-filter-cleaning\nComes with HEPA filters, a fleece bag and a 15 ft hose. Prices seen from $392 to $553.",
+   "count": 1
+  },
+  {
+   "name": "P100 respirator, safety glasses and nitrile gloves",
+   "count": 1,
+   "note": "3M 6502QL half mask, medium: buy 1, $19.88 each, $19.88 (seen Dec 29, 2026). https://www.zoro.com/3m-half-mask-respirator-silicone-gray-teal-6502ql/i/G5375431/\nPick your own size.\n3M 2097 P100 filters, pair, sold as 2: buy 1, $11.99 each, $11.99 (seen Dec 29, 2026). https://www.webstaurantstore.com/3m-2097-magenta-p100-particulate-filter-with-nuisance-level-organic-vapor-relief-pack/3992097.html\n3M SecureFit safety glasses, clear, anti-fog: buy 1, $10.75 each, $10.75 (seen Dec 29, 2026). https://zoro.com/3m-safety-glasses-clear-anti-fog-anti-scratch-sf401af-fm/i/G5480435\nPrice came from a search result.\nLavex nitrile gloves, 5 mil, medium, 100, sold as 100: buy 1, $8.59 each, $8.59 (seen Dec 29, 2026). https://www.webstaurantstore.com/lavex-industrial-nitrile-5-mil-thick-powder-free-textured-gloves-medium/3941083MBOX.html\nPick your own size."
+  },
+  {
+   "name": "Slow epoxy, silicone sealant, medium threadlocker and light machine grease",
+   "count": 1,
+   "note": "J-B Weld Original twin tube, 2 oz: buy 1, $7.99 each, $7.99 (seen Dec 29, 2026). https://www.jbweld.com/product/j-b-weld-twin-tube\nSets in 4 to 6 hours, full cure in 15 to 24.\nGE Silicone 2, clear, 2.8 oz: buy 1, $7.99 each, $7.99 (seen Dec 29, 2026). https://www.zoro.com/ge-silicone-2-medium-strength-silicone-clear-glue-28-oz-2823396/i/G605306283/\nPrice came from a search result.\nLoctite Blue 242 threadlocker, 0.2 oz: buy 1, $6.39 each, $6.39 (seen Dec 29, 2026). https://www.homedepot.com/p/Loctite-0-2-fl-oz-Threadlocker-Blue-242-1773398/307999743\nPrice came from a search result.\nSuper Lube 21030 grease, 3 oz: buy 1, $8.00 each, $8.00 (estimate, Dec 29, 2026). https://zoro.com/super-lube-3-oz-tube-white-21030/i/G5124366\nSeen at $8.00 on one of several Zoro pages for this tube."
+  },
+  {
+   "name": "Closed-cell foam tape, 10 mm x 3 mm, 10 m",
+   "note": "Seals the panels and door.\nEPDM foam tape 3/8 x 1/8 in, 50 ft, sold as 50 ft: buy 1, $16.95 each, $16.95 (seen Dec 29, 2026). https://presbond.com/collections/epdm-foam-tape\n9.5 x 3.2 mm. Link is the shop's EPDM page; one listing of this size showed sold out. Confirm closed-cell.",
+   "count": 1
+  },
+  {
+   "name": "Rubber disc, 40 mm, self-adhesive",
+   "note": "Under the feet.\nScotch SP940-NA gripping pads, 1-1/2 in, 8, sold as 8: buy 1, $3.29 each, $3.29 (seen Dec 29, 2026). https://www.homedepot.com/p/3M-Scotch-1-5-in-Brown-Round-Hard-Surface-Gripping-Pads-8-Pack-SP940-NA/300756418\nPrice came from a search result. 38 mm across.",
+   "count": 4
+  },
+  {
+   "name": "Fine wood screws, 14 mm, for a 4 mm plate",
+   "note": "Hold the carbon plate to the cutting board. For other plates, buy them 10 mm longer than the plate is thick, so they stop short of the pan.\n#4 x 1/2 in stainless flat head, 100, sold as 100: buy 1, $6.99 each, $6.99 (seen Dec 29, 2026). https://www.walmart.com/ip/4-x-1-2-Stainless-Flat-Head-Phillips-Wood-Screw-100-pc-18-8-304-Stainless-Steel-Screws-by-Bolt-Dropper/444930463\n12.7 mm long, so 8.7 mm bites into the board instead of 10.",
+   "count": 20
+  },
+  {
+   "name": "24 V 10 A motor supply, DIN rail type",
+   "note": "Fed only through both contactors.\nMean Well SDR-240-24 (DIN rail, UL508 on maker's sheet): buy 1, $112.34 each, $112.34 (seen Dec 29, 2026). https://www.mouser.com/ProductDetail/MEAN-WELL/SDR-240-24/?qs=pg%252B85jAIcxsKzd5ChrJNUw%3D%3D\nPrice came from a search result, not the opened page; it may be old.",
+   "count": 1
+  },
+  {
+   "name": "2-core cable, 22 AWG, 20 m",
+   "note": "Home switches, heat cutout and flow switch, a separate run to the unlock button, and the drive's RS-485 pair. Offcuts make the short tails for the motor plugs.\nM2C22G050F, 50 ft, sold as 50 ft: buy 2, $12.00 each, $24.00 (seen Dec 29, 2026). https://alzatex.com/m2c22g050f/",
+   "count": 1
+  },
+  {
+   "name": "Green-yellow ground wire, 14 AWG, 8 m, with M5 ring terminals",
+   "count": 1,
+   "note": "14 AWG THHN, 25 ft, green, plus M5 rings, sold as 25 ft: buy 1, $33.00 each, $33.00 (estimate, Dec 29, 2026). https://www.wiringproducts.com/14-gauge-stranded-thhn-wire\nTwo 25 ft rolls at $12.62 each from a search result, plus about $8 for rings, my guess."
+  },
+  {
+   "name": "Water pump with 3 m of lift, and a lidded 19 L bucket",
+   "note": "Lift matters more than flow here. The small pump in the spindle kit may be too weak, so keep it as a spare.\nVIVOSUN 800 GPH submersible pump, 24 W, lifts up to 10 ft: buy 1, $25.99 each, $25.99 (seen Dec 29, 2026). https://vivosun.com/vivosun-800gph-submersible-pump3000l-h-24w-p58820960379606860-v58820960379606850\nHomer bucket, 5 gal (19 L): buy 1, $3.50 each, $3.50 (seen Dec 29, 2026). https://www.homedepot.com/p/The-Home-Depot-5-Gallon-Orange-Homer-Bucket-05GLHD2/100087613\nPrice came from a search result. Fill it to about 10 L.\nLid for the 5 gal bucket, with gasket: buy 1, $2.28 each, $2.28 (seen Dec 29, 2026). https://www.homedepot.com/p/The-Home-Depot-5-gal-Orange-Leakproof-Bucket-Lid-with-Gasket-5GLD-ORANGE-LID-for-5GL-HOMER-PAIL/202264044\nSearch results showed $1.98 and $2.28. Drill it for the two tubes and the pump cord.\nEldon James C8-4BN barbed reducer, 1/2 to 1/4 in, nylon, 10, sold as 10: buy 1, $11.59 each, $11.59 (seen Dec 29, 2026). https://www.zoro.com/eldon-james-strt-nylon-barbed12-barbed14-pk10-c8-4bn/i/G1263132\nPrice came from a search result. Fits the 6.5 mm bore of the tube. The pump's page doesn't give its outlet size, so measure that first. Use hose clamps.",
+   "count": 1
+  },
+  {
+   "name": "Water tube, polyurethane, 10 mm outside, 6.5 mm inside, 6 m",
+   "count": 1,
+   "note": "The wide bore matters. By a rough estimate it passes about 2.3 L/min with this pump, where a 5 mm bore passes only 1 to 2, close to where the flow switch trips.\nZoro Select 806FH5, 100 ft, sold as 100 ft: buy 1, $57.29 each, $57.29 (seen Dec 29, 2026). https://www.zoro.com/zoro-select-tubing-65mm-id-x-10mm-od-100-ft-natural-806fh5/i/G610724041/\nPrice came from a search result."
+  },
+  {
+   "name": "15 A mains inlet, 2-pole 15 A breaker, and a 14 AWG cord",
+   "count": 1,
+   "note": "The breaker replaces a switched and fused inlet, since those found carry only 10 A.\nQualtek 703W-00/04, C14 inlet, screw mount, 6.3 mm tabs: buy 1, $1.06 each, $1.06 (seen Dec 29, 2026). https://www.digikey.com/en/products/detail/qualtek/703W-00-04/245553\nPrice came from a search result. The maker's catalog rates the 703W family 15 A, 250 V AC for UL and CSA: https://www.qualtekusa.com/wp-content/uploads/2026/11/Qualtek-AC-Receptacles-Catalog.pdf\nDigiKey's page shows the 10 A European rating.\nAutomationDirect GMCBU-2C-15, 15 A, 2 poles, UL 489 listed: buy 1, $39.50 each, $39.50 (seen Dec 29, 2026). https://www.automationdirect.com/pn/gmcbu-2c-15\nScrews at 35 lb-in (4 Nm), copper wire only. On back order when seen, more due January 8, 2027. Do not swap in the GMCB type, which is only a supplementary protector.\nCablesAndKits C5040072, 14 AWG, 5-15P to C13, 6 ft, 15 A, UL listed: buy 1, $17.89 each, $17.89 (seen Dec 29, 2026). https://www.cablesandkits.com/mc/power-cords/5-15p-c13-14awg/fam-180/fp-1559/\nPanduit EDV14-250FIB-Q push-on terminals, insulated, 16 to 14 AWG, 25, sold as 25: buy 1, $6.19 each, $6.19 (seen Dec 29, 2026). https://www.zoro.com/panduit-female-disconnect-vyl-full-insul-pk25-edv14-250fib-q/i/G0427714/\nPrice came from a search result. Three for the inlet's tabs."
+  },
+  {
+   "name": "Mounting plate for the electronics box, 360 x 360 mm",
+   "note": "The box comes without one.\nHammond EP1616 mounting plate (sold separately): buy 1, $48.50 each, $48.50 (seen Dec 29, 2026). https://www.automationdirect.com/pn/EP1616",
+   "count": 1
+  },
+  {
+   "name": "DIN rail",
+   "note": "35 mm, for the supplies, contactors, relay, timers and fuses.\nDN-R35S1-2, 2 x 1 m, sold as 2: buy 1, $9.25 each, $9.25 (seen Dec 29, 2026). https://www.automationdirect.com/pn/DN-R35S1-2",
+   "count": 1
+  },
+  {
+   "name": "24 V 2.5 A control supply, DIN rail type",
+   "note": "Mean Well HDR-60-24, 52.5 mm wide: buy 1, $14.50 each, $14.50 (seen Dec 29, 2026). https://www.omc-stepperonline.com/hdr-60-24-mean-well-60w-24vdc-2-5a-115-230vac-ultra-slim-step-shape-din-rail-power-supply-hdr-60-24\nOn back order when seen. Always on: safety relay, coils, timers, lock and fan.",
+   "count": 1
+  },
+  {
+   "name": "Blade fuse block, DIN rail, for the three small fuses",
+   "note": "CZH-LABS D-1707T/32V, 6 channels: buy 1, $25.00 each, $25.00 (seen Dec 29, 2026). https://czh-labs.com/products/din-rail-mount-dc-5-32v-6-channel-ato-fuse-module-czh-labs-d-1707t-32v\nComes with 10 A fuses. Take them all out, and fit only 2, 1 and 1 A.",
+   "count": 1
+  },
+  {
+   "name": "Inline blade fuse holder, 14 AWG, for the 10 A motor fuse",
+   "note": "Littelfuse FHAS101, 32 V DC, 20 A: buy 1, $11.45 each, $11.45 (seen Dec 29, 2026). https://waytekwire.com/product/littelfuse-fhas101-sealed-in-line-ato-fuse\nPrice came from a search result, not the opened page.",
+   "count": 1
+  },
+  {
+   "name": "Blade fuses, 32 V DC: 10 A, 2 A and 1 A, five of each",
+   "note": "Glass fuses are not a match: theirs were marked for AC.\nLittelfuse ATOF 0287010.U, 10 A: buy 5, $0.48 each, $2.40 (seen Dec 29, 2026). https://www.mouser.com/en/c/circuit-protection/fuses/?m=Littelfuse&tradename=ATOF\nPrice came from a search result. Sellers list a 1,000 A breaking rating at 32 V DC for the 10 A one.\nLittelfuse ATOF 0287002.U, 2 A: buy 5, $0.48 each, $2.40 (seen Dec 29, 2026). https://www.mouser.com/en/c/circuit-protection/fuses/?m=Littelfuse&tradename=ATOF\nPrice came from a search result.\nLittelfuse ATOF 0287001.U, 1 A: buy 5, $0.48 each, $2.40 (seen Dec 29, 2026). https://www.mouser.com/en/c/circuit-protection/fuses/?m=Littelfuse&tradename=ATOF\nPrice came from a search result.",
+   "count": 1
+  },
+  {
+   "name": "M20 gland for the door lock",
+   "note": "Bimed BM-ENX-12-W, M20 x 1.5, 6 to 12 mm cable, 5, sold as 5: buy 1, $4.50 each, $4.50 (seen Dec 29, 2026). https://www.automationdirect.com/pn/BM-ENX-12-W",
+   "count": 1
+  },
+  {
+   "name": "Stranded wire, 18 AWG, red and blue, 7.5 m each",
+   "note": "For 24 V in the box. The wire list uses 6.5 m of red and 3.5 m of blue, so cut with care.\nRemington 18 AWG, red, 25 ft, sold as 25 ft: buy 1, $11.75 each, $11.75 (seen Dec 29, 2026). https://zoro.com/remington-industries-18-awg-gauge-stranded-hook-up-wire-25-ft-length-red-00403-diameter-ul1015-600-volts-18ul1015strred25/i/G901907757\nUL1015, 600 V. Price came from a search result.\nRemington 18 AWG, blue, 25 ft, sold as 25 ft: buy 1, $28.29 each, $28.29 (seen Dec 29, 2026). https://www.zoro.com/remington-industries-hookup-wire-csa-tew-ul-1015-18-awg-blue-25-ft-18ul1015tpcblu25/i/G707452833\nUL1015, 600 V. Price came from a search result.",
+   "count": 1
+  },
+  {
+   "name": "Stranded wire, 14 AWG, red and blue, 2 m each",
+   "note": "Remington 14 AWG, red, 25 ft, sold as 25 ft: buy 1, $15.39 each, $15.39 (seen Dec 29, 2026). https://zoro.com/remington-industries-14-awg-gauge-ul1015-stranded-hook-up-wire-600v-00641-diameter-red-25-length-14ul1015strred25/i/G401909688\nUL1015, 600 V. Price came from a search result.\nRemington 14 AWG, blue, 25 ft, sold as 25 ft: buy 1, $15.39 each, $15.39 (estimate, Dec 29, 2026). https://www.zoro.com/remington-industries-hookup-wire-csa-tew-ul-1015-14-awg-tinned-copper-blue-25-ft-14ul1015strblu25/i/G901908617/\nIts price was not shown, so I used the red one's.",
+   "count": 1
+  },
+  {
+   "name": "Water tube for the spindle ends, 8 mm outside, 5 mm inside, 0.5 m",
+   "note": "Two pieces of 10 cm, or whatever tube your spindle's fittings take.\nFloFlex polyurethane tube, 10 m, sold as 10 m: buy 1, $17.72 each, $17.72 (seen Dec 29, 2026). https://us.amazon.com/FloFlex-Pneumatic-Polyurethane-Meters-Transfer/dp/B0CL7TSYJC",
+   "count": 1
+  },
+  {
+   "name": "Push-in fittings, G1/4 male to 10 mm tube, for the flow switch",
+   "note": "2 needed.\nNITRA MS10M-14G-B, sold as 5: buy 1, $13.00 each, $13.00 (seen Dec 29, 2026). https://www.automationdirect.com/pn/MS10M-14G-B",
+   "count": 1
+  },
+  {
+   "name": "Push-in unions for 10 mm tube",
+   "note": "2 needed, to join the reducers.\nNITRA US10M, sold as 5: buy 1, $13.00 each, $13.00 (seen Dec 29, 2026). https://www.automationdirect.com/pn/US10M",
+   "count": 1
+  },
+  {
+   "name": "Push-in reducers, 10 mm to 8 mm tube",
+   "note": "2 needed, one at each spindle fitting.\nNITRA PR10M-8M, sold as 5: buy 1, $8.25 each, $8.25 (seen Dec 29, 2026). https://www.automationdirect.com/pn/PR10M-8M",
+   "count": 1
+  },
+  {
+   "name": "ER11 collet, 1/8 in",
+   "note": "For the 3.175 mm shank of the cutter. The kit's own collet may be another size.\nER11 collet 1/8 in, runout under 0.0003 in: buy 1, $22.15 each, $22.15 (seen Dec 29, 2026). https://www.maritool.com/p14331/ER11-COLLET-1/8/product_info.html\nThe kit's own collet may be 6 mm.",
+   "count": 1
+  },
+  {
+   "name": "End brackets for 35 mm DIN rail",
+   "note": "One tight against each side of the breaker, and at each end of every other group.\nDINnector DN-EB35-A-10 screw-down end bracket, 6 mm wide, 10, sold as 10: buy 1, $13.50 each, $13.50 (seen Dec 29, 2026). https://www.automationdirect.com/pn/DN-EB35-A-10\nOn back order when seen, more due January 4, 2027. The terminal kit has only four, which its own terminals use.",
+   "count": 1
+  },
+  {
+   "name": "Sealed USB socket for the electronics box",
+   "note": "So the box can stay shut while the USB cable is in.\nDataPro 1678-03W, sealed USB-C panel socket to USB-C plug, 3 ft, with cap: buy 1, $42.95 each, $42.95 (seen Dec 29, 2026). https://www.datapro.net/products/ip67-waterproof-usb-c-panel-mount-extension-cable.html\nIP67 only with its own locking cable, C to C. The page has the cutout drawing, which I could not open.",
+   "count": 1
+  },
+  {
+   "name": "USB cable from the computer to the box",
+   "note": "Anker USB-A to USB-C, braided, 10 ft: buy 1, $13.99 each, $13.99 (seen Dec 29, 2026). https://www.microcenter.com/product/713472/anker-usb-a-to-usb-c-nylon-braided-10-ft-cable-black\nIf your computer has only USB-C, buy a C to C data cable instead.",
+   "count": 1
+  }
+ ],
+ "tools": [
+  "Phrozen Sonic Mega 8K V2, with a wash tub and 405 nm curing light",
+  "2, 2.5, 3 and 4 mm hex keys",
+  "2.5 mm hex driver with a shaft 80 mm or longer",
+  "Drill, with 3.4, 5.5, 7, 10 and 11 mm bits, and a step bit to 22 mm for steel",
+  "M5 and M4 taps, and a 3.3 mm bit",
+  "Jigsaw with a fine plastic blade and a metal blade",
+  "Square, and digital calipers",
+  "Dial indicator with a magnetic base",
+  "Hacksaw, file and vise",
+  "Two spanners for the collet nut",
+  "Wire strippers, crimper and multimeter"
+ ],
+ "making": [
+  {
+   "parts": [
+    "top_corner.part",
+    "foot.part",
+    "pan_clamp.part",
+    "rear_port.part",
+    "stop_box.part",
+    "control_box.part"
+   ],
+   "inputs": [
+    "method = SLA print"
+   ],
+   "steps": [
+    {
+     "title": "Print, wash and cure",
+     "note": "1. Slice at 0.05 mm layers. Start from the resin maker's profile for the Sonic Mega 8K V2, and run an exposure test first.\n2. Print solid. Never hollow these parts.\n3. Tilt each part 20 to 30 degrees, with supports on faces that don't touch metal.\n4. Wash twice in alcohol, 3 minutes each, and flush every hole. Dry fully.\n5. Cure 15 minutes a side, or as the resin maker says.\nWear gloves, and air the room. Alcohol vapor catches fire: no flames, sparks or heaters nearby. Lock alcohol and resin away from children.\nStart with one foot as a trial.",
+     "do": "printer_3d"
+    },
+    {
+     "title": "Clear the screw holes",
+     "note": "Prints shrink a little. Turn a 3.4 mm bit by hand through each M3 hole, and 5.5 mm through each M5 hole.",
+     "do": {
+      "tool": "drill",
+      "does": "nothing",
+      "on": "holes"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "leg.part"
+   ],
+   "inputs": [
+    "method = SLA print"
+   ],
+   "steps": [
+    {
+     "title": "Print, wash and cure",
+     "note": "The legs are the biggest prints. Give each its own plate, tilted, with heavy supports and a slow lift.\nThey are mirror images: the page's file has one of each.\nWash and cure as before, but 30 minutes a side.",
+     "do": "printer_3d"
+    },
+    {
+     "title": "Glue in the bearing inserts",
+     "note": "Two in each leg.\nTest the insert in its hole. If it won't slide in by hand, open the hole with a 7 mm bit, turned by hand.\nCoat it with epoxy, keep the thread clean, and push it 0.5 mm below the surface. Leave overnight.\nDon't use a soldering iron: this resin doesn't melt.",
+     "do": {
+      "tool": "glue",
+      "on": "bearing_inserts"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "x_carriage.part"
+   ],
+   "inputs": [
+    "method = SLA print"
+   ],
+   "steps": [
+    {
+     "title": "Print, wash and cure",
+     "note": "Print it alone. Wash and cure as before.",
+     "do": "printer_3d"
+    },
+    {
+     "title": "Glue in the bearing inserts",
+     "note": "Two, in the shelf inside the window.\nTest the insert in its hole. If it won't slide in by hand, open the hole with a 7 mm bit, turned by hand.\nCoat it with epoxy, keep the thread clean, and push it 0.5 mm below the surface. Leave overnight.\nDon't use a soldering iron: this resin doesn't melt.",
+     "do": {
+      "tool": "glue",
+      "on": "bearing_inserts"
+     }
+    },
+    {
+     "title": "Glue in the rail nuts",
+     "note": "Put 12 plain M3 nuts in the six-sided pockets on the back. Hold each with a dot of epoxy, off the thread.\nThe rail carriages cover some of these later.",
+     "do": {
+      "tool": "glue",
+      "on": "rail_nuts"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "y_motor_pod.part",
+    "y_end_block.part"
+   ],
+   "inputs": [
+    "method = SLA print"
+   ],
+   "steps": [
+    {
+     "title": "Print, wash and cure",
+     "note": "Print the two pods and two end blocks. Each pair is mirrored. Wash and cure as before.",
+     "do": "printer_3d"
+    },
+    {
+     "title": "Glue in the bearing inserts",
+     "note": "Two in each part.\nTest the insert in its hole. If it won't slide in by hand, open the hole with a 7 mm bit, turned by hand.\nCoat it with epoxy, keep the thread clean, and push it 0.5 mm below the surface. Leave overnight.\nDon't use a soldering iron: this resin doesn't melt.",
+     "do": {
+      "tool": "glue",
+      "on": "bearing_inserts"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "door_handle.part"
+   ],
+   "inputs": [
+    "method = SLA print"
+   ],
+   "steps": [
+    {
+     "title": "Print, wash and cure",
+     "note": "Wash and cure as before.",
+     "do": "printer_3d"
+    },
+    {
+     "title": "Clear the handle's holes",
+     "note": "Turn a 5.5 mm bit by hand through each hole.",
+     "do": {
+      "tool": "drill",
+      "does": "nothing",
+      "on": "screws"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "strap.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Mark and drill the straps",
+     "note": "Two 5.5 mm holes in each. Clamp the strap to scrap wood, and never hold it by hand.",
+     "do": [
+      {
+       "tool": "center_punch",
+       "on": "holes"
+      },
+      {
+       "tool": "drill",
+       "on": "holes",
+       "in": "clamps"
+      }
+     ]
+    },
+    {
+     "title": "Round the strap corners",
+     "note": "File them to about 3 mm, so the straps sit in their pockets.",
+     "do": {
+      "tool": "file",
+      "in": "vise",
+      "on": "strap.side(outline.corner[0])+strap.side(outline.corner[1])+strap.side(outline.corner[2])+strap.side(outline.corner[3])"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "z_slide.part",
+    "spindle_cap.part"
+   ],
+   "inputs": [
+    "method = machine"
+   ],
+   "steps": [
+    {
+     "title": "Have the spindle clamp machined",
+     "note": "Send a shop the STEP files of the Z slide and the clamp cap.\nAsk them to bore the {z_slide.spindle_d + 0.05 mm as length} hole with both bolted together over 2 mm shims, and to give the spindle's measured size first.\nThreads: four M5, 22 mm deep, for the cap. Two M3, 8 mm deep, on top for the heat cutout. Check that the hole spacing suits your cutout.\nBreak every edge.",
+     "do": [
+      {
+       "tool": "cnc_mill"
+      }
+     ]
+    },
+    {
+     "title": "Tap the slide",
+     "note": "The shop does this too. Check each thread with a screw before you pay.",
+     "do": {
+      "tool": "tap",
+      "on": "pinch_right+pinch_left+heat_cutout_screws",
+      "in": "vise"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "door_frame.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Have the door frame welded",
+     "note": "Send a shop the STEP file, and your hinges, latches and lock.\nSteel square tube, {door_frame.tube as length} with {door_frame.wall as length} walls. Miter the four corners, weld all round, and weld on the three tabs.\nAsk for it flat within 1 mm, corner to corner.",
+     "do": [
+      {
+       "tool": "cutoff_band_saw",
+       "on": "ring.sides + hollow + lock_tab.sides + latch_tabs.sides"
+      },
+      {
+       "tool": "welder",
+       "on": "ring + lock_tab + latch_tabs",
+       "in": "welding_table"
+      }
+     ]
+    },
+    {
+     "title": "Drill, tap and coat it",
+     "note": "The shop does this too. Take the hole places from your own hinges and key.\nFlush rivet nuts for the sheet and handle, flat-headed ones for the hinges. Two M4 threads for the lock's key.\nSmooth every edge, since fingers pass here. Powder coat it, but mask the threads and one bare spot for a ground wire.",
+     "do": [
+      {
+       "tool": "drill",
+       "on": "key_holes + sheet_nuts + handle_nuts + hinge_nuts",
+       "in": "clamps"
+      },
+      {
+       "tool": "tap",
+       "on": "key_holes",
+       "in": "vise"
+      },
+      {
+       "tool": "spray_booth",
+       "on": "all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "lock_plate.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Drill the lock plate",
+     "note": "Four 5.5 mm holes near the corners. Clamp the plate to scrap wood.\nLeave the lock's own holes until the door is hung.",
+     "do": [
+      {
+       "tool": "center_punch",
+       "on": "screws"
+      },
+      {
+       "tool": "drill",
+       "on": "screws",
+       "in": "clamps"
+      }
+     ]
+    },
+    {
+     "title": "Round the corners",
+     "note": "File the corners and edges smooth.",
+     "do": {
+      "tool": "file",
+      "in": "vise",
+      "on": "plate.side(outline.corner[0])+plate.side(outline.corner[1])+plate.side(outline.corner[2])+plate.side(outline.corner[3])"
+     }
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Tap the bar ends",
+   "note": "Cut M5 threads 20 mm deep in:\n- both ends of the four {post_front_right.length as length} posts, in the center bore\n- both ends of the two {beam_low.length as length} gantry beams, in both bores\nUse cutting oil, and clean out the chips.",
+   "show": [
+    "post_front_right",
+    "post_front_left",
+    "post_back_right",
+    "post_back_left",
+    "beam_low",
+    "beam_high"
+   ]
+  },
+  {
+   "title": "Join the front and side bars",
+   "note": "Work on a dead flat surface.\nPut two corner brackets inside each joint, one in each slot.\nKeep the screws loose. Leave the back bar off for now, since the gantry slides on from there.",
+   "moves": [
+    {
+     "add": "side_bar_right",
+     "on": "front_bar",
+     "from": "+y"
+    },
+    {
+     "add": "side_bar_left",
+     "on": "front_bar",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Add the three bed bars",
+   "note": "Centers at 130, 310 and 492 mm behind the front bar's front face.\nTwo brackets at each end, one on each side.\nSet the side bars parallel and square to the front bar, measure both diagonals, then tighten.",
+   "moves": [
+    {
+     "add": [
+      "bed_bar_1",
+      "bed_bar_2",
+      "bed_bar_3"
+     ],
+     "on": "side_bar_right",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Screw down the Y rails",
+   "note": "Clean off the oil. Take the carriages off onto their plastic strips, and keep the balls in.\nRail front ends sit 130 mm behind the front bar's front face.\nUse M3 x 8 screws and M3 T-nuts in every second hole and both ends.\nSet the right rail straight and parallel to its bar. Leave the left one loose.",
+   "moves": [
+    {
+     "add": "y_rail_right",
+     "on": "side_bar_right",
+     "from": "+z"
+    },
+    {
+     "add": "y_rail_left",
+     "on": "side_bar_left",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Fit the Y motors in their pods",
+   "note": "Clamp the coupler's 5 mm end on each motor shaft first. It can't go on later.\nSlide the motor in from the front, with its wires toward the notch in the outer side.\nFour M3 x 12 screws each, 0.6 Nm. The upper two go in from the top opening, with the short arm of a 2.5 mm hex key. The lower two go in through the two low holes at the back, with the long driver.",
+   "moves": [
+    {
+     "add": "y_coupler_right",
+     "on": "y_motor_right",
+     "from": "+y"
+    },
+    {
+     "add": "y_motor_right",
+     "on": "y_pod_right",
+     "from": "-y"
+    },
+    {
+     "add": "y_coupler_left",
+     "on": "y_motor_left",
+     "from": "+y"
+    },
+    {
+     "add": "y_motor_left",
+     "on": "y_pod_left",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the front Y bearings",
+   "note": "Two M5 x 12 screws each, loose for now.",
+   "moves": [
+    {
+     "add": "y_bearing_right",
+     "on": "y_pod_right",
+     "from": "+y"
+    },
+    {
+     "add": "y_bearing_left",
+     "on": "y_pod_left",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Bolt the pods to the side bars",
+   "note": "Push each pod against the front bar.\nThrough the two big holes in the outer wall, one M5 screw and washer each: M5 x 14 in the upper, M5 x 12 in the lower.\nThrough the small hole behind them: one M5 x 60 with three washers. All go into T-nuts.",
+   "moves": [
+    {
+     "add": "y_pod_right",
+     "on": "side_bar_right",
+     "from": "+x"
+    },
+    {
+     "add": "y_pod_left",
+     "on": "side_bar_left",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Screw the Y carriages to the legs",
+   "note": "Two under each leg, four M3 x 10 screws each.\nReach the back ones down through the empty beam openings, so do this before the beams go in.\nKeep the carriages on their plastic strips.",
+   "moves": [
+    {
+     "add": [
+      "y_carriage_right_front",
+      "y_carriage_right_back"
+     ],
+     "on": "leg_right",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "y_carriage_left_front",
+      "y_carriage_left_back"
+     ],
+     "on": "leg_left",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Fit the Y screw nuts",
+   "note": "Push the nut in from the front, then four M3 x 30 screws.\nBehind, each gets a small washer and a locking nut on the flat seat. Leave them slightly loose.",
+   "moves": [
+    {
+     "add": "y_nut_right",
+     "on": "leg_right",
+     "from": "-y"
+    },
+    {
+     "add": "y_nut_left",
+     "on": "leg_left",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the X bearings",
+   "note": "One on the inside of each leg, with two M5 x 12 screws. Leave them slightly loose.",
+   "moves": [
+    {
+     "add": "x_bearing_right",
+     "on": "leg_right",
+     "from": "-x"
+    },
+    {
+     "add": "x_bearing_left",
+     "on": "leg_left",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Screw the X rails to the beams",
+   "note": "The rail is as long as the beam, so line up the ends.\nM3 x 8 screws and T-nuts in every second hole and both ends.\nTighten the upper rail now. Leave the lower one loose.",
+   "moves": [
+    {
+     "add": "x_rail_low",
+     "on": "beam_low",
+     "from": "-y"
+    },
+    {
+     "add": "x_rail_high",
+     "on": "beam_high",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the X screw nut",
+   "note": "The flange goes on the left side of the block behind the plate.\nFour M3 x 40 screws right through, with locking nuts. Leave them slightly loose.",
+   "moves": [
+    {
+     "add": "x_nut",
+     "on": "x_carriage",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Fit the home switches",
+   "note": "X on its little shelf, Z in its pocket above the slide, and one Y switch on the front of each leg.\nTwo M2.5 x 10 screws each, snug only. Solder on 2 m of two-core cable first, to the common and normally closed pins, and cover the joints with heat shrink.",
+   "moves": [
+    {
+     "add": "x_switch",
+     "on": "x_carriage",
+     "from": "-x"
+    },
+    {
+     "add": "z_switch",
+     "on": "x_carriage",
+     "from": "-z"
+    },
+    {
+     "add": "y_switch_right",
+     "on": "leg_right",
+     "from": "-y"
+    },
+    {
+     "add": "y_switch_left",
+     "on": "leg_left",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Screw the X carriages to the plate",
+   "note": "Sixteen M3 x 12 screws from the front, each with two small washers. Without the washers the screws hit bottom.\nThe Z rails cover these heads, so do it now.",
+   "moves": [
+    {
+     "add": [
+      "x_carriage_right_low",
+      "x_carriage_right_high",
+      "x_carriage_left_low",
+      "x_carriage_left_high"
+     ],
+     "on": "x_carriage",
+     "from": "+y"
+    }
+   ],
+   "inputs": [
+    "x_carriage.thick = 18 mm"
+   ]
+  },
+  {
+   "title": "Slide the carriage onto the beams",
+   "note": "Lay the beams 40 mm apart. Slide all four carriages onto both rails at once, straight from their plastic strips.\nIt can't go on once the legs are fitted.",
+   "moves": [
+    {
+     "add": [
+      "beam_low",
+      "beam_high"
+     ],
+     "on": "x_carriage",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Push the legs onto the beams",
+   "note": "Press both beam ends fully home in each leg.\nCheck that the X carriage still slides from end to end.",
+   "moves": [
+    {
+     "add": "leg_right",
+     "on": "beam_low",
+     "from": "+x"
+    },
+    {
+     "add": "leg_left",
+     "on": "beam_low",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Clamp the beams with the straps",
+   "note": "Two M5 x 60 screws through each metal strap, into the threads in the beam.\nTighten in turns to 4 Nm. The strap spreads the load, so never leave it out.\nThen push the X carriage to each end and tighten the lower rail there.",
+   "moves": [
+    {
+     "add": "strap_right_low",
+     "on": "leg_right",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "beam_screw_right_low_1",
+      "beam_screw_right_low_2"
+     ],
+     "on": "strap_right_low",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "strap_right_high",
+     "on": "leg_right",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "beam_screw_right_high_1",
+      "beam_screw_right_high_2"
+     ],
+     "on": "strap_right_high",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "strap_left_low",
+     "on": "leg_left",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "beam_screw_left_low_1",
+      "beam_screw_left_low_2"
+     ],
+     "on": "strap_left_low",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": "strap_left_high",
+     "on": "leg_left",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "beam_screw_left_high_1",
+      "beam_screw_left_high_2"
+     ],
+     "on": "strap_left_high",
+     "from": "-x",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Fit the X motor and screw",
+   "note": "On the bench, clamp the coupler to the motor and the {x_screw.length as length} screw. You can't reach it later.\nFeed the screw in from the right: bearing, nut, left bearing. Turn its far end to wind it through the nut.\nSlide the motor home. Drive four M3 x 10 screws from the inside of the leg.\nTighten both bearings' set screws on the screw.",
+   "moves": [
+    {
+     "add": "x_coupler",
+     "on": "x_bearing_right",
+     "from": "+x"
+    },
+    {
+     "add": "x_screw",
+     "on": "x_coupler",
+     "from": "+x"
+    },
+    {
+     "add": "x_motor",
+     "on": "leg_right",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Slide the gantry onto the Y rails",
+   "note": "This takes two people. Lift by the legs, not the X carriage.\nLine up both sides from behind, and slide the carriages straight off their plastic strips.\nPut tape stops on the rail ends.",
+   "moves": [
+    {
+     "add": "leg_right",
+     "on": "y_rail_right",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Wind in the Y screws",
+   "note": "Feed each {y_screw_right.length as length} screw in from behind, through the nut, then the front bearing, into the coupler.\nTighten the couplers through the openings on top.",
+   "moves": [
+    {
+     "add": "y_screw_right",
+     "on": "y_coupler_right",
+     "from": "+y"
+    },
+    {
+     "add": "y_screw_left",
+     "on": "y_coupler_left",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the rear Y bearings",
+   "note": "Two M5 x 12 screws each, slightly loose. The bearing goes on the front of its block.",
+   "moves": [
+    {
+     "add": "y_end_bearing_right",
+     "on": "y_end_right",
+     "from": "-y"
+    },
+    {
+     "add": "y_end_bearing_left",
+     "on": "y_end_left",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Add the back bar",
+   "note": "Two M5 x 14 screws hold each block to the bar, into T-nuts.\nSlide the bearings onto the screws, and join the bar to the side bars with two brackets inside each joint.",
+   "moves": [
+    {
+     "add": "y_end_right",
+     "on": "back_bar",
+     "from": "-y"
+    },
+    {
+     "add": "y_end_left",
+     "on": "back_bar",
+     "from": "-y"
+    },
+    {
+     "add": "back_bar",
+     "on": "side_bar_right",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Line up the Y drives",
+   "note": "Roll the gantry to the front. Tighten the front bearings, then the Y nuts.\nRoll it to the back. Tighten the rear bearings and their set screws.\nTighten the left rail as the gantry passes.\nIt should turn by hand with no tight spots. If not, loosen and repeat.",
+   "show": [
+    "y_screw_right",
+    "y_screw_left"
+   ]
+  },
+  {
+   "title": "Stand up the four posts",
+   "note": "Each has one bracket in the corner above the front or back bar.\nPost bottoms are level with the bars' undersides.",
+   "moves": [
+    {
+     "add": "post_front_right",
+     "on": "front_bar",
+     "from": "+x"
+    },
+    {
+     "add": "post_back_right",
+     "on": "back_bar",
+     "from": "+x"
+    },
+    {
+     "add": "post_front_left",
+     "on": "front_bar",
+     "from": "-x"
+    },
+    {
+     "add": "post_back_left",
+     "on": "back_bar",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Add the lower side bars",
+   "note": "One bracket on top at each end.",
+   "moves": [
+    {
+     "add": "low_side_right",
+     "on": "post_front_right",
+     "from": "+x"
+    },
+    {
+     "add": "low_side_left",
+     "on": "post_front_left",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Add the bar for the electronics",
+   "note": "Its underside is {box_bar.zmin - back_bar.zmin as length} above the posts' bottom ends.\nTwo brackets at each end.",
+   "moves": [
+    {
+     "add": "box_bar",
+     "on": "post_back_right",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Close the top with the gussets",
+   "note": "Join the four top bars on the bench with an orange gusset in each corner, then lower the frame onto the posts.\nSix M5 x 16 screws with washers in each, into T-nuts. If a screw bottoms out, add a second washer.\nMeasure the diagonals before the last turn.",
+   "moves": [
+    {
+     "add": [
+      "top_side_right",
+      "top_side_left"
+     ],
+     "on": "top_front",
+     "from": "+y"
+    },
+    {
+     "add": "top_back",
+     "on": "top_side_right",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "gusset_front_right",
+      "gusset_front_left"
+     ],
+     "on": "top_front",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "gusset_back_right",
+      "gusset_back_left"
+     ],
+     "on": "top_back",
+     "from": "-z"
+    },
+    {
+     "add": "top_front",
+     "on": "post_front_right",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Fit the floor and feet",
+   "note": "Roll the gantry to the back and tie it there. With a helper, lay the machine on its back.\nPut foam tape on the bars, then the floor sheet, with 20 M5 x 8 button screws: tapped post ends at the corners, T-nuts between.\nDrill the floor for the feet at 25 mm in from each bar end. Each foot takes one M5 x 16 with a washer.\nStick on the rubber discs.",
+   "moves": [
+    {
+     "add": "panel_floor",
+     "on": "front_bar",
+     "from": "-z",
+     "up": "-y"
+    },
+    {
+     "add": [
+      "foot_front_right",
+      "foot_front_left",
+      "foot_back_right",
+      "foot_back_left"
+     ],
+     "on": "panel_floor",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Screw on the Z rails",
+   "note": "Stand the machine up again.\nSix M3 x 20 screws in each rail, into the glued nuts.\nTighten one rail. Leave the other loose.",
+   "moves": [
+    {
+     "add": [
+      "z_rail_right",
+      "z_rail_left"
+     ],
+     "on": "x_carriage",
+     "from": "-y",
+     "up": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Add the Z carriages",
+   "note": "Slide two onto each rail from below. Hold them up with tape, or they fall off.",
+   "moves": [
+    {
+     "add": "z_carriage_right_high",
+     "on": "z_rail_right",
+     "from": [
+      0,
+      -1,
+      0.15
+     ],
+     "slide": [
+      0,
+      0,
+      "-120 mm"
+     ]
+    },
+    {
+     "add": "z_carriage_right_low",
+     "on": "z_rail_right",
+     "from": [
+      0,
+      -1,
+      0.15
+     ],
+     "slide": [
+      0,
+      0,
+      "-75 mm"
+     ]
+    },
+    {
+     "add": "z_carriage_left_high",
+     "on": "z_rail_left",
+     "from": [
+      0,
+      -1,
+      0.15
+     ],
+     "slide": [
+      0,
+      0,
+      "-120 mm"
+     ]
+    },
+    {
+     "add": "z_carriage_left_low",
+     "on": "z_rail_left",
+     "from": [
+      0,
+      -1,
+      0.15
+     ],
+     "slide": [
+      0,
+      0,
+      "-75 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fit the Z nut in the slide",
+   "note": "Pass it in from the back, then up into its block, so the flange is underneath. Four M3 x 25 screws with locking nuts on top. Leave them slightly loose.",
+   "moves": [
+    {
+     "add": "z_nut",
+     "on": "z_slide",
+     "from": "+y",
+     "slide": [
+      0,
+      0,
+      "-12 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fit the heat cutout",
+   "note": "It is meant to stop the machine if the clamp reaches about 60 C, as when the cooling fails.\nThin film of heat-conducting paste, then two M3 x 8 screws with two small washers each, snug only.\nSolder on 2 m of two-core cable first, and cover the joints with heat shrink.",
+   "moves": [
+    {
+     "add": "heat_cutout",
+     "on": "z_slide",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Screw the slide to its carriages",
+   "note": "Sixteen M3 x 12 screws from the front, each with two small washers. Use the long hex driver.\nThen slide it up and down, and tighten the loose Z rail.",
+   "moves": [
+    {
+     "add": "z_slide",
+     "on": "z_carriage_right_low",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the Z bearing and screw",
+   "note": "Two M5 x 12 screws hold the bearing in the window. Put the coupler in there too.\nDrop the {z_screw.length as length} screw in from the top, and wind it into the nut. Then tighten the nut and the bearing's set screws.",
+   "moves": [
+    {
+     "add": "z_bearing",
+     "on": "x_carriage",
+     "from": "-y"
+    },
+    {
+     "add": "z_coupler",
+     "on": "z_bearing",
+     "from": "-y"
+    },
+    {
+     "add": "z_screw",
+     "on": "z_bearing",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Fit the Z motor",
+   "note": "Lower the motor onto the top, with its shaft in the coupler.\nFour M3 x 12 screws, driven up from inside the window with the short arm of a 2.5 mm hex key. The two rear heads sit in pockets in the back wall. Tighten the coupler.",
+   "moves": [
+    {
+     "add": "z_motor",
+     "on": "x_carriage",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Clamp in the spindle",
+   "note": "Wipe the bore and the spindle clean.\nHold the spindle up with a block under it. Add the cap and four M5 x {clamp_screw_right_low.length / 1 mm} screws with washers. They thread into the slide.\nTighten in a cross pattern, a little at a time, to 3 Nm, or less if the spindle's maker says so. Keep an even gap both sides. Overtightening can squeeze the spindle and ruin its bearings.\nThe spindle should still turn freely by hand.",
+   "moves": [
+    {
+     "add": "spindle",
+     "on": "z_slide",
+     "from": "-y"
+    },
+    {
+     "add": "spindle_cap",
+     "on": "spindle",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "clamp_screw_right_low",
+      "clamp_screw_right_high",
+      "clamp_screw_left_low",
+      "clamp_screw_left_high"
+     ],
+     "on": "spindle_cap",
+     "from": "-y",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Fit the pan and cutting board",
+   "note": "With the board in the pan, slide both in from the front, under the gantry.\nDrill the board 130 mm either side of its center, at 120 mm in front of the middle and 60 mm behind it. Counterbore 11 mm wide, 8 mm deep, so no cutter can meet a screw.\nMark through into the pan and drill 5.5 mm.\nRun silicone around each hole, then M5 x 12 screws with washers into T-nuts. The board floats if it isn't screwed down.",
+   "moves": [
+    {
+     "add": "board",
+     "on": "pan",
+     "from": "+z"
+    },
+    {
+     "add": "pan",
+     "on": "bed_bar_1",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Clamp the pan rim",
+   "note": "Four clamps, one M5 x 30 screw each, into T-nuts. The hooks should just touch the rim. They are made for a pan {pan.rise as length} tall, so measure yours before you print them.\nFill the pan with water and leave it an hour on a dry paper towel. Fix any leak now.",
+   "moves": [
+    {
+     "add": [
+      "clamp_front_right",
+      "clamp_front_left"
+     ],
+     "on": "front_bar",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "clamp_back_right",
+      "clamp_back_left"
+     ],
+     "on": "bed_bar_3",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Drill the plastic sheets",
+   "note": "Leave the film on. Clamp each sheet to scrap wood, and drill 5.5 mm slowly.\nMark each hole from the bars: 10 mm in from the edges, and never more than 130 mm apart, so an edge is hard to pry open.\nMark the door sheet's 16 holes from its steel frame.\nBack sheet: also one opening, {panel_back.port as length} wide and {panel_back.port_h as length} high, behind the port. Mark it from the port, drill 10 mm at each corner, then saw between them. Leave the corners round, since sharp ones crack.\nHold the port over it and drill its four screw holes.",
+   "show": [
+    "panel_back",
+    "rear_port",
+    "door"
+   ]
+  },
+  {
+   "title": "Fit the hose and cable port",
+   "note": "Silicone behind the plate, then four M5 x 16 screws with washers and locking nuts.\nFit all the glands now:\n- the column of four small holes, PG7: motor cables\n- the biggest hole, PG13.5: spindle cable\n- the other three, PG11: water in, water out, and the switch cable\nPlug any gland that stays empty.\nSlide the vacuum hose over or into the {rear_port.hose as length} tube with a rubber coupler if it is loose.\nThe bars across the hose opening are a guard for when the hose is off. Leave them in.",
+   "moves": [
+    {
+     "add": "rear_port",
+     "on": "panel_back",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Fit the back and side sheets",
+   "note": "Foam tape on the bars first, with no gaps.\n16 M5 x 8 button screws and washers in each sheet, into T-nuts. Use every hole.",
+   "moves": [
+    {
+     "add": "panel_back",
+     "on": "back_bar",
+     "from": "+y"
+    },
+    {
+     "add": "panel_right",
+     "on": "post_front_right",
+     "from": "+x"
+    },
+    {
+     "add": "panel_left",
+     "on": "post_front_left",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Fit the top sheet",
+   "note": "20 M5 x 8 button screws: tapped post ends at the corners, T-nuts between. Use every hole.",
+   "moves": [
+    {
+     "add": "panel_top",
+     "on": "top_front",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Hang the door",
+   "note": "Plastic sheet to the steel frame: 16 low-profile screws from inside, snug only.\nLock key on its tab, pointing inward: two M4 x 8 screws with threadlocker.\nHandle: two M5 x 16 screws from the front.\nHinges to the side of the steel frame, then through the left sheet into T-nuts in the post: M5 x 10 throughout.\nThen stick foam tape around the inside of the door, over the flat screw heads. Let the bottom strip hang 5 mm below the door, to meet the front bar.",
+   "moves": [
+    {
+     "add": "door_frame",
+     "on": "door",
+     "from": [
+      -0.9962,
+      0.0872,
+      0
+     ]
+    },
+    {
+     "add": "lock_key",
+     "on": "door_frame",
+     "from": [
+      0.9962,
+      -0.0872,
+      0
+     ]
+    },
+    {
+     "add": "door_handle",
+     "on": "door_frame",
+     "from": [
+      -0.9962,
+      0.0872,
+      0
+     ]
+    },
+    {
+     "add": [
+      "hinge_low",
+      "hinge_high"
+     ],
+     "on": "door_frame",
+     "from": [
+      0.0872,
+      0.9962,
+      0
+     ]
+    },
+    {
+     "add": [
+      "hinge_post_low",
+      "hinge_post_high"
+     ],
+     "on": "panel_left",
+     "from": "-x"
+    },
+    {
+     "add": "door",
+     "on": "hinge_post_low",
+     "from": "-y"
+    },
+    {
+     "add": "door_foam",
+     "on": "door",
+     "from": [
+      0.9962,
+      -0.0872,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fit the two door latches",
+   "note": "Shut the door and hold each latch on the right side sheet, so its bolt or hook sits square on its tab. If yours has a hook, screw its catch to the tab. Mark its four holes, then drill 5.5 mm.\nFront two: M5 x 10 into T-nuts in the post. Back two: M5 x 14 with washers and locking nuts.\nSet the bolts so that the foam squeezes to about 2 mm and each lever snaps over firmly. Close both catches before every cut.",
+   "moves": [
+    {
+     "add": "latch_bolt",
+     "on": "latch",
+     "from": "+x"
+    },
+    {
+     "add": "latch",
+     "on": "panel_right",
+     "from": "+x"
+    },
+    {
+     "add": "latch_bolt_low",
+     "on": "latch_low",
+     "from": "+x"
+    },
+    {
+     "add": "latch_low",
+     "on": "panel_right",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Fit the door lock",
+   "note": "Screw the lock plate to the right side: two M5 x 12 into T-nuts in the post, and two M5 x 16 with washers and locking nuts through the sheet.\nShut and latch the door. Hold the lock on the plate, with the key fully in its slot and centered. Mark its holes.\nTake the plate off, drill and tap it for the lock's screws, then fit both.\nThe key should slide in without touching the sides. The latches squeeze the foam. The lock only keeps the door from opening.\nCheck it: with the lock engaged and both latches undone, pull hard at each free corner. No gap should pass 6 mm. If one does, the lock or its key is loose.\nIts cable goes in through the M20 gland.\nWith no power it stays locked, so keep its release tool outside the machine.",
+   "moves": [
+    {
+     "add": "door_lock",
+     "on": "lock_plate",
+     "from": "+x"
+    },
+    {
+     "add": "lock_plate",
+     "on": "panel_right",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Mount the front buttons",
+   "note": "Stop button in the small box, with two normally closed contacts. Start, key and unlock in the long box, left to right.\nPass each button in from the front, then clip its contacts on from behind. Check that they clear the bar. If yours are deeper, make both boxes deeper in the design before you print.\nWire them before you fit the boxes. Run the stop button's four wires through the hole between the boxes.\nTwo cables leave the long box, along the outside of the lower right bar: the 10-core one for stop, start and key, and a separate 2-core one for unlock. Each has its own hole. Tie them every 100 mm.\nFour M5 x 16 screws in each box, two in each slot of the bar, into T-nuts.",
+   "moves": [
+    {
+     "add": [
+      "start_button",
+      "key_switch",
+      "unlock_button"
+     ],
+     "on": "control_box",
+     "from": "-y"
+    },
+    {
+     "add": "control_box",
+     "on": "front_bar",
+     "from": "-y"
+    },
+    {
+     "add": "stop_button",
+     "on": "stop_box",
+     "from": "-y"
+    },
+    {
+     "add": "stop_box",
+     "on": "front_bar",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Mount the electronics box",
+   "note": "First lay the real parts on the box's mounting plate. Keep the gaps that the drive's manual asks for, and mains apart from signals. If they don't fit, get a bigger box before you cut anything.\nSeen from behind:\n- Spindle drive: high on the right.\n- Rail low on the left: motor supply, contactors and safety relay, the deepest parts.\n- Rail high on the left, behind the outlet vent: mains breaker, control supply, timers, small fuses and terminals. Put the breaker at one end of the rail, out of the hot air going to the vent, if it fits there.\n- Controller: low on the right, behind the fan, since it's shallow.\nThe fan reaches about 65 mm in, and a contactor with its extra contacts stands about 145 mm off the plate, so they must never line up.\nCut the box's door with a metal blade: 124 mm square for the fan, low on the right, and 92 mm square for the outlet, high on the left. Measure your vents first. File and paint the edges, and clean out every chip.\nCut the box's bottom too: the glands, and the sealed USB socket on the right, below the controller and away from mains. Use the socket maker's own cutout drawing, and check that it suits the thickness of the steel. Its cap stays on when no cable is in.\nFour M5 x 16 screws, each with five washers behind the box to clear the sheet's screws. Two go into the top back bar and two into the bar below it. None may hang from the plastic alone.\nIt weighs about 16 kg once filled, so mount it empty. Seal around each screw. All cables enter through glands in the bottom.",
+   "moves": [
+    {
+     "add": "fan_vent",
+     "on": "electronics_box",
+     "from": "+y"
+    },
+    {
+     "add": "outlet_vent",
+     "on": "electronics_box",
+     "from": "+y"
+    },
+    {
+     "add": "electronics_box",
+     "on": "panel_back",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Join the switch cables",
+   "note": "Check with a meter that all four home switches open when pressed, wired to their common and normally closed pins, and that the heat cutout is closed when cold.\nJoin their five cables to the 10-core cable, with glue-lined heat shrink over each joint. Take it out through a PG11 gland in the port.\nThe door lock has its own cable, straight down to the electronics box.",
+   "show": [
+    "x_switch",
+    "z_switch",
+    "y_switch_right",
+    "y_switch_left",
+    "heat_cutout"
+   ]
+  },
+  {
+   "title": "Wire the motors",
+   "note": "UNPLUG THE MACHINE for all wiring.\nEach motor to its own driver: X, Y right, Y left, Z. Find each coil pair with a multimeter: the two wires with about 1 to 5 ohms between them.\nThe 20 AWG wires may be too thick for the controller's plugs. If so, splice on short 22 AWG tails under heat shrink.\nTake each cable out through its own small gland in the port.\nLeave loops long enough for full travel, tied to the top bars, clear of the spindle and screws.\nJoin each cable's shield to ground at the electronics box end only.\nNever unplug a motor with power on.",
+   "wires": [
+    {
+     "color": [
+      "#222222",
+      "#2f8f46",
+      "#c33a2f",
+      "#2f5fb4"
+     ],
+     "d": "1.5 mm",
+     "ends": [
+      "attached",
+      "screw"
+     ],
+     "from": "x_motor",
+     "to": [
+      "234 mm",
+      "345 mm",
+      "302 mm"
+     ]
+    },
+    {
+     "color": [
+      "#222222",
+      "#2f8f46",
+      "#c33a2f",
+      "#2f5fb4"
+     ],
+     "d": "1.5 mm",
+     "ends": [
+      "attached",
+      "screw"
+     ],
+     "from": "z_motor",
+     "to": [
+      "234 mm",
+      "345 mm",
+      "324 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wire the 24 V supply",
+   "note": "Have a qualified person check this and every wiring step.\nThere are two supplies, and they must stay separate. Join each one's 0 V to the ground bar with one short wire of its own, and nowhere else.\nControl supply, always on, feeds the fuse block:\n1. Safety circuit, 2 A.\n2. Door lock, 1 A.\n3. Fan, 1 A.\nMotor supply, on only while both contactors are in: its + goes through the 10 A inline fuse to the controller's motor input.\nFrom the 2 A fuse, run three wires: two straight to the safety relay's 13 and 23, and one through the key switch, flow switch and heat cutout in one line to its A1. Its A2 goes to 0 V.\nOn the controller, set the SW_VCC jumper to +12V, with only one jumper fitted. It moves to +5V only for the USB check in Set up the controller. Each home switch goes from its input to GND, through its common and normally closed pins.",
+   "show": [
+    "electronics_box",
+    "key_switch"
+   ]
+  },
+  {
+   "title": "Wire the safety module",
+   "note": "Terminal names are for the Dold LG5925. Check each against its manual.\nWith its power off, set S1 to cross-fault detection and S2 to manual start.\nChannel 1: S11, one stop contact, the lock's 11-12 (key in), S12.\nChannel 2: S21, the other stop contact, the lock's 41-42 (locked), S22.\nStart: S33, start button, contactor 1's 21-22, contactor 2's 21-22, S34.\nOutputs: 14 to contactor 1's coil, 24 to contactor 2's. The coils' other ends go to the control supply's 0 V.\nThe LC1D25BD contactors have suppressors built in, so add no diodes. If you buy others, check.\nNever wire anything across the start button: the relay holds itself on.\nIf either contactor sticks, its contact in the start line should stay open, so the machine should not start again.\nIf it won't start after you unlock and relock, press and release stop, so both channels reset.",
+   "show": [
+    "electronics_box",
+    "stop_button",
+    "start_button"
+   ]
+  },
+  {
+   "title": "Tell the controller to stop",
+   "note": "Put one normally open contact of contactor 1 and one of contactor 2 in one line, from the controller's stop input to its GND. On the Rodent that input is gpio.39 on board V1.1, or gpio.37 on V1.0. Read the version printed on yours.\nIf either contactor drops out, the job should end and not carry on by itself.\nStop, an unlocked door, no water flow, a hot spindle clamp or the key is meant to drop both contactors, and keep them off until you press start.",
+   "show": [
+    "electronics_box"
+   ]
+  },
+  {
+   "title": "Wire the door lock",
+   "note": "The lock has two lines, so that one bad contact or one shorted wire should not release the door.\nLine A: from the 1 A lock fuse through contactor 1's 61-62, then contactor 2's 61-62. It feeds timer 1's supply, and then timer 1's contact 1-8, the unlock button and the lock coil's A2, which is its +.\nLine B: link contactor 1's 61 to its 71, then go through its 71-72 and contactor 2's 71-72. It feeds only timer 2's supply. Never join lines A and B after the contactors.\nReturn: the coil's A1 goes to timer 2's contact 1-8, and from there to the control supply's 0 V. Never join A1 straight to 0 V.\nThese use both normally closed pairs on each contactor's clip-on block. The start line stays on the contactor's own 21-22.\nKeep the unlock button on its own 2-core cable, away from the 10-core one.\nNo diode on the coil. Read its polarity again on the lock's own sheet.\nSet both timers to 5 minutes for now.\nThe lock is meant to stay locked while a contactor is on or stuck, until both timers finish, and if the power fails.",
+   "show": [
+    "door_lock",
+    "unlock_button"
+   ]
+  },
+  {
+   "title": "Wire the mains side",
+   "note": "Have an electrician or other qualified person do or check this step. 120 V can kill.\nUse the 14 AWG, 90 C wire for every mains wire in the box.\nScrew the inlet to the box, in a hole cut to its own drawing. Its L and N go straight to the top of the 2-pole 15 A breaker, on the high left rail beside the terminals. Its ground goes straight to the ground bar, never through the breaker.\nBreaker CB1: copper wire only, all four screws at 35 lb-in (4 Nm), and an end bracket tight against each side on the rail.\nIt switches the neutral too, through its second pole. The electrician must confirm that this is allowed where you live.\nHave them read the input current on the drive's plate, and add the two supplies. In a hot box CB1 carries only 13.8 A at 50 C, or 12.6 A at 60 C. Two web pages give 13 and 13.6 A for a drive like this, which leaves little or no room, so settle this before you buy the drive.\nFrom the breaker's other side:\n1. Straight to the control supply.\n2. L and N through two main poles of contactor 1, then two of contactor 2, to the spindle drive and the motor supply. Leave the third poles empty.\nSpindle: drive's U, V, W to its three pins, with the shield and spindle body to ground.\nRun a ground wire to the inlet, drive, motor supply, electronics box, its door, the frame, the pan, the door's steel frame and the spindle body. Both doors need their own flexible wire: never trust the hinges.\nThe breaker is inside the box and its top stays live, so pull the plug before you open the box.\nIf CB1 trips as the contactors close, unplug and don't keep resetting it. Have the electrician look for a fault first, then ask about a D-curve version, which allows a bigger start-up surge.\nKeep mains and signal wires apart.",
+   "show": [
+    "electronics_box",
+    "spindle"
+   ]
+  },
+  {
+   "title": "Check the grounds",
+   "note": "Still unplugged, measure from the plug's ground pin to the electronics box, its door, the front door's frame, the machine's frame, pan, spindle and each bar: under 1 ohm.\nThen from the plug's two flat pins to ground: no connection. Do this with the breaker on, then again with it off.\nUse only a wall outlet on a 15 A circuit with nothing else on it, through ground fault protection such as the adapter on the list. Plug the vacuum and water pump in elsewhere. If the spindle drive trips it, get a low-leakage drive. Never bypass it.\nCheck that each supply's 0 V also reads under 1 ohm to ground.",
+   "show": [
+    "front_bar",
+    "pan",
+    "spindle"
+   ]
+  },
+  {
+   "title": "Connect the cooling water",
+   "note": "Both 10 mm tubes pass through their glands in the port. At the spindle, join each to a short 8 mm end with a union and a reducer. Pump to one spindle fitting, and the other back to the bucket. Keep the return's end under water, and the bucket below the electronics.\nRun it for an hour with the machine unplugged, and look for drips.\nFit the flow switch in the return tube, with its arrow along the flow. Check with a meter that it closes with the pump on and opens with it off.\nTime the return into a jug: 1 L in 30 seconds or less. That is 2 L/min, twice where the switch trips. If it is slower, shorten the tubes, clear any kink or get a stronger pump. Never cut with less.",
+   "show": [
+    "spindle"
+   ]
+  },
+  {
+   "title": "Set up the spindle drive",
+   "note": "FOR THE QUALIFIED PERSON ONLY. The drive's keypad is inside the box and works only with the mains on, so live parts are within reach. Everyone else keeps away until the plug is out.\nBetter: a drive whose keypad mounts on the box's door, on its extension cable. The maker's sheet for this drive family shows such a keypad and box, but only for 220 and 380 V models. I couldn't confirm that it fits the 110 V one, so it isn't on the list. Ask the seller before you buy. If it fits, cut the door to the real keypad, clear of the vents.\nThe drive has power only after the machine starts, so first do parts 1 to 9 of controller/setup_and_first_motion.pdf.\nSet these BEFORE the spindle first turns. A wrong frequency can burn it out. The drive's manual gives the parameter numbers.\n- Base and top frequency 400 Hz, which is 24,000 rpm\n- Lowest frequency 120 Hz, which is 7,200 rpm\n- Voltage, current and pole count from the spindle's nameplate\n- Start time 8 s, stop time as its manual allows\n- Run and speed from its terminals (0-10 V or RS-485)",
+   "do": "laptop"
+  },
+  {
+   "title": "Set up the controller",
+   "note": "Load FluidNC's example file for your board, then change:\n- Steps: 1600 per mm on every axis (200 steps, 1/16 step, 2 mm lead)\n- Top speed 1000 mm/min, acceleration 50 mm/s2\n- Travel: X 278, Y 298, Z 53 mm\n- Y uses both Y motors, each with its own home switch, so homing squares the gantry\n- Homing order: Z up first, then X and Y\n- Motor current 0.5 A for now. Sources disagree on the board's sense resistors, and a wrong value can overheat the motors. Read the marking beside a driver chip: with R075, the file's 0.075 ohm is right, and you can raise the current as the motors stay cool enough to touch\n- Spindle: lowest speed 7,200 rpm\n- Hard and soft limits on\n- Stop input: gpio.39 on board V1.1, or gpio.37 on V1.0. The job ends when either contactor drops out, and must not carry on by itself\nCheck the home switches on USB:\n1. Pull the machine's plug. Move the SW_VCC jumper to +5V, for this check only.\n2. Plug in only the USB cable. Type ? while you press each switch by hand. Only that axis's letter should show after Pn:. If every switch shows as pressed, use the meter test in the checklist instead.\n3. Unplug USB. Put the jumper back on +12V, and check that only one is fitted, BEFORE main power.",
+   "do": "laptop"
+  },
+  {
+   "title": "First power-up, with no cutter",
+   "note": "Take the collet nut and collet off the spindle first, since a loose one can fly out. Hand on the stop button.\n1. Door open: press start. Nothing should switch on. The controller has main power only with the door locked and start pressed, so check home switches beforehand, on USB with the machine unplugged, as in Set up the controller.\n2. Door shut and latched, water on, key on, press start. Jog each axis 5 mm. If it goes the wrong way, reverse that axis in the file. Both Y motors must agree.\n3. Home at slow speed, stop button ready.\n4. Run a job in the air, spindle at its lowest speed. Press unlock and pull the handle: the door must stay locked.\n5. Press stop, then release it: motors and spindle should stop, and nothing should move until you press start and begin a new job. Press unlock at once: the door must stay locked until 5 minutes are up.\n6. Repeat that job four times, once for each of these. End it by stopping the pump, turning the key, pulling one wire off the heat cutout (unplugged first, then try to start), and pulling the plug.\nIf any of these fail, unplug and fix it before going on.",
+   "show": [
+    "stop_button",
+    "door"
+   ]
+  },
+  {
+   "title": "Test for a stuck contactor",
+   "note": "This checks that the machine refuses to start, and keeps the door locked, if a contactor sticks. Unplug before you touch any wire, each time.\nStart line: take the wire off contactor 1's 21, and tape its end. Plug in and press start: nothing should switch on. Unplug and put it back. Do the same for contactor 2.\nDoor lock: four tests, one wire at a time. Tape its end, plug in, wait 5 minutes, then hold unlock. It should do nothing. Unplug and put the wire back.\n1. Contactor 1, line A: 62.\n2. Contactor 1, line B: 72.\n3. Contactor 2, line A: 62.\n4. Contactor 2, line B: 72.\nThen check that unlock works again after the 5 minutes, and repeat step 2 of the first power-up.",
+   "show": [
+    "electronics_box",
+    "start_button"
+   ]
+  },
+  {
+   "title": "Run in the spindle",
+   "note": "Leave the collet nut and collet off. Shut and latch the door, with water flowing. Run 5 minutes each at 8,000, 12,000, 16,000, 20,000 and 24,000 rpm.\nStop if it gets too hot to touch or grinds.",
+   "show": [
+    "spindle"
+   ]
+  },
+  {
+   "title": "Set the door timers",
+   "note": "The spindle has no brake, so it coasts.\nWith the collet nut and collet still off, run it at 24,000 rpm, press stop, and time how long it turns. Watch through the door with a light. Do this three times.\nSet both timers to twice the longest time, and never under 60 seconds.\nThen test them:\n1. Run the spindle for longer than the timers' setting. Press stop, and hold unlock at once: the door must stay locked, and release only well after the spindle is still.\n2. Do that again, but wait out the delay without pressing unlock: the door must still be locked.\n3. Unplug. Measure from 1 to 8 on each timer, and from wire 411, at the lock coil's A1, to 0 V. All three must read open. If one doesn't, a contact is stuck or a wire is shorted, so fix it before you go on.\nRepeat these tests each month, and after any change to the spindle or drive.\nTo open the door: press stop, wait, undo both latches, then hold unlock and pull the handle.",
+   "show": [
+    "door_lock",
+    "unlock_button"
+   ]
+  },
+  {
+   "title": "Calibrate the travel",
+   "note": "Measure from the beam's end to the carriage, shut the door, jog 200 mm on X, then open it and measure again. Home again after each time you open the door. New steps per mm = old x 200 / measured. Repeat for Y, and over 50 mm for Z.\nSquare: mark four corners of a 200 mm square and measure both diagonals. Adjust one Y switch until they match within 0.2 mm.",
+   "show": [
+    "x_carriage",
+    "y_rail_right"
+   ]
+  },
+  {
+   "title": "Set the spindle upright",
+   "note": "Open the door, then unplug. Put a dial indicator in the collet and sweep a 100 mm circle on the board.\nShim behind the spindle or the slide until it reads within 0.05 mm.\nThen skim the board flat with a wide cutter, in one 0.3 mm pass with the door shut. Stay under the top speed marked on the cutter. If it's below 7,200 rpm, this spindle is too fast for it.",
+   "show": [
+    "spindle",
+    "board"
+   ]
+  },
+  {
+   "title": "Mount the first carbon plate",
+   "note": "Open the door first, since it stays locked without power. Then unplug before you touch the collet, every time.\nFix the plate with wood screws through its waste edges, outside the cutter's path. They need about 10 mm of grip in the board, or the plate can lift.\nFit the 3 mm bit with as little sticking out as the job allows, and tighten with two spanners.\nAdd water until it covers the plate by about 2 mm, well below the pan's rim.",
+   "moves": [
+    {
+     "add": "stock",
+     "on": "board",
+     "from": [
+      0,
+      -1,
+      0.17
+     ]
+    },
+    {
+     "add": "cutter",
+     "on": "spindle",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Make the first cut",
+   "note": "Before each session, with no bit fitted and the collet nut off, start the spindle and press stop. Then press unlock at once: the door must stay locked. Then test the key, the flow switch (stop the pump) and the heat cutout (pull its wire with the plug out, then try to start), one at a time. They share one line, so each must stop the machine by itself.\nPlug the vacuum into a different circuit, with no power strip.\nWear the P100 respirator and glasses, shut the door, close both latches, and start the water and vacuum. Keep the vacuum's hose out of the water.\nStarting point, not a tested figure: 18,000 rpm, 400 mm/min, 0.5 mm deep a pass, ramping in. Cut a 50 mm square first and measure it.\nLeave small tabs so parts stay put. Stay with it, and stop if it chatters. Look that the bit has stopped before you reach in, whatever the lock does.",
+   "show": [
+    "cutter",
+    "stock"
+   ]
+  },
+  {
+   "title": "Clean up safely",
+   "note": "Wait for the bit to stop, open the door, then unplug the machine and take the key out.\nIf the power fails, wait the full timer time before you use the lock's release tool.\nCarbon dust is harmful to breathe and conducts electricity. Never blow it or dry sweep it.\nLet the water settle, pour it through a coffee filter, and bag the wet sludge. Wipe down with wet towels.\nEach month: do all three door timer tests, change both vent filters on the electronics box with the power off, grease the screws, wipe and oil the rails, recheck the spindle clamp and every screw in a printed part, and look for cracks.",
+   "show": [
+    "pan"
+   ]
+  }
+ ],
+ "inputs": [
+  "60 mm <= z_slide.spindle_d <= 80 mm",
+  "z_slide.spindle_d = spindle_cap.spindle_d",
+  "30 mm <= rear_port.hose <= 58 mm",
+  "x_carriage.thick = 18 mm",
+  "pan.rise = pan_clamp.rise"
+ ]
+}

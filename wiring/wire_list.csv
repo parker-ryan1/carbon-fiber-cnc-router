@@ -1,0 +1,103 @@
+﻿Wire,From,From terminal,From terminal name,To,To terminal,To terminal name,AWG,Color,Length m (estimate),Sheet,Note
+101,Mains inlet Qualtek 703W-00/04,L,read off the part,CB1 breaker GMCBU-2C-15,top 1,read off the part,14,black,0.6,1,"live whenever plugged in, even with CB1 off. Insulated 6.3 mm push-on terminal at the inlet"
+102,Mains inlet Qualtek 703W-00/04,N,read off the part,CB1 breaker GMCBU-2C-15,top 2,read off the part,14,white,0.6,1,as 101
+115,CB1 breaker GMCBU-2C-15,bottom 1,read off the part,Terminal TB-L,,,14,black,0.3,1,dead with CB1 off
+116,CB1 breaker GMCBU-2C-15,bottom 2,read off the part,Terminal TB-N,,,14,white,0.3,1,dead with CB1 off
+103,Terminal TB-L,,,PS1 control supply HDR-60-24,L,read off the part,14,black,0.4,1,
+104,Terminal TB-N,,,PS1 control supply HDR-60-24,N,read off the part,14,white,0.4,1,
+105,Terminal TB-L,,,K1 LC1D25BD + LADN22,1,read off the part,14,black,0.4,1,
+106,K1 LC1D25BD + LADN22,2,read off the part,K2 LC1D25BD + LADN22,1,read off the part,14,black,0.3,1,
+107,K2 LC1D25BD + LADN22,2,read off the part,Terminal TB-LS (switched),,,14,black,0.4,1,
+108,Terminal TB-N,,,K1 LC1D25BD + LADN22,3,read off the part,14,white,0.4,1,
+109,K1 LC1D25BD + LADN22,4,read off the part,K2 LC1D25BD + LADN22,3,read off the part,14,white,0.3,1,
+110,K2 LC1D25BD + LADN22,4,read off the part,Terminal TB-NS (switched),,,14,white,0.4,1,
+111,Terminal TB-LS (switched),,,U1 spindle drive,R,confirmed from maker sheet,14,black,0.6,1,
+112,Terminal TB-NS (switched),,,U1 spindle drive,S,confirmed from maker sheet,14,white,0.6,1,
+113,Terminal TB-LS (switched),,,PS2 motor supply SDR-240-24,L,read off the part,14,black,0.4,1,
+114,Terminal TB-NS (switched),,,PS2 motor supply SDR-240-24,N,read off the part,14,white,0.4,1,
+120,Ground bar TB-PE,,,Mains inlet Qualtek 703W-00/04,PE,read off the part,14,green-yellow,0.5,2,"first ground. Straight to the ground bar, never through CB1"
+121,Ground bar TB-PE,,,PS2 motor supply SDR-240-24,PE,read off the part,14,green-yellow,0.4,2,
+122,Ground bar TB-PE,,,U1 spindle drive,PE,read off the part,14,green-yellow,0.6,2,
+123,Ground bar TB-PE,,,Steel box,,,14,green-yellow,0.3,2,"box wall stud, paint scraped off"
+124,Ground bar TB-PE,,,Steel box door,,,14,green-yellow,0.6,2,"flexible, long enough for the box door to open"
+125,Ground bar TB-PE,,,Machine frame,,,14,green-yellow,1.2,2,"bare metal, toothed washer"
+126,Ground bar TB-PE,,,Water pan,,,14,green-yellow,1.5,2,
+127,Ground bar TB-PE,,,Front door steel frame,,,14,green-yellow,2.0,2,"flexible, across the front door hinge"
+128,Ground bar TB-PE,,,Spindle body,,,14,green-yellow,3.0,2,ground core of the spindle cable
+129,Terminal TB-0V (control),,,Ground bar TB-PE,,,14,green-yellow,0.3,2,the only ground bond of the 24 V control side
+130,PS2 motor supply SDR-240-24,-V,read off the part,Ground bar TB-PE,,,14,green-yellow,0.4,2,the only ground bond of the 24 V motor side
+131,U1 spindle drive,U,confirmed from maker sheet,Spindle plug,1,read off the part,14,cable core,3.0,2,shielded spindle cable
+132,U1 spindle drive,V,confirmed from maker sheet,Spindle plug,2,read off the part,14,cable core,3.0,2,shielded spindle cable
+133,U1 spindle drive,W,confirmed from maker sheet,Spindle plug,3,read off the part,14,cable core,3.0,2,shielded spindle cable
+201,PS1 control supply HDR-60-24,+V,read off the part,Blade fuse block,IN,read off the part,18,red,0.4,3,
+202,PS1 control supply HDR-60-24,-V,read off the part,Terminal TB-0V (control),,,18,blue,0.4,3,
+203,Blade fuse block,F2,read off the part,Terminal TB-S24,,,18,red,0.4,3,
+204,Blade fuse block,F3,read off the part,K1 LC1D25BD + LADN22,61,confirmed from maker sheet,18,red,0.4,3,
+205,Blade fuse block,F4,read off the part,Box fan FF12D24UN,+,read off the part,18,red,0.7,3,
+206,Box fan FF12D24UN,-,read off the part,Terminal TB-0V (control),,,18,blue,0.7,3,
+207,PS2 motor supply SDR-240-24,+V,read off the part,F1 10 A blade fuse,1,read off the part,14,red,0.3,3,
+208,F1 10 A blade fuse,2,read off the part,U2 BTT Rodent V1.1,VCC 24-56 V,confirmed from maker sheet,14,red,0.4,3,
+209,PS2 motor supply SDR-240-24,-V,read off the part,U2 BTT Rodent V1.1,GND,confirmed from maker sheet,14,blue,0.6,3,
+301,Terminal TB-S24,,,Key switch HW1K-2BF10,3,read off the part,22,cable core,2.5,4,10-core cable to front controls
+302,Key switch HW1K-2BF10,4,read off the part,Water flow switch,1,read off the part,22,cable core,3.5,4,"10-core cable to front controls, then 2-core cable, joined at a terminal block"
+303,Water flow switch,2,read off the part,Heat cutout 60 C,1,read off the part,22,cable core,4.0,4,"2-core cable, then a pair of the 10-core switch cable"
+304,Heat cutout 60 C,2,read off the part,KS safety relay LG5925,A1,confirmed from maker sheet,22,cable core,3.0,4,10-core switch cable
+305,KS safety relay LG5925,A2,confirmed from maker sheet,Terminal TB-0V (control),,,18,blue,0.4,4,
+306,Terminal TB-S24,,,KS safety relay LG5925,13,confirmed from maker sheet,18,red,0.4,4,"not through the key, flow switch or heat cutout"
+307,Terminal TB-S24,,,KS safety relay LG5925,23,confirmed from maker sheet,18,red,0.4,4,as 306
+308,KS safety relay LG5925,14,confirmed from maker sheet,K1 LC1D25BD + LADN22,A1,read off the part,18,red,0.4,4,
+309,KS safety relay LG5925,24,confirmed from maker sheet,K2 LC1D25BD + LADN22,A1,read off the part,18,red,0.4,4,
+310,K1 LC1D25BD + LADN22,A2,read off the part,Terminal TB-0V (control),,,18,blue,0.4,4,
+311,K2 LC1D25BD + LADN22,A2,read off the part,Terminal TB-0V (control),,,18,blue,0.4,4,
+312,KS safety relay LG5925,S11,confirmed from maker sheet,Stop button GCX1131 + ECX1030,1 (block a),read off the part,22,cable core,2.5,4,10-core cable to front controls
+313,Stop button GCX1131 + ECX1030,2 (block a),read off the part,Door lock HS5L-VA44M-G,11,confirmed from maker sheet,22,cable core,4.0,4,"10-core cable to front controls, terminal block, 8-core cable to door lock"
+314,Door lock HS5L-VA44M-G,12,confirmed from maker sheet,KS safety relay LG5925,S12,confirmed from maker sheet,22,cable core,1.6,4,8-core cable to door lock
+315,KS safety relay LG5925,S21,confirmed from maker sheet,Stop button GCX1131 + ECX1030,1 (block b),read off the part,22,cable core,2.5,4,10-core cable to front controls
+316,Stop button GCX1131 + ECX1030,2 (block b),read off the part,Door lock HS5L-VA44M-G,41,confirmed from maker sheet,22,cable core,4.0,4,"10-core cable to front controls, terminal block, 8-core cable to door lock"
+317,Door lock HS5L-VA44M-G,42,confirmed from maker sheet,KS safety relay LG5925,S22,confirmed from maker sheet,22,cable core,1.6,4,8-core cable to door lock
+318,KS safety relay LG5925,S33,confirmed from maker sheet,Start GCX3102,3,read off the part,22,cable core,2.5,4,10-core cable to front controls
+319,Start GCX3102,4,read off the part,K1 LC1D25BD + LADN22,21,read off the part,22,cable core,2.5,4,10-core cable to front controls
+320,K1 LC1D25BD + LADN22,22,read off the part,K2 LC1D25BD + LADN22,21,read off the part,18,red,0.3,4,
+321,K2 LC1D25BD + LADN22,22,read off the part,KS safety relay LG5925,S34,confirmed from maker sheet,18,red,0.4,4,
+401,K1 LC1D25BD + LADN22,62,confirmed from maker sheet,K2 LC1D25BD + LADN22,61,confirmed from maker sheet,18,red,0.3,5,
+402,K2 LC1D25BD + LADN22,62,confirmed from maker sheet,Terminal TB-LK,,,18,red,0.4,5,
+403,Terminal TB-LK,,,Timer 1 T2R-ND-32,2,confirmed from maker sheet,18,red,0.4,5,
+405,Timer 1 T2R-ND-32,3,confirmed from maker sheet,Terminal TB-0V (control),,,18,blue,0.4,5,
+407,Terminal TB-LK,,,Timer 1 T2R-ND-32,1,confirmed from maker sheet,18,red,0.4,5,
+408,Timer 1 T2R-ND-32,8,confirmed from maker sheet,Unlock GCX3104,3,read off the part,22,cable core,2.5,5,"own 2-core cable to the unlock button, apart from the 10-core cable"
+410,Unlock GCX3104,4,read off the part,Door lock HS5L-VA44M-G,A2,confirmed from maker sheet,22,cable core,4.0,5,"own 2-core cable to the unlock button, apart from the 10-core cable, terminal block, 8-core cable to door lock"
+411,Door lock HS5L-VA44M-G,A1,confirmed from maker sheet,Timer 2 T2R-ND-32,1,confirmed from maker sheet,22,cable core,1.6,5,8-core cable to door lock. Not to 0 V directly
+412,Timer 2 T2R-ND-32,8,confirmed from maker sheet,Terminal TB-0V (control),,,18,blue,0.4,5,
+413,K1 LC1D25BD + LADN22,61,confirmed from maker sheet,K1 LC1D25BD + LADN22,71,confirmed from maker sheet,18,red,0.1,5,short link on the add-on block
+414,K1 LC1D25BD + LADN22,72,confirmed from maker sheet,K2 LC1D25BD + LADN22,71,confirmed from maker sheet,18,red,0.3,5,
+415,K2 LC1D25BD + LADN22,72,confirmed from maker sheet,Timer 2 T2R-ND-32,2,confirmed from maker sheet,18,red,0.4,5,timer 2 only. Never join to TB-LK
+406,Timer 2 T2R-ND-32,3,confirmed from maker sheet,Terminal TB-0V (control),,,18,blue,0.4,5,
+501,U2 BTT Rodent V1.1,E1-MAX GND,confirmed from maker sheet,K1 LC1D25BD + LADN22,13,read off the part,22,violet,0.5,6,
+502,K1 LC1D25BD + LADN22,14,read off the part,K2 LC1D25BD + LADN22,13,read off the part,22,violet,0.3,6,
+503,K2 LC1D25BD + LADN22,14,read off the part,U2 BTT Rodent V1.1,E1-MAX Gpio-39,confirmed from maker sheet,22,violet,0.5,6,
+510,U2 BTT Rodent V1.1,X-MAX Gpio-35,confirmed from maker sheet,X home switch,NC,read off the part,24,cable core,3.0,6,"10-core switch cable, joined to the switch's own cable"
+511,X home switch,COM,read off the part,U2 BTT Rodent V1.1,X-MAX GND,confirmed from maker sheet,24,cable core,3.0,6,as above
+512,U2 BTT Rodent V1.1,Y-MAX Gpio-34,confirmed from maker sheet,"Y home, right",NC,read off the part,24,cable core,3.0,6,"10-core switch cable, joined to the switch's own cable"
+513,"Y home, right",COM,read off the part,U2 BTT Rodent V1.1,Y-MAX GND,confirmed from maker sheet,24,cable core,3.0,6,as above
+514,U2 BTT Rodent V1.1,Z-MAX Gpio-33,confirmed from maker sheet,Z home switch,NC,read off the part,24,cable core,3.0,6,"10-core switch cable, joined to the switch's own cable"
+515,Z home switch,COM,read off the part,U2 BTT Rodent V1.1,Z-MAX GND,confirmed from maker sheet,24,cable core,3.0,6,as above
+516,U2 BTT Rodent V1.1,E0-MAX Gpio-32,confirmed from maker sheet,"Y home, left",NC,read off the part,24,cable core,3.0,6,"10-core switch cable, joined to the switch's own cable"
+517,"Y home, left",COM,read off the part,U2 BTT Rodent V1.1,E0-MAX GND,confirmed from maker sheet,24,cable core,3.0,6,as above
+520,U2 BTT Rodent V1.1,485-A,confirmed from maker sheet,U1 spindle drive,RS+,confirmed from maker sheet,22,cable core,0.6,6,"2-core, twisted; shield if you have it, grounded at one end"
+521,U2 BTT Rodent V1.1,485-B,confirmed from maker sheet,U1 spindle drive,RS-,confirmed from maker sheet,22,cable core,0.6,6,as 520
+531,U2 BTT Rodent V1.1,X A1,confirmed from maker sheet,X motor,A1,read off the part,20,black,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+532,U2 BTT Rodent V1.1,X A2,confirmed from maker sheet,X motor,A2,read off the part,20,green,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+533,U2 BTT Rodent V1.1,X B1,confirmed from maker sheet,X motor,B1,read off the part,20,red,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+534,U2 BTT Rodent V1.1,X B2,confirmed from maker sheet,X motor,B2,read off the part,20,blue,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+535,U2 BTT Rodent V1.1,Y A1,confirmed from maker sheet,"Y motor, right",A1,read off the part,20,black,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+536,U2 BTT Rodent V1.1,Y A2,confirmed from maker sheet,"Y motor, right",A2,read off the part,20,green,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+537,U2 BTT Rodent V1.1,Y B1,confirmed from maker sheet,"Y motor, right",B1,read off the part,20,red,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+538,U2 BTT Rodent V1.1,Y B2,confirmed from maker sheet,"Y motor, right",B2,read off the part,20,blue,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+539,U2 BTT Rodent V1.1,Z A1,confirmed from maker sheet,Z motor,A1,read off the part,20,black,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+540,U2 BTT Rodent V1.1,Z A2,confirmed from maker sheet,Z motor,A2,read off the part,20,green,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+541,U2 BTT Rodent V1.1,Z B1,confirmed from maker sheet,Z motor,B1,read off the part,20,red,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+542,U2 BTT Rodent V1.1,Z B2,confirmed from maker sheet,Z motor,B2,read off the part,20,blue,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+543,U2 BTT Rodent V1.1,E A1,confirmed from maker sheet,"Y motor, left",A1,read off the part,20,black,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+544,U2 BTT Rodent V1.1,E A2,confirmed from maker sheet,"Y motor, left",A2,read off the part,20,green,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+545,U2 BTT Rodent V1.1,E B1,confirmed from maker sheet,"Y motor, left",B1,read off the part,20,red,2.5,7,shielded motor cable; shield to TB-PE at the box end only
+546,U2 BTT Rodent V1.1,E B2,confirmed from maker sheet,"Y motor, left",B2,read off the part,20,blue,2.5,7,shielded motor cable; shield to TB-PE at the box end only

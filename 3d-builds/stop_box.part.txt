@@ -1,0 +1,30 @@
+partdown 3
+part "Stop button box" {
+  material "Rigid resin" (density: 1200 kg/m3)
+  color "#dd5a2b"
+  made by print(process: "SLA")
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+  // Holds a 22 mm emergency stop button on the front bar
+  // why: common 22 mm switches reach 51 to 66 mm behind their panel, and the wires need room to turn
+  param depth = 90 mm in 80..110 mm "Box depth, front to back"
+  sketch side_view on yz { outline = polygon([[0, -8 mm], [0, 43 mm], [-depth, 43 mm], [-depth, -8 mm]], corner: [0, 0, 5 mm, 5 mm]) }
+  box = extrude(side_view, 60 mm, both: true)
+  hollow = shell(open: box.back, wall: 3.5 mm)
+  // Closes the back where the box hangs below the front bar
+  sketch lip_plan on xz { lip = rect(56 mm, 13 mm, center: [0, 0]) }
+  lip = extrude(lip_plan, 3.5 mm)
+  // why: the box hangs low so that the front door swings over the button
+  // Ears screw into both slots of the front bar
+  // why: two rows of screws, so that a hand leaning on the box does not pry it off
+  sketch ear_plan on xz { ears = rect(92 mm, 34.5 mm, center: [0, 27.25 mm], corner: 4 mm) - rect(53 mm, 34.5 mm, center: [0, 27.25 mm]) }
+  ears = extrude(ear_plan, 11 mm)
+  roots = fillet(edges(ears.front, box.sides), 3 mm)
+  screws = hole(ears.front, at: [[-38 mm, 19 mm], [38 mm, 19 mm], [-38 mm, 39 mm], [38 mm, 39 mm]], d: 5.5 mm)
+  frame button = place(origin: [0, -depth, 17.5 mm], z: [0, -1, 0], x: [1, 0, 0])
+  button_hole = hole(button, at: [0, 0], d: 22.4 mm, depth: 8 mm)
+  // Its cable crosses to the control box beside it
+  frame left_side = place(origin: [-30 mm, -18 mm, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  cable_hole = hole(left_side, at: [0, 0], d: 8 mm, depth: 5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

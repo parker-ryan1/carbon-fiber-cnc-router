@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="11in" height="8.5in" font-family="Arial, Helvetica, sans-serif">
+<rect width="1100" height="850" fill="#fff"/>
+<text x="30.0" y="38.0" font-size="20" fill="#111" text-anchor="start" font-weight="bold">Carbon fiber CNC router: Safety relay and contactors</text>
+<text x="1070.0" y="38.0" font-size="13" fill="#111" text-anchor="end" font-weight="normal">Sheet 4 of 7</text>
+<rect x="30" y="50" width="1040" height="24" fill="#fdecea" stroke="#c22"/>
+<text x="550.0" y="67.0" font-size="12.5" fill="#a11" text-anchor="middle" font-weight="bold">NOT TESTED. A qualified person must check this sheet and the finished wiring before power is applied. Unplug before touching anything.</text>
+<text x="30.0" y="99.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Relay supply</text>
+<rect x="30.0" y="111.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-S24</text>
+<line x1="142.0" y1="148.0" x2="215.6" y2="148.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="178.8" y="142.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">301</text>
+<text x="178.8" y="161.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="178.8" y="171.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="215.6" y="111.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Key switch</text>
+<text x="271.6" y="133.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">HW1K-2BF10</text>
+<text x="271.6" y="144.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">key on</text>
+<text x="219.6" y="180.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">3 [R]</text>
+<text x="323.6" y="180.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">4 [R]</text>
+<line x1="327.6" y1="148.0" x2="401.2" y2="148.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="364.4" y="142.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">302</text>
+<text x="364.4" y="161.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="364.4" y="171.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="401.2" y="111.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Water flow switch</text>
+<text x="457.2" y="133.5" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">water flowing</text>
+<text x="405.2" y="180.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">1 [R]</text>
+<text x="509.2" y="180.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">2 [R]</text>
+<line x1="513.1999999999999" y1="148.0" x2="586.8" y2="148.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="550.0" y="142.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">303</text>
+<text x="550.0" y="161.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="550.0" y="171.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="586.8" y="111.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Heat cutout 60 C</text>
+<text x="642.8" y="133.5" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">below 60 C</text>
+<text x="590.8" y="180.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">1 [R]</text>
+<text x="694.8" y="180.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">2 [R]</text>
+<line x1="698.8" y1="148.0" x2="772.4" y2="148.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="735.6" y="142.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">304</text>
+<text x="735.6" y="161.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="735.6" y="171.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="772.4" y="111.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="828.4" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="828.4" y="133.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="828.4" y="144.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">relay supply</text>
+<text x="776.4" y="180.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">A1 [C]</text>
+<text x="880.4" y="180.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">A2 [C]</text>
+<line x1="884.4" y1="148.0" x2="958.0" y2="148.0" stroke="#1f55b5" stroke-width="2.5"/>
+<text x="921.2" y="142.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">305</text>
+<text x="921.2" y="161.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="921.2" y="171.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">blue</text>
+<rect x="958.0" y="111.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="1014.0" y="123.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-0V</text>
+<text x="1014.0" y="133.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">(control)</text>
+<text x="30.0" y="207.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Channel 1</text>
+<rect x="30.0" y="219.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="231.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="86.0" y="241.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="138.0" y="288.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">S11 [C]</text>
+<line x1="142.0" y1="256.0" x2="215.6" y2="256.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="178.8" y="250.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">312</text>
+<text x="178.8" y="269.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="178.8" y="279.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="215.6" y="219.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="231.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Stop button GCX1131</text>
+<text x="271.6" y="241.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">+ ECX1030</text>
+<text x="271.6" y="252.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">stop, contact a</text>
+<text x="219.6" y="279.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">1 (block a) [R]</text>
+<text x="323.6" y="288.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">2 (block a) [R]</text>
+<line x1="327.6" y1="256.0" x2="401.2" y2="256.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="364.4" y="250.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">313</text>
+<text x="364.4" y="269.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="364.4" y="279.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="401.2" y="219.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="231.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Door lock</text>
+<text x="457.2" y="241.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">HS5L-VA44M-G</text>
+<text x="457.2" y="252.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">door key in</text>
+<text x="405.2" y="288.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">11 [C]</text>
+<text x="509.2" y="288.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">12 [C]</text>
+<line x1="513.1999999999999" y1="256.0" x2="586.8" y2="256.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="550.0" y="250.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">314</text>
+<text x="550.0" y="269.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="550.0" y="279.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="586.8" y="219.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="231.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="642.8" y="241.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="590.8" y="288.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">S12 [C]</text>
+<text x="30.0" y="315.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Channel 2</text>
+<rect x="30.0" y="327.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="339.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="86.0" y="349.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="138.0" y="396.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">S21 [C]</text>
+<line x1="142.0" y1="364.0" x2="215.6" y2="364.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="178.8" y="358.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">315</text>
+<text x="178.8" y="377.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="178.8" y="387.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="215.6" y="327.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="339.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Stop button GCX1131</text>
+<text x="271.6" y="349.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">+ ECX1030</text>
+<text x="271.6" y="360.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">stop, contact b</text>
+<text x="219.6" y="387.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">1 (block b) [R]</text>
+<text x="323.6" y="396.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">2 (block b) [R]</text>
+<line x1="327.6" y1="364.0" x2="401.2" y2="364.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="364.4" y="358.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">316</text>
+<text x="364.4" y="377.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="364.4" y="387.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="401.2" y="327.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="339.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Door lock</text>
+<text x="457.2" y="349.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">HS5L-VA44M-G</text>
+<text x="457.2" y="360.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">door locked</text>
+<text x="405.2" y="396.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">41 [C]</text>
+<text x="509.2" y="396.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">42 [C]</text>
+<line x1="513.1999999999999" y1="364.0" x2="586.8" y2="364.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="550.0" y="358.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">317</text>
+<text x="550.0" y="377.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="550.0" y="387.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="586.8" y="327.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="339.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="642.8" y="349.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="590.8" y="396.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">S22 [C]</text>
+<text x="30.0" y="423.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Start and stuck check</text>
+<rect x="30.0" y="435.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="447.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="86.0" y="457.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="138.0" y="504.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">S33 [C]</text>
+<line x1="142.0" y1="472.0" x2="215.6" y2="472.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="178.8" y="466.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">318</text>
+<text x="178.8" y="485.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="178.8" y="495.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="215.6" y="435.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="447.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Start GCX3102</text>
+<text x="271.6" y="457.5" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">start button</text>
+<text x="219.6" y="504.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">3 [R]</text>
+<text x="323.6" y="504.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">4 [R]</text>
+<line x1="327.6" y1="472.0" x2="401.2" y2="472.0" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="364.4" y="466.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">319</text>
+<text x="364.4" y="485.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">22 AWG</text>
+<text x="364.4" y="495.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">cable core</text>
+<rect x="401.2" y="435.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="447.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">K1 LC1D25BD +</text>
+<text x="457.2" y="457.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LADN22</text>
+<text x="457.2" y="468.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">closed when K1 off</text>
+<text x="405.2" y="504.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">21 [R]</text>
+<text x="509.2" y="504.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">22 [R]</text>
+<line x1="513.1999999999999" y1="472.0" x2="586.8" y2="472.0" stroke="#c22" stroke-width="2.5"/>
+<text x="550.0" y="466.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">320</text>
+<text x="550.0" y="485.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="550.0" y="495.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="586.8" y="435.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="447.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">K2 LC1D25BD +</text>
+<text x="642.8" y="457.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LADN22</text>
+<text x="642.8" y="468.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">closed when K2 off</text>
+<text x="590.8" y="504.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">21 [R]</text>
+<text x="694.8" y="504.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">22 [R]</text>
+<line x1="698.8" y1="472.0" x2="772.4" y2="472.0" stroke="#c22" stroke-width="2.5"/>
+<text x="735.6" y="466.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">321</text>
+<text x="735.6" y="485.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="735.6" y="495.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="772.4" y="435.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="828.4" y="447.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="828.4" y="457.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="776.4" y="504.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">S34 [C]</text>
+<text x="30.0" y="531.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Contactor K1</text>
+<rect x="30.0" y="543.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="555.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-S24</text>
+<line x1="142.0" y1="580.0" x2="215.6" y2="580.0" stroke="#c22" stroke-width="2.5"/>
+<text x="178.8" y="574.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">306</text>
+<text x="178.8" y="593.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="178.8" y="603.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="215.6" y="543.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="555.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="271.6" y="565.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="271.6" y="576.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">safety contact</text>
+<text x="219.6" y="612.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">13 [C]</text>
+<text x="323.6" y="612.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">14 [C]</text>
+<line x1="327.6" y1="580.0" x2="401.2" y2="580.0" stroke="#c22" stroke-width="2.5"/>
+<text x="364.4" y="574.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">308</text>
+<text x="364.4" y="593.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="364.4" y="603.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="401.2" y="543.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="555.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">K1 LC1D25BD +</text>
+<text x="457.2" y="565.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LADN22</text>
+<text x="457.2" y="576.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">coil 0.23 A</text>
+<text x="405.2" y="612.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">A1 [R]</text>
+<text x="509.2" y="612.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">A2 [R]</text>
+<line x1="513.1999999999999" y1="580.0" x2="586.8" y2="580.0" stroke="#1f55b5" stroke-width="2.5"/>
+<text x="550.0" y="574.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">310</text>
+<text x="550.0" y="593.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="550.0" y="603.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">blue</text>
+<rect x="586.8" y="543.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="555.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-0V</text>
+<text x="642.8" y="565.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">(control)</text>
+<text x="30.0" y="639.0" font-size="11" fill="#444" text-anchor="start" font-weight="bold">Contactor K2</text>
+<rect x="30.0" y="651.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="86.0" y="663.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-S24</text>
+<line x1="142.0" y1="688.0" x2="215.6" y2="688.0" stroke="#c22" stroke-width="2.5"/>
+<text x="178.8" y="682.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">307</text>
+<text x="178.8" y="701.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="178.8" y="711.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="215.6" y="651.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="271.6" y="663.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">KS safety relay</text>
+<text x="271.6" y="673.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LG5925</text>
+<text x="271.6" y="684.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">safety contact</text>
+<text x="219.6" y="720.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">23 [C]</text>
+<text x="323.6" y="720.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">24 [C]</text>
+<line x1="327.6" y1="688.0" x2="401.2" y2="688.0" stroke="#c22" stroke-width="2.5"/>
+<text x="364.4" y="682.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">309</text>
+<text x="364.4" y="701.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="364.4" y="711.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">red</text>
+<rect x="401.2" y="651.0" width="112" height="74" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="457.2" y="663.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">K2 LC1D25BD +</text>
+<text x="457.2" y="673.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">LADN22</text>
+<text x="457.2" y="684.0" font-size="8.8" fill="#444" text-anchor="middle" font-weight="normal">coil 0.23 A</text>
+<text x="405.2" y="720.0" font-size="9" fill="#063" text-anchor="start" font-weight="normal">A1 [R]</text>
+<text x="509.2" y="720.0" font-size="9" fill="#063" text-anchor="end" font-weight="normal">A2 [R]</text>
+<line x1="513.1999999999999" y1="688.0" x2="586.8" y2="688.0" stroke="#1f55b5" stroke-width="2.5"/>
+<text x="550.0" y="682.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">311</text>
+<text x="550.0" y="701.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">18 AWG</text>
+<text x="550.0" y="711.0" font-size="8.5" fill="#333" text-anchor="middle" font-weight="normal">blue</text>
+<rect x="586.8" y="651.0" width="112" height="74" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="642.8" y="663.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-0V</text>
+<text x="642.8" y="673.5" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">(control)</text>
+<text x="30.0" y="748.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Before power: set S1 to WITH cross-fault detection, S2 to MANUAL. Both are the settings as delivered.</text>
+<text x="30.0" y="764.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Never bridge the start button. The relay holds itself on.</text>
+<text x="30.0" y="780.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- K1 and K2 have built-in coil suppressors on the maker&#x27;s sheet, so they need no extra diodes.</text>
+<text x="30.0" y="796.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Key, water and heat share one line. A 24 V short onto 302, 303 or 304 would bypass them, so test each trip before every session.</text>
+<text x="30.0" y="812.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Relay terminals 33-34 and 41-42 stay empty. Keep these wires apart from the mains wires in the box.</text>
+<text x="30.0" y="838.0" font-size="9.5" fill="#555" text-anchor="start" font-weight="normal">[C] name read on the maker&#x27;s sheet.  [R] read it off the part before wiring.  Rounded box = terminal block or metal part.  29 December 2026</text>
+</svg>

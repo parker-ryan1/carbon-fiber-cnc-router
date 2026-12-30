@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="11in" height="8.5in" font-family="Arial, Helvetica, sans-serif">
+<rect width="1100" height="850" fill="#fff"/>
+<text x="30.0" y="38.0" font-size="20" fill="#111" text-anchor="start" font-weight="bold">Carbon fiber CNC router: Grounds and spindle output</text>
+<text x="1070.0" y="38.0" font-size="13" fill="#111" text-anchor="end" font-weight="normal">Sheet 2 of 7</text>
+<rect x="30" y="50" width="1040" height="24" fill="#fdecea" stroke="#c22"/>
+<text x="550.0" y="67.0" font-size="12.5" fill="#a11" text-anchor="middle" font-weight="bold">NOT TESTED. A qualified person must check this sheet and the finished wiring before power is applied. Unplug before touching anything.</text>
+<rect x="30.0" y="86.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="110.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="86.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="104.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Mains inlet Qualtek 703W-00/04</text>
+<text x="452.5" y="116.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">PE [R]</text>
+<line x1="195.0" y1="106" x2="370.0" y2="106" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="101.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">120</text>
+<text x="282.5" y="118.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="136.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="160.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="136.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="154.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">PS2 motor supply SDR-240-24</text>
+<text x="452.5" y="166.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">PE [R]</text>
+<line x1="195.0" y1="156" x2="370.0" y2="156" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="151.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">121</text>
+<text x="282.5" y="168.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="186.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="210.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="186.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="204.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">U1 spindle drive</text>
+<text x="452.5" y="216.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">PE [R]</text>
+<line x1="195.0" y1="206" x2="370.0" y2="206" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="201.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">122</text>
+<text x="282.5" y="218.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="236.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="260.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="236.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="260.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Steel box</text>
+<line x1="195.0" y1="256" x2="370.0" y2="256" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="251.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">123</text>
+<text x="282.5" y="268.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="286.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="310.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="286.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="310.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Steel box door</text>
+<line x1="195.0" y1="306" x2="370.0" y2="306" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="301.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">124</text>
+<text x="282.5" y="318.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="336.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="360.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="336.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="360.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Machine frame</text>
+<line x1="195.0" y1="356" x2="370.0" y2="356" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="351.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">125</text>
+<text x="282.5" y="368.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="30.0" y="386.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="112.5" y="410.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="370.0" y="386.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="452.5" y="410.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Water pan</text>
+<line x1="195.0" y1="406" x2="370.0" y2="406" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="282.5" y="401.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">126</text>
+<text x="282.5" y="418.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="565.0" y="86.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="110.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="905.0" y="86.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="110.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Front door steel frame</text>
+<line x1="730.0" y1="106" x2="905.0" y2="106" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="817.5" y="101.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">127</text>
+<text x="817.5" y="118.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="565.0" y="136.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="160.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<rect x="905.0" y="136.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="160.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Spindle body</text>
+<line x1="730.0" y1="156" x2="905.0" y2="156" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="817.5" y="151.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">128</text>
+<text x="817.5" y="168.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="565.0" y="186.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="210.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Terminal TB-0V (control)</text>
+<rect x="905.0" y="186.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="210.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<line x1="730.0" y1="206" x2="905.0" y2="206" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="817.5" y="201.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">129</text>
+<text x="817.5" y="218.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="565.0" y="236.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="254.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">PS2 motor supply SDR-240-24</text>
+<text x="647.5" y="266.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">-V [R]</text>
+<rect x="905.0" y="236.0" width="165" height="40.0" rx="10" fill="#eef3f8" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="260.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Ground bar TB-PE</text>
+<line x1="730.0" y1="256" x2="905.0" y2="256" stroke="#2c8a2c" stroke-width="2.5"/>
+<text x="817.5" y="251.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">130</text>
+<text x="817.5" y="268.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, green-yellow</text>
+<rect x="565.0" y="286.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="304.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">U1 spindle drive</text>
+<text x="647.5" y="316.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">U [C]</text>
+<rect x="905.0" y="286.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="304.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Spindle plug</text>
+<text x="987.5" y="316.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">1 [R]</text>
+<line x1="730.0" y1="306" x2="905.0" y2="306" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="817.5" y="301.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">131</text>
+<text x="817.5" y="318.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, cable core</text>
+<rect x="565.0" y="336.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="354.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">U1 spindle drive</text>
+<text x="647.5" y="366.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">V [C]</text>
+<rect x="905.0" y="336.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="354.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Spindle plug</text>
+<text x="987.5" y="366.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">2 [R]</text>
+<line x1="730.0" y1="356" x2="905.0" y2="356" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="817.5" y="351.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">132</text>
+<text x="817.5" y="368.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, cable core</text>
+<rect x="565.0" y="386.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="647.5" y="404.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">U1 spindle drive</text>
+<text x="647.5" y="416.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">W [C]</text>
+<rect x="905.0" y="386.0" width="165" height="40.0" rx="2" fill="#fff" stroke="#222" stroke-width="1.2"/>
+<text x="987.5" y="404.0" font-size="9.5" fill="#111" text-anchor="middle" font-weight="bold">Spindle plug</text>
+<text x="987.5" y="416.0" font-size="9.5" fill="#063" text-anchor="middle" font-weight="normal">3 [R]</text>
+<line x1="730.0" y1="406" x2="905.0" y2="406" stroke="#8a5a12" stroke-width="2.5"/>
+<text x="817.5" y="401.0" font-size="12" fill="#111" text-anchor="middle" font-weight="bold">133</text>
+<text x="817.5" y="418.0" font-size="8.8" fill="#333" text-anchor="middle" font-weight="normal">14 AWG, cable core</text>
+<text x="30.0" y="764.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Ground wires are never switched or fused, and 120 never passes through breaker CB1. Never rely on a hinge or a screw through paint.</text>
+<text x="30.0" y="780.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Each 24 V side has one ground bond, 129 and 130. Make no other bond between 0 V and ground.</text>
+<text x="30.0" y="796.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Spindle cable shield: ground at the drive end, and to the spindle body if the plug allows. No contactor or switch in U, V, W.</text>
+<text x="30.0" y="812.0" font-size="11" fill="#111" text-anchor="start" font-weight="normal">- Pin numbers of the spindle plug vary. Pin 4 is often ground: check with a meter.</text>
+<text x="30.0" y="838.0" font-size="9.5" fill="#555" text-anchor="start" font-weight="normal">[C] name read on the maker&#x27;s sheet.  [R] read it off the part before wiring.  Rounded box = terminal block or metal part.  29 December 2026</text>
+</svg>

@@ -1,0 +1,15 @@
+partdown 3
+part "Linear rail MGN12" {
+  material "440C stainless" (density: 7750 kg/m3)
+  color "#aeb4ba"
+  bought
+  designation "MGN12 rail, {length:mm} mm. Dec 29, 2026: KB3D with one carriage, 400 mm $35.99, 450 mm $36.99, or 250 mm $28.99 to cut to 150, seen. https://kb-3d.com/store/motion/377-kb3d-mgn12h-linear-rail-guide-with-carriage-multiple-lengths-1646161437836.html"
+  param length = 400 mm in 100..600 mm "Length"
+  let n = floor((length - 20 mm) / 25 mm + 0.001) + 1
+  let half = (n - 1) * 12.5 mm
+  sketch section on yz { outline = polygon([[-6 mm, 0], [6 mm, 0], [6 mm, 3 mm], [5 mm, 4.2 mm], [5 mm, 5.6 mm], [6 mm, 6.8 mm], [6 mm, 8 mm], [-6 mm, 8 mm], [-6 mm, 6.8 mm], [-5 mm, 5.6 mm], [-5 mm, 4.2 mm], [-6 mm, 3 mm]]) }
+  rail = extrude(section, length, both: true)
+  // One M3 screw every 25 mm
+  screws = hole(rail.top, at: row(from: [-half, 0], to: [half, 0], count: n), d: 3.5 mm, counterbore_d: 6 mm, counterbore_depth: 4.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

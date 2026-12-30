@@ -1,0 +1,10 @@
+partdown 3
+part "Carbon fiber plate 4 mm" {
+  material "Carbon fiber" (density: 1550 kg/m3)
+  color "#33373b"
+  bought
+  designation "Carbon fiber plate, 4 mm. Dec 29, 2026: not priced. Any size up to 250 x 200 mm"
+  sketch s on xy { outline = rect(250 mm, 200 mm) }
+  plate = extrude(s, 4 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
